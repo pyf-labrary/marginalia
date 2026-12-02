@@ -8,10 +8,29 @@ wide: true
 
 带版式的多页作品集。每一份都是独立的 HTML deck，不走博客模板。配图均为 deck 实际页面截图。
 
-<section data-filter data-filter-all="全部" data-filter-order="影视 · 导演,Agent · 治理,Claude · LLM,佛经 · 短剧,游戏设计">
+<section data-filter data-filter-all="全部" data-filter-order="影视 · 导演,Agent · 治理,Claude · LLM,佛经 · 短剧,国学 · 经典,游戏设计">
 <div class="mg-filter-bar" data-filter-chips></div>
 
 <ul class="cover-list" role="list">
+
+<li class="cover-row" data-cats="国学 · 经典">
+<a class="cover-media" href="/showcases/yijing/"><img src="/assets/img/site/covers/yijing.jpg" alt="易经讲义封面：左侧标题「易经 由浅入深」，右侧是乾卦六条阳爻和坤卦六条阴爻" loading="lazy"></a>
+<div class="cover-body" markdown="1">
+## 易经由浅入深 · 23 页入门讲义
+
+给完全没读过《易经》的人准备的一份讲义，按六段从浅到深：**入门**（这本书是什么、「人更三圣，世历三古」和出土文献、经和传两层）、**符号**（从一条线到八卦、两卦相叠成六十四卦、爻位的中正应比，以及把一卦看成 6 位二进制数）、**读经文**（逐爻读乾卦、吉凶悔吝这些断语、常被引用的名句、背卦名的《卦名次序歌》）。
+
+后半讲**卦与卦的结构**：错卦是六爻阴阳全反，综卦是整卦上下颠倒，再加上内外对调、互卦、卦序「二二相耦，非覆即变」和十二消息卦；每种关系都配了实例卦画，屯、鼎、蒙、解、剥这些例子逐一推算核对过。最后是**用法与流派**（蓍草、铜钱、梅花易数三种起卦，象数和义理两派）、书单和一页自测题。
+
+桌面一次一页，方向键、点屏幕左右或滑动翻页；手机上全部页面竖排，往下滑着看。
+
+→ [打开 Showcase](/showcases/yijing/)
+
+*整理时间：2026-12-02。*
+
+<div class="mg-card-react" data-mg-react data-mode="compact" data-slug="showcase:yijing" data-title="易经由浅入深 · 23 页入门讲义" data-url="/showcases/yijing/"></div>
+</div>
+</li>
 
 <li class="cover-row" data-cats="Claude · LLM">
 <a class="cover-media" href="https://ftp.ssbx.site/showcases/opus55-video/"><img src="/assets/img/site/covers/opus55-video.jpg" alt="代码出片 deck 封面：左侧标题与 126 帖、61 支原片等数字，右侧是中英文区作品截帧拼成的马赛克" loading="lazy"></a>

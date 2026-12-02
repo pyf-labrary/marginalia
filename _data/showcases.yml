@@ -1,5 +1,12 @@
 # Showcase 索引数据 —— 供首页卡片 / 搜索 / 归档页使用。
 # showcases.md 仍是人读的详细介绍页；这里是机器可读的目录。
+- slug: yijing
+  image: /assets/img/site/covers/yijing.jpg
+  title: 易经由浅入深 · 23 页入门讲义
+  url: /showcases/yijing/
+  date: 2026-12-02
+  tags: [易经, 周易, 国学, 入门, deck]
+  description: 从阴阳、八卦、六十四卦、爻位讲起，逐爻读乾卦，再讲错卦、综卦、内外对调、互卦、卦序「非覆即变」和十二消息卦，最后是起卦方法、象数与义理两派、书单和自测题。卦画全部是矢量图，卦与卦的关系逐一核过。
 - slug: opus55-video
   image: /assets/img/site/covers/opus55-video.jpg
   title: 代码出片 · Opus 5.5 发布后五天的中英文区动画

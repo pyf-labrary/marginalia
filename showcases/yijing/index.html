@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>易经由浅入深 · Marginalia</title>
+<meta name="description" content="易经入门讲义 23 页：从阴阳、八卦、六十四卦、爻位讲起，逐爻读乾卦，再讲错卦、综卦、内外对调、互卦、卦序和十二消息卦，最后是起卦方法、象数与义理两派、书单和自测题。">
+<link rel="canonical" href="https://jinzi.cyou/showcases/yijing/">
+<meta property="og:title" content="易经由浅入深">
+<meta property="og:description" content="易经入门讲义 23 页：从阴阳、八卦、六十四卦、爻位讲起，逐爻读乾卦，再讲错卦、综卦、内外对调、互卦、卦序和十二消息卦，最后是起卦方法、象数与义理两派、书单和自测题。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://jinzi.cyou/showcases/yijing/">
+<meta property="og:image" content="https://jinzi.cyou/assets/img/site/covers/yijing.jpg">
+<meta property="og:site_name" content="Marginalia">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="易经由浅入深">
+<meta name="twitter:description" content="易经入门讲义 23 页：从阴阳、八卦、六十四卦、爻位讲起，逐爻读乾卦，再讲错卦、综卦、内外对调、互卦、卦序和十二消息卦，最后是起卦方法、象数与义理两派、书单和自测题。">
+<style>
+
+@font-face { font-family: 'MarginaliaSerif'; src: url('../../assets/fonts/MarginaliaSerif-Bold.woff2') format('woff2'); font-weight: 400 900; font-display: swap; }
+html, body { margin: 0; height: 100%; background: #14110F; }
+body { overflow: hidden; -webkit-text-size-adjust: 100%; }
+#deck { position: fixed; inset: 0; }
+.slot { position: absolute; overflow: hidden; display: none; box-shadow: 0 10px 40px rgba(0,0,0,.45); }
+.slot.on { display: block; }
+.slot > section { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; box-sizing: border-box; transform-origin: 0 0; margin: 0; }
+section * { box-sizing: border-box; margin: 0; }
+section ul, section ol { margin: 0; }
+section h1, section h2, section h3, section p { margin: 0; }
+x-shape { display: block; }
+x-shape[kind="arrow-right"] { clip-path: polygon(0 30%, 60% 30%, 60% 0, 100% 50%, 60% 100%, 60% 70%, 0 70%); }
+#bar { position: fixed; left: 0; bottom: 0; height: 3px; background: #A8322A; transition: width .25s; z-index: 5; }
+#hud { position: fixed; right: 14px; bottom: 10px; z-index: 5; font: 13px/1 -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif; color: #CFC3AE; display: flex; gap: 10px; align-items: center; }
+#hud a, #hud button { color: #CFC3AE; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 6px; padding: 5px 9px; font: inherit; cursor: pointer; text-decoration: none; }
+#hud a:hover, #hud button:hover { color: #fff; }
+body.scroll { overflow: auto; }
+body.scroll #deck { position: static; padding: 12px 0 40px; }
+body.scroll .slot { position: relative; display: block; margin: 0 auto 12px; }
+body.scroll .fragment { opacity: 1; }
+body.scroll #bar, body.scroll #hud .nav { display: none; }
+body.scroll #hud { position: static; justify-content: center; padding: 0 0 24px; }
+
+:root {
+  --ink: #1F1A17;
+  --paper: #F5F0E6;
+  --paper2: #EAE2D3;
+  --card: #FBF8F2;
+  --red: #A8322A;
+  --muted: #5A4F45;
+  --line: #C9BBA4;
+  --night: #1F1A17;
+  --night-text: #F0E8DA;
+  --night-muted: #CFC3AE;
+}
+body { font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; }
+section {
+  background: var(--paper);
+  color: var(--ink);
+  padding: 128px 128px 160px;
+  font-size: 30px;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  counter-increment: page;
+}
+section.alt { background: var(--paper2); }
+section.dark { background: var(--night); color: var(--night-text); justify-content: center; }
+.head { display: flex; flex-direction: column; gap: 8px; }
+.eyebrow { font-size: 24px; color: var(--red); letter-spacing: 4px; font-weight: 700; }
+section.dark .eyebrow { color: #E08A6E; }
+h1 { font-family: 'MarginaliaSerif', 'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Source Han Serif SC', 'SimSun', serif; font-size: 120px; font-weight: 900; line-height: 1.15; }
+h2 { font-family: 'MarginaliaSerif', 'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Source Han Serif SC', 'SimSun', serif; font-size: 56px; font-weight: 700; line-height: 1.3; }
+h3 { font-family: 'MarginaliaSerif', 'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Source Han Serif SC', 'SimSun', serif; font-size: 36px; font-weight: 700; line-height: 1.35; color: var(--ink); }
+.lead { font-size: 36px; color: var(--muted); line-height: 1.55; }
+section.dark .lead { color: var(--night-muted); }
+.body { font-size: 30px; line-height: 1.6; }
+.small { font-size: 24px; color: var(--muted); line-height: 1.5; }
+.quote { font-family: 'MarginaliaSerif', 'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Source Han Serif SC', 'SimSun', serif; font-size: 44px; line-height: 1.5; font-weight: 600; }
+.big { font-family: 'MarginaliaSerif', 'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Source Han Serif SC', 'SimSun', serif; font-size: 72px; font-weight: 900; color: var(--red); line-height: 1.1; }
+.red { color: var(--red); }
+.row { display: flex; gap: 48px; align-items: flex-start; }
+.row.mid { align-items: center; }
+.col { flex: 1; display: flex; flex-direction: column; gap: 20px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; }
+.grid4 { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 24px; }
+.card {
+  background: var(--card);
+  border: 2px solid var(--line);
+  border-radius: 12px;
+  padding: 28px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.card.hz { flex-direction: row; align-items: center; gap: 24px; }
+.card .name { font-family: 'MarginaliaSerif', 'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Source Han Serif SC', 'SimSun', serif; font-size: 48px; font-weight: 900; line-height: 1.2; }
+.card .meta { font-size: 26px; color: var(--muted); line-height: 1.5; }
+.card .txt { font-size: 28px; line-height: 1.55; }
+.card .src { font-size: 24px; color: var(--red); line-height: 1.4; }
+.card .q { font-family: 'MarginaliaSerif', 'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Source Han Serif SC', 'SimSun', serif; font-size: 36px; font-weight: 600; line-height: 1.45; }
+ul.pts { font-size: 30px; line-height: 1.55; padding-left: 36px; }
+ul.pts li { margin-bottom: 12px; }
+ol.pts { font-size: 30px; line-height: 1.55; padding-left: 44px; }
+ol.pts li { margin-bottom: 12px; }
+table { width: 100%; font-size: 28px; color: var(--ink); line-height: 1.45; }
+th, td { padding: 12px 18px; text-align: left; }
+thead tr, tr.th { background: var(--paper2); }
+section.alt tr.th { background: var(--card); }
+.sym { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.sym .lab { font-family: 'MarginaliaSerif', 'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Source Han Serif SC', 'SimSun', serif; font-size: 28px; font-weight: 700; line-height: 1.2; }
+.sym .mo { font-size: 24px; color: var(--muted); line-height: 1.2; }
+.stage { display: flex; flex-direction: column; gap: 20px; align-items: center; }
+.stage .tt { font-size: 26px; color: var(--red); font-weight: 700; letter-spacing: 2px; }
+.syms { display: flex; gap: 20px; align-items: flex-end; }
+.band { background: var(--card); border-left: 8px solid var(--red); padding: 20px 28px; font-size: 28px; line-height: 1.55; }
+section.alt .band { background: var(--paper); }
+.lines { display: flex; flex-direction: column; gap: 24px; }
+.ln { display: flex; align-items: center; gap: 24px; }
+.ln .lab { font-family: 'MarginaliaSerif', 'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Source Han Serif SC', 'SimSun', serif; font-size: 30px; font-weight: 700; width: 110px; line-height: 1.2; }
+.pair { display: flex; align-items: center; gap: 40px; }
+.hx { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.hx .lab { font-family: 'MarginaliaSerif', 'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Source Han Serif SC', 'SimSun', serif; font-size: 36px; font-weight: 700; line-height: 1.2; }
+.hx .mo { font-size: 24px; color: var(--muted); line-height: 1.2; }
+.arrow { width: 90px; height: 44px; background: var(--red); }
+.poem { font-family: 'MarginaliaSerif', 'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Source Han Serif SC', 'SimSun', serif; font-size: 40px; line-height: 1.8; font-weight: 600; }
+.qa { display: flex; flex-direction: column; gap: 4px; }
+.qa .qq { font-size: 32px; font-weight: 700; line-height: 1.5; }
+.qa .aa { font-size: 28px; color: var(--red); line-height: 1.5; }
+.pg { position: absolute; right: 128px; bottom: 64px; width: 120px; text-align: right; font-size: 24px; color: var(--muted); }
+.pg::after { content: counter(page); }
+section.dark .pg { color: var(--night-muted); }
+.rise { animation: rise 600ms ease both; animation-delay: calc(var(--i, 0) * 120ms); }
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } }
+.fragment { opacity: 0; }
+.fragment.visible { opacity: 1; transition: opacity 300ms ease; }
+.cover-row { display: flex; align-items: center; justify-content: space-between; gap: 64px; }
+section.cover { justify-content: center; }
+.hxpair { display: flex; gap: 56px; }
+
+</style>
+</head>
+<body>
+<div id="deck">
+<div class="slot"><section id="cover" class="cover">
+<div class="cover-row">
+<div class="col">
+<p class="eyebrow">自学讲义 · 从零开始</p>
+<h1>易经<br>由浅入深</h1>
+<p class="lead">符号 → 经文 → 卦与卦的结构 → 用法</p>
+</div>
+<div class="hxpair">
+<div class="hx"><svg aria-label="乾卦，六条阳爻" width="240" height="264" viewBox="0 0 240 264" fill="#1F1A17"><rect x="0" y="0" width="240" height="24"/><rect x="0" y="48" width="240" height="24"/><rect x="0" y="96" width="240" height="24"/><rect x="0" y="144" width="240" height="24"/><rect x="0" y="192" width="240" height="24"/><rect x="0" y="240" width="240" height="24"/></svg><p class="lab">乾</p></div>
+<div class="hx"><svg aria-label="坤卦，六条阴爻" width="240" height="264" viewBox="0 0 240 264" fill="#A8322A"><rect x="0" y="0" width="104" height="24"/><rect x="136" y="0" width="104" height="24"/><rect x="0" y="48" width="104" height="24"/><rect x="136" y="48" width="104" height="24"/><rect x="0" y="96" width="104" height="24"/><rect x="136" y="96" width="104" height="24"/><rect x="0" y="144" width="104" height="24"/><rect x="136" y="144" width="104" height="24"/><rect x="0" y="192" width="104" height="24"/><rect x="136" y="192" width="104" height="24"/><rect x="0" y="240" width="104" height="24"/><rect x="136" y="240" width="104" height="24"/></svg><p class="lab">坤</p></div>
+</div>
+</div>
+</section></div>
+<div class="slot"><section id="what">
+<div class="head"><p class="eyebrow">入门 · 01</p><h2>《易经》是一本什么书</h2></div>
+<div class="row">
+<div class="col">
+<p class="quote">用 64 个符号，讲变化怎么发生，人在变化里该怎么做。</p>
+<p class="body">先秦典籍，儒家把它排在群经之首。最早是周代占筮用的书，战国到汉代陆续有人给它写解释（「传」），从此成了一部讲天道和人事的哲学书。</p>
+<p class="small">《周易》《易经》两个叫法今天混用。严格说，「周易」指整本书，「易经」有时只指卦爻辞那部分。</p>
+</div>
+<div class="col">
+<div class="card rise" style="--i:1"><h3>简易</h3><p class="txt">天地的道理说穿了不复杂，一阴一阳就够用。</p></div>
+<div class="card rise" style="--i:2"><h3>变易</h3><p class="txt">万物时时在变，卦和爻就是记录变化的符号。</p></div>
+<div class="card rise" style="--i:3"><h3>不易</h3><p class="txt">变化本身有不变的规律，可以认识、可以依循。</p></div>
+<p class="small">「易一名而含三义」，郑玄语，见孔颖达《周易正义·序》</p>
+</div>
+</div>
+</section></div>
+<div class="slot"><section id="origin" class="alt">
+<div class="head"><p class="eyebrow">入门 · 02</p><h2>谁写的：「人更三圣，世历三古」</h2></div>
+<table>
+<tr class="th"><th style="width:14%">人物</th><th style="width:43%">传统说法</th><th style="width:43%">今天学界的看法</th></tr>
+<tr><td>伏羲</td><td>仰观天象、俯察地理，画出八卦</td><td>上古传说，无法考证</td></tr>
+<tr><td>周文王</td><td>把八卦两两相重成 64 卦，写卦辞</td><td>经文大约成于西周初到中期</td></tr>
+<tr><td>周公</td><td>写爻辞（一说也是文王）</td><td>多半整理自当时的占筮记录</td></tr>
+<tr><td>孔子</td><td>作「十翼」解释经文</td><td>多认为成于战国到汉初，非一人一时</td></tr>
+</table>
+<div class="band">考古线索：商周甲骨和青铜器上的「数字卦」（1978 年张政烺释读）；长沙马王堆帛书《周易》（1973 年出土，卦序和今本不同）；上博楚竹书《周易》（战国）。</div>
+<p class="small">「人更三圣，世历三古」出自《汉书·艺文志》。</p>
+</section></div>
+<div class="slot"><section id="structure">
+<div class="head"><p class="eyebrow">入门 · 03</p><h2>经和传：一本书的两层</h2></div>
+<div class="row">
+<div class="card" style="flex:1">
+<p class="src">经</p>
+<p class="big">64 卦 · 384 爻</p>
+<ul class="pts">
+<li>每卦：卦画、卦名、一段卦辞</li>
+<li>每爻一句爻辞；乾、坤另有「用九」「用六」</li>
+<li>上经 30 卦（乾 → 离）</li>
+<li>下经 34 卦（咸 → 未济）</li>
+</ul>
+</div>
+<div class="card" style="flex:1.3">
+<p class="src">传，也叫「十翼」</p>
+<table>
+<tr><td style="width:34%">彖传（上下）</td><td>解释卦辞</td></tr>
+<tr><td>象传（上下）</td><td>大象讲整卦，小象讲每一爻</td></tr>
+<tr><td>文言</td><td>专讲乾、坤两卦</td></tr>
+<tr><td>系辞（上下）</td><td>全书总论，名句最多</td></tr>
+<tr><td>说卦</td><td>八卦各取什么象</td></tr>
+<tr><td>序卦</td><td>卦为什么是这个顺序</td></tr>
+<tr><td>杂卦</td><td>两两对比，一句话说一卦</td></tr>
+</table>
+</div>
+</div>
+<p class="small">今天的通行本把彖、象、文言拆开附在各卦下面，所以翻到一卦，经和传可以对照着看。</p>
+</section></div>
+<div class="slot"><section id="yinyang" class="alt">
+<div class="head"><p class="eyebrow">符号 · 04</p><h2>从一条线到八卦</h2></div>
+<p class="quote">太极生两仪，两仪生四象，四象生八卦。<span class="red">《系辞上》</span></p>
+<div class="row" style="justify-content:space-between; align-items:flex-end">
+<div class="stage"><p class="tt">两仪</p><div class="syms">
+<div class="sym"><svg aria-label="阳爻" width="80" height="12" viewBox="0 0 80 12" fill="#1F1A17"><rect x="0" y="0" width="80" height="12"/></svg><p class="lab">阳</p></div>
+<div class="sym"><svg aria-label="阴爻" width="80" height="12" viewBox="0 0 80 12" fill="#1F1A17"><rect x="0" y="0" width="34" height="12"/><rect x="46" y="0" width="34" height="12"/></svg><p class="lab">阴</p></div>
+</div></div>
+<div class="stage"><p class="tt">四象</p><div class="syms">
+<div class="sym"><svg aria-label="太阳" width="80" height="36" viewBox="0 0 80 36" fill="#1F1A17"><rect x="0" y="0" width="80" height="12"/><rect x="0" y="24" width="80" height="12"/></svg><p class="lab">太阳</p></div>
+<div class="sym"><svg aria-label="少阴" width="80" height="36" viewBox="0 0 80 36" fill="#1F1A17"><rect x="0" y="0" width="34" height="12"/><rect x="46" y="0" width="34" height="12"/><rect x="0" y="24" width="80" height="12"/></svg><p class="lab">少阴</p></div>
+<div class="sym"><svg aria-label="少阳" width="80" height="36" viewBox="0 0 80 36" fill="#1F1A17"><rect x="0" y="0" width="80" height="12"/><rect x="0" y="24" width="34" height="12"/><rect x="46" y="24" width="34" height="12"/></svg><p class="lab">少阳</p></div>
+<div class="sym"><svg aria-label="太阴" width="80" height="36" viewBox="0 0 80 36" fill="#1F1A17"><rect x="0" y="0" width="34" height="12"/><rect x="46" y="0" width="34" height="12"/><rect x="0" y="24" width="34" height="12"/><rect x="46" y="24" width="34" height="12"/></svg><p class="lab">太阴</p></div>
+</div></div>
+<div class="stage"><p class="tt">八卦</p><div class="syms">
+<div class="sym"><svg aria-label="乾" width="80" height="60" viewBox="0 0 80 60" fill="#1F1A17"><rect x="0" y="0" width="80" height="12"/><rect x="0" y="24" width="80" height="12"/><rect x="0" y="48" width="80" height="12"/></svg><p class="lab">乾</p></div>
+<div class="sym"><svg aria-label="兑" width="80" height="60" viewBox="0 0 80 60" fill="#1F1A17"><rect x="0" y="0" width="34" height="12"/><rect x="46" y="0" width="34" height="12"/><rect x="0" y="24" width="80" height="12"/><rect x="0" y="48" width="80" height="12"/></svg><p class="lab">兑</p></div>
+<div class="sym"><svg aria-label="离" width="80" height="60" viewBox="0 0 80 60" fill="#1F1A17"><rect x="0" y="0" width="80" height="12"/><rect x="0" y="24" width="34" height="12"/><rect x="46" y="24" width="34" height="12"/><rect x="0" y="48" width="80" height="12"/></svg><p class="lab">离</p></div>
+<div class="sym"><svg aria-label="震" width="80" height="60" viewBox="0 0 80 60" fill="#1F1A17"><rect x="0" y="0" width="34" height="12"/><rect x="46" y="0" width="34" height="12"/><rect x="0" y="24" width="34" height="12"/><rect x="46" y="24" width="34" height="12"/><rect x="0" y="48" width="80" height="12"/></svg><p class="lab">震</p></div>
+<div class="sym"><svg aria-label="巽" width="80" height="60" viewBox="0 0 80 60" fill="#1F1A17"><rect x="0" y="0" width="80" height="12"/><rect x="0" y="24" width="80" height="12"/><rect x="0" y="48" width="34" height="12"/><rect x="46" y="48" width="34" height="12"/></svg><p class="lab">巽</p></div>
+<div class="sym"><svg aria-label="坎" width="80" height="60" viewBox="0 0 80 60" fill="#1F1A17"><rect x="0" y="0" width="34" height="12"/><rect x="46" y="0" width="34" height="12"/><rect x="0" y="24" width="80" height="12"/><rect x="0" y="48" width="34" height="12"/><rect x="46" y="48" width="34" height="12"/></svg><p class="lab">坎</p></div>
+<div class="sym"><svg aria-label="艮" width="80" height="60" viewBox="0 0 80 60" fill="#1F1A17"><rect x="0" y="0" width="80" height="12"/><rect x="0" y="24" width="34" height="12"/><rect x="46" y="24" width="34" height="12"/><rect x="0" y="48" width="34" height="12"/><rect x="46" y="48" width="34" height="12"/></svg><p class="lab">艮</p></div>
+<div class="sym"><svg aria-label="坤" width="80" height="60" viewBox="0 0 80 60" fill="#1F1A17"><rect x="0" y="0" width="34" height="12"/><rect x="46" y="0" width="34" height="12"/><rect x="0" y="24" width="34" height="12"/><rect x="46" y="24" width="34" height="12"/><rect x="0" y="48" width="34" height="12"/><rect x="46" y="48" width="34" height="12"/></svg><p class="lab">坤</p></div>
+</div></div>
+</div>
+<div class="band">一条长横是阳爻（刚、动），断开的是阴爻（柔、静）。每往上加一条线，种类翻一倍：2 → 4 → 8。两个八卦再叠起来，就是 64 卦。</div>
+</section></div>
+<div class="slot"><section id="bagua">
+<div class="head"><p class="eyebrow">符号 · 05</p><h2>八卦：八种基本的「象」</h2></div>
+<div class="grid4">
+<div class="card hz"><svg aria-label="乾" width="120" height="60" viewBox="0 0 120 60" fill="#1F1A17"><rect x="0" y="0" width="120" height="12"/><rect x="0" y="24" width="120" height="12"/><rect x="0" y="48" width="120" height="12"/></svg><div class="col" style="gap:4px"><p class="name">乾</p><p class="meta">天 · 健<br>父 · 西北</p></div></div>
+<div class="card hz"><svg aria-label="兑" width="120" height="60" viewBox="0 0 120 60" fill="#1F1A17"><rect x="0" y="0" width="52" height="12"/><rect x="68" y="0" width="52" height="12"/><rect x="0" y="24" width="120" height="12"/><rect x="0" y="48" width="120" height="12"/></svg><div class="col" style="gap:4px"><p class="name">兑</p><p class="meta">泽 · 悦<br>少女 · 西</p></div></div>
+<div class="card hz"><svg aria-label="离" width="120" height="60" viewBox="0 0 120 60" fill="#1F1A17"><rect x="0" y="0" width="120" height="12"/><rect x="0" y="24" width="52" height="12"/><rect x="68" y="24" width="52" height="12"/><rect x="0" y="48" width="120" height="12"/></svg><div class="col" style="gap:4px"><p class="name">离</p><p class="meta">火 · 丽<br>中女 · 南</p></div></div>
+<div class="card hz"><svg aria-label="震" width="120" height="60" viewBox="0 0 120 60" fill="#1F1A17"><rect x="0" y="0" width="52" height="12"/><rect x="68" y="0" width="52" height="12"/><rect x="0" y="24" width="52" height="12"/><rect x="68" y="24" width="52" height="12"/><rect x="0" y="48" width="120" height="12"/></svg><div class="col" style="gap:4px"><p class="name">震</p><p class="meta">雷 · 动<br>长男 · 东</p></div></div>
+<div class="card hz"><svg aria-label="巽" width="120" height="60" viewBox="0 0 120 60" fill="#1F1A17"><rect x="0" y="0" width="120" height="12"/><rect x="0" y="24" width="120" height="12"/><rect x="0" y="48" width="52" height="12"/><rect x="68" y="48" width="52" height="12"/></svg><div class="col" style="gap:4px"><p class="name">巽</p><p class="meta">风 · 入<br>长女 · 东南</p></div></div>
+<div class="card hz"><svg aria-label="坎" width="120" height="60" viewBox="0 0 120 60" fill="#1F1A17"><rect x="0" y="0" width="52" height="12"/><rect x="68" y="0" width="52" height="12"/><rect x="0" y="24" width="120" height="12"/><rect x="0" y="48" width="52" height="12"/><rect x="68" y="48" width="52" height="12"/></svg><div class="col" style="gap:4px"><p class="name">坎</p><p class="meta">水 · 陷<br>中男 · 北</p></div></div>
+<div class="card hz"><svg aria-label="艮" width="120" height="60" viewBox="0 0 120 60" fill="#1F1A17"><rect x="0" y="0" width="120" height="12"/><rect x="0" y="24" width="52" height="12"/><rect x="68" y="24" width="52" height="12"/><rect x="0" y="48" width="52" height="12"/><rect x="68" y="48" width="52" height="12"/></svg><div class="col" style="gap:4px"><p class="name">艮</p><p class="meta">山 · 止<br>少男 · 东北</p></div></div>
+<div class="card hz"><svg aria-label="坤" width="120" height="60" viewBox="0 0 120 60" fill="#1F1A17"><rect x="0" y="0" width="52" height="12"/><rect x="68" y="0" width="52" height="12"/><rect x="0" y="24" width="52" height="12"/><rect x="68" y="24" width="52" height="12"/><rect x="0" y="48" width="52" height="12"/><rect x="68" y="48" width="52" height="12"/></svg><div class="col" style="gap:4px"><p class="name">坤</p><p class="meta">地 · 顺<br>母 · 西南</p></div></div>
+</div>
+<div class="band">朱熹《八卦取象歌》：乾三连，坤六断；震仰盂，艮覆碗；离中虚，坎中满；兑上缺，巽下断。</div>
+<p class="small">每格第一行是自然之象和性情（出自《说卦》），第二行是家庭角色和方位（方位按「后天八卦」）。</p>
+</section></div>
+<div class="slot"><section id="chonggua" class="alt">
+<div class="head"><p class="eyebrow">符号 · 06</p><h2>两卦相叠：六十四卦</h2></div>
+<div class="row mid">
+<div class="pair" style="gap:32px">
+<svg aria-label="泰卦：上坤下乾" width="240" height="264" viewBox="0 0 240 264" fill="#1F1A17"><rect x="0" y="0" width="104" height="24" fill="#A8322A"/><rect x="136" y="0" width="104" height="24" fill="#A8322A"/><rect x="0" y="48" width="104" height="24" fill="#A8322A"/><rect x="136" y="48" width="104" height="24" fill="#A8322A"/><rect x="0" y="96" width="104" height="24" fill="#A8322A"/><rect x="136" y="96" width="104" height="24" fill="#A8322A"/><rect x="0" y="144" width="240" height="24"/><rect x="0" y="192" width="240" height="24"/><rect x="0" y="240" width="240" height="24"/></svg>
+<div style="display:flex; flex-direction:column; justify-content:space-between; height:264px; width:300px">
+<p class="body"><span class="red"><b>外卦（上）</b></span><br>坤 · 地</p>
+<p class="body"><b>内卦（下）</b><br>乾 · 天</p>
+</div>
+</div>
+<div class="col">
+<ul class="pts">
+<li>下面三爻叫内卦（下卦），上面三爻叫外卦（上卦）。</li>
+<li>8 × 8 = 64：每个八卦都能和自己或别的八卦相叠。</li>
+<li>全名读法：上卦的象 + 下卦的象 + 卦名。上坤（地）下乾（天）读作「地天泰」，上坎（水）下震（雷）读作「水雷屯」。</li>
+<li>上下是同一个八卦的叫「纯卦」，共 8 个：「乾为天」「坤为地」「坎为水」……</li>
+</ul>
+</div>
+</div>
+<div class="band">为什么地在上反而叫「泰」？地气下降、天气上升，上下相交，所以通泰。反过来天在上、地在下，各走各的，叫「否」。</div>
+</section></div>
+<div class="slot"><section id="yaowei">
+<div class="head"><p class="eyebrow">符号 · 07</p><h2>六个位置：爻位</h2></div>
+<div class="row mid">
+<div class="lines">
+<div class="ln"><p class="lab">上六</p><svg aria-label="阴爻" width="240" height="24" viewBox="0 0 240 24" fill="#A8322A"><rect x="0" y="0" width="104" height="24"/><rect x="136" y="0" width="104" height="24"/></svg></div>
+<div class="ln"><p class="lab">九五</p><svg aria-label="阳爻" width="240" height="24" viewBox="0 0 240 24" fill="#1F1A17"><rect x="0" y="0" width="240" height="24"/></svg></div>
+<div class="ln"><p class="lab">六四</p><svg aria-label="阴爻" width="240" height="24" viewBox="0 0 240 24" fill="#A8322A"><rect x="0" y="0" width="104" height="24"/><rect x="136" y="0" width="104" height="24"/></svg></div>
+<div class="ln"><p class="lab">九三</p><svg aria-label="阳爻" width="240" height="24" viewBox="0 0 240 24" fill="#1F1A17"><rect x="0" y="0" width="240" height="24"/></svg></div>
+<div class="ln"><p class="lab">六二</p><svg aria-label="阴爻" width="240" height="24" viewBox="0 0 240 24" fill="#A8322A"><rect x="0" y="0" width="104" height="24"/><rect x="136" y="0" width="104" height="24"/></svg></div>
+<div class="ln"><p class="lab">初九</p><svg aria-label="阳爻" width="240" height="24" viewBox="0 0 240 24" fill="#1F1A17"><rect x="0" y="0" width="240" height="24"/></svg></div>
+<p class="small">既济卦，从下往上读</p>
+</div>
+<div class="col">
+<ul class="pts">
+<li>从下往上数：初、二、三、四、五、上。</li>
+<li>阳爻称「九」，阴爻称「六」，所以叫「初九」「六二」「九五」「上六」。</li>
+<li><b>中</b>：二、五分别在内外卦正中，最受重视；五是「君位」。</li>
+<li><b>正</b>（当位）：阳爻在初、三、五，阴爻在二、四、上。</li>
+<li><b>应</b>：初与四、二与五、三与上，一阴一阳叫「有应」。</li>
+<li><b>比</b>：相邻两爻之间的关系。</li>
+</ul>
+</div>
+</div>
+<div class="band">左图的既济卦六爻全部当位、全部有应，64 卦里只有它一个。它的综卦未济正好相反：六爻全不当位，但全部有应。</div>
+</section></div>
+<div class="slot"><section id="binary" class="alt">
+<div class="head"><p class="eyebrow">符号 · 08</p><h2>换个眼光：一卦就是一个 6 位二进制数</h2></div>
+<div class="row" style="justify-content:space-between">
+<div class="hx"><svg aria-label="乾" width="120" height="132" viewBox="0 0 120 132" fill="#1F1A17"><rect x="0" y="0" width="120" height="12"/><rect x="0" y="24" width="120" height="12"/><rect x="0" y="48" width="120" height="12"/><rect x="0" y="72" width="120" height="12"/><rect x="0" y="96" width="120" height="12"/><rect x="0" y="120" width="120" height="12"/></svg><p class="lab">乾</p><p class="mo">111111 = 63</p></div>
+<div class="hx"><svg aria-label="泰" width="120" height="132" viewBox="0 0 120 132" fill="#1F1A17"><rect x="0" y="0" width="52" height="12"/><rect x="68" y="0" width="52" height="12"/><rect x="0" y="24" width="52" height="12"/><rect x="68" y="24" width="52" height="12"/><rect x="0" y="48" width="52" height="12"/><rect x="68" y="48" width="52" height="12"/><rect x="0" y="72" width="120" height="12"/><rect x="0" y="96" width="120" height="12"/><rect x="0" y="120" width="120" height="12"/></svg><p class="lab">泰</p><p class="mo">111000 = 56</p></div>
+<div class="hx"><svg aria-label="屯" width="120" height="132" viewBox="0 0 120 132" fill="#1F1A17"><rect x="0" y="0" width="52" height="12"/><rect x="68" y="0" width="52" height="12"/><rect x="0" y="24" width="120" height="12"/><rect x="0" y="48" width="52" height="12"/><rect x="68" y="48" width="52" height="12"/><rect x="0" y="72" width="52" height="12"/><rect x="68" y="72" width="52" height="12"/><rect x="0" y="96" width="52" height="12"/><rect x="68" y="96" width="52" height="12"/><rect x="0" y="120" width="120" height="12"/></svg><p class="lab">屯</p><p class="mo">100010 = 34</p></div>
+<div class="hx"><svg aria-label="坤" width="120" height="132" viewBox="0 0 120 132" fill="#1F1A17"><rect x="0" y="0" width="52" height="12"/><rect x="68" y="0" width="52" height="12"/><rect x="0" y="24" width="52" height="12"/><rect x="68" y="24" width="52" height="12"/><rect x="0" y="48" width="52" height="12"/><rect x="68" y="48" width="52" height="12"/><rect x="0" y="72" width="52" height="12"/><rect x="68" y="72" width="52" height="12"/><rect x="0" y="96" width="52" height="12"/><rect x="68" y="96" width="52" height="12"/><rect x="0" y="120" width="52" height="12"/><rect x="68" y="120" width="52" height="12"/></svg><p class="lab">坤</p><p class="mo">000000 = 0</p></div>
+</div>
+<ul class="pts">
+<li>阳记 1、阴记 0，从初爻读到上爻。64 卦正好是 0 到 63。</li>
+<li>1703 年莱布尼茨发表二进制论文，提到传教士白晋寄来的邵雍「先天六十四卦图」：按那张图的次序，从乾到坤恰好是 63 倒数到 0。</li>
+<li>这么看的好处：后面讲的错卦就是按位取反，综卦就是 6 位倒过来读。卦和卦的关系都能用程序算出来。</li>
+</ul>
+</section></div>
+<div class="slot"><section id="qian">
+<div class="head"><p class="eyebrow">读经文 · 09</p><h2>读一个卦：乾</h2></div>
+<table style="font-size:26px">
+<tr class="th"><th style="width:12%">位置</th><th style="width:46%">原文</th><th style="width:42%">大意</th></tr>
+<tr><td>卦辞</td><td>元亨利贞。</td><td>大通，宜守正</td></tr>
+<tr><td>初九</td><td>潜龙勿用。</td><td>时机未到，藏而不用</td></tr>
+<tr><td>九二</td><td>见龙在田，利见大人。</td><td>初露头角，宜得贵人</td></tr>
+<tr><td>九三</td><td>君子终日乾乾，夕惕若厉，无咎。</td><td>白天勤勉，晚上警惕</td></tr>
+<tr><td>九四</td><td>或跃在渊，无咎。</td><td>可进可退，自己掂量</td></tr>
+<tr><td>九五</td><td>飞龙在天，利见大人。</td><td>正当其位，大有作为</td></tr>
+<tr><td>上九</td><td>亢龙有悔。</td><td>过了头，必有懊悔</td></tr>
+<tr><td>用九</td><td>见群龙无首，吉。</td><td>群龙不争为首，吉</td></tr>
+</table>
+<p class="body">龙从潜伏、出现、飞腾到过头，六爻是一件事从开始到结束的六个阶段。读任何一卦都可以先这样看：它讲什么事，六爻各在哪个阶段。</p>
+</section></div>
+<div class="slot"><section id="terms" class="alt">
+<div class="head"><p class="eyebrow">读经文 · 10</p><h2>常见断语怎么理解</h2></div>
+<div class="row">
+<div class="col" style="flex:1.4">
+<table>
+<tr class="th"><th style="width:28%">词</th><th>意思</th></tr>
+<tr><td>元亨利贞</td><td>元＝大、开始；亨＝通；利＝适宜；贞＝正，古义是占问</td></tr>
+<tr><td>吉 / 凶</td><td>得 / 失</td></tr>
+<tr><td>悔</td><td>事后懊悔；懊悔了会往好处转</td></tr>
+<tr><td>吝</td><td>难堪、小麻烦；不改会往坏处走</td></tr>
+<tr><td>厉</td><td>有危险，要警惕</td></tr>
+<tr><td>无咎</td><td>没有过失，多指能补救所以无过</td></tr>
+</table>
+</div>
+<div class="col">
+<div class="card"><p class="q">吉凶者，失得之象也；悔吝者，忧虞之象也。</p><p class="src">《系辞上》</p></div>
+<div class="card"><p class="q">无咎者，善补过也。</p><p class="src">《系辞上》</p></div>
+</div>
+</div>
+</section></div>
+<div class="slot"><section id="quotes">
+<div class="head"><p class="eyebrow">读经文 · 11</p><h2>几句常被引用的话</h2></div>
+<div class="grid3">
+<div class="card rise" style="--i:0"><p class="q">天行健，君子以自强不息。</p><p class="src">乾 · 大象</p></div>
+<div class="card rise" style="--i:1"><p class="q">地势坤，君子以厚德载物。</p><p class="src">坤 · 大象</p></div>
+<div class="card rise" style="--i:2"><p class="q">穷则变，变则通，通则久。</p><p class="src">《系辞下》</p></div>
+<div class="card rise" style="--i:3"><p class="q">一阴一阳之谓道。</p><p class="src">《系辞上》</p></div>
+<div class="card rise" style="--i:4"><p class="q">积善之家，必有余庆。</p><p class="src">坤 · 文言</p></div>
+<div class="card rise" style="--i:5"><p class="q">二人同心，其利断金。</p><p class="src">《系辞上》</p></div>
+</div>
+<p class="small">清华大学校训「自强不息，厚德载物」就取自乾、坤两卦的大象。大象的句式都是「某象 + 君子以……」：先说自然，再说人该怎么做。</p>
+</section></div>
+<div class="slot"><section id="names" class="alt">
+<div class="head"><p class="eyebrow">读经文 · 12</p><h2>六十四卦卦名：先背一首歌</h2></div>
+<div class="row">
+<div class="col">
+<p class="src red" style="font-size:26px; font-weight:700">上经 · 30 卦</p>
+<p class="poem">乾坤屯蒙需讼师，比小畜兮履泰否，<br>同人大有谦豫随，蛊临观兮噬嗑贲，<br>剥复无妄大畜颐，大过坎离三十备。</p>
+</div>
+<div class="col">
+<p class="src red" style="font-size:26px; font-weight:700">下经 · 34 卦</p>
+<p class="poem">咸恒遁兮及大壮，晋与明夷家人睽，<br>蹇解损益夬姤萃，升困井革鼎震继，<br>艮渐归妹丰旅巽，兑涣节兮中孚至，<br>小过既济兼未济，是为下经三十四。</p>
+</div>
+</div>
+<p class="small">朱熹《周易本义》卷首的「卦名次序歌」。「兮」「及」「与」「兼」「继」「至」「备」是衬字，不是卦名。</p>
+</section></div>
+<div class="slot"><section id="turn" class="dark" data-transition="fade">
+<p class="eyebrow">结构 · 13</p>
+<h1 style="font-size:96px">64 个卦<br>不是 64 个孤岛</h1>
+<p class="lead" style="max-width:1300px">错、综、内外、互卦、卦序，把它们连成一张网。读懂这张网，才算读懂易经的结构。</p>
+</section></div>
+<div class="slot"><section id="cuo">
+<div class="head"><p class="eyebrow">结构 · 14</p><h2>错卦：六爻阴阳全反</h2></div>
+<div class="row mid">
+<div class="pair">
+<div class="hx"><svg aria-label="屯卦" width="240" height="264" viewBox="0 0 240 264" fill="#1F1A17"><rect x="0" y="0" width="104" height="24"/><rect x="136" y="0" width="104" height="24"/><rect x="0" y="48" width="240" height="24"/><rect x="0" y="96" width="104" height="24"/><rect x="136" y="96" width="104" height="24"/><rect x="0" y="144" width="104" height="24"/><rect x="136" y="144" width="104" height="24"/><rect x="0" y="192" width="104" height="24"/><rect x="136" y="192" width="104" height="24"/><rect x="0" y="240" width="240" height="24"/></svg><p class="lab">屯</p><p class="mo">水雷屯</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="hx"><svg aria-label="鼎卦" width="240" height="264" viewBox="0 0 240 264" fill="#A8322A"><rect x="0" y="0" width="240" height="24"/><rect x="0" y="48" width="104" height="24"/><rect x="136" y="48" width="104" height="24"/><rect x="0" y="96" width="240" height="24"/><rect x="0" y="144" width="240" height="24"/><rect x="0" y="192" width="240" height="24"/><rect x="0" y="240" width="104" height="24"/><rect x="136" y="240" width="104" height="24"/></svg><p class="lab">鼎</p><p class="mo">火风鼎</p></div>
+</div>
+<div class="col">
+<ul class="pts">
+<li>每一爻阴变阳、阳变阴。二进制看就是按位取反。</li>
+<li>64 卦正好两两配成 <b>32 对</b>，没有哪一卦的错卦是它自己。</li>
+<li>汉代虞翻把这种关系叫「旁通」。</li>
+<li>常见读法：同一件事放在完全相反的条件下，会是什么样子。</li>
+</ul>
+</div>
+</div>
+</section></div>
+<div class="slot"><section id="zong" class="alt">
+<div class="head"><p class="eyebrow">结构 · 15</p><h2>综卦：整卦上下颠倒</h2></div>
+<div class="row mid">
+<div class="pair">
+<div class="hx"><svg aria-label="屯卦" width="240" height="264" viewBox="0 0 240 264" fill="#1F1A17"><rect x="0" y="0" width="104" height="24"/><rect x="136" y="0" width="104" height="24"/><rect x="0" y="48" width="240" height="24"/><rect x="0" y="96" width="104" height="24"/><rect x="136" y="96" width="104" height="24"/><rect x="0" y="144" width="104" height="24"/><rect x="136" y="144" width="104" height="24"/><rect x="0" y="192" width="104" height="24"/><rect x="136" y="192" width="104" height="24"/><rect x="0" y="240" width="240" height="24"/></svg><p class="lab">屯</p><p class="mo">水雷屯</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="hx"><svg aria-label="蒙卦" width="240" height="264" viewBox="0 0 240 264" fill="#A8322A"><rect x="0" y="0" width="240" height="24"/><rect x="0" y="48" width="104" height="24"/><rect x="136" y="48" width="104" height="24"/><rect x="0" y="96" width="104" height="24"/><rect x="136" y="96" width="104" height="24"/><rect x="0" y="144" width="104" height="24"/><rect x="136" y="144" width="104" height="24"/><rect x="0" y="192" width="240" height="24"/><rect x="0" y="240" width="104" height="24"/><rect x="136" y="240" width="104" height="24"/></svg><p class="lab">蒙</p><p class="mo">山水蒙</p></div>
+</div>
+<div class="col">
+<ul class="pts">
+<li>把卦整个倒过来看，也叫「覆卦」「反卦」。二进制看就是 6 位倒着读。</li>
+<li>56 卦两两成 <b>28 对</b>。</li>
+<li>有 8 卦倒过来还是自己：乾、坤、颐、大过、坎、离、中孚、小过。</li>
+<li>常见读法：换到对方的立场看同一件事。</li>
+</ul>
+</div>
+</div>
+<div class="band">屯是万物初生的艰难，倒过来的蒙是幼稚待启蒙。《序卦》：「屯者，物之始生也。物生必蒙，故受之以蒙。」</div>
+</section></div>
+<div class="slot"><section id="neiwai">
+<div class="head"><p class="eyebrow">结构 · 16</p><h2>内外对调与互卦</h2></div>
+<div class="grid2">
+<div class="card">
+<h3>内外对调：上下两个八卦换位置</h3>
+<div class="pair" style="gap:28px">
+<div class="hx"><svg aria-label="屯卦" width="120" height="132" viewBox="0 0 120 132" fill="#1F1A17"><rect x="0" y="0" width="52" height="12"/><rect x="68" y="0" width="52" height="12"/><rect x="0" y="24" width="120" height="12"/><rect x="0" y="48" width="52" height="12"/><rect x="68" y="48" width="52" height="12"/><rect x="0" y="72" width="52" height="12"/><rect x="68" y="72" width="52" height="12"/><rect x="0" y="96" width="52" height="12"/><rect x="68" y="96" width="52" height="12"/><rect x="0" y="120" width="120" height="12"/></svg><p class="mo">屯 · 水雷</p></div>
+<x-shape kind="arrow-right" class="arrow" style="width:64px; height:32px"></x-shape>
+<div class="hx"><svg aria-label="解卦" width="120" height="132" viewBox="0 0 120 132" fill="#A8322A"><rect x="0" y="0" width="52" height="12"/><rect x="68" y="0" width="52" height="12"/><rect x="0" y="24" width="52" height="12"/><rect x="68" y="24" width="52" height="12"/><rect x="0" y="48" width="120" height="12"/><rect x="0" y="72" width="52" height="12"/><rect x="68" y="72" width="52" height="12"/><rect x="0" y="96" width="120" height="12"/><rect x="0" y="120" width="52" height="12"/><rect x="68" y="120" width="52" height="12"/></svg><p class="mo">解 · 雷水</p></div>
+</div>
+<p class="txt">8 个纯卦对调后不变，其余 56 卦成 28 对。最有名的一对是泰和否：地天泰对调成天地否。</p>
+</div>
+<div class="card">
+<h3>互卦：一卦里面藏着的另一卦</h3>
+<div class="pair" style="gap:28px">
+<div class="hx"><svg aria-label="屯卦" width="120" height="132" viewBox="0 0 120 132" fill="#1F1A17"><rect x="0" y="0" width="52" height="12"/><rect x="68" y="0" width="52" height="12"/><rect x="0" y="24" width="120" height="12"/><rect x="0" y="48" width="52" height="12"/><rect x="68" y="48" width="52" height="12"/><rect x="0" y="72" width="52" height="12"/><rect x="68" y="72" width="52" height="12"/><rect x="0" y="96" width="52" height="12"/><rect x="68" y="96" width="52" height="12"/><rect x="0" y="120" width="120" height="12"/></svg><p class="mo">屯</p></div>
+<x-shape kind="arrow-right" class="arrow" style="width:64px; height:32px"></x-shape>
+<div class="hx"><svg aria-label="剥卦" width="120" height="132" viewBox="0 0 120 132" fill="#A8322A"><rect x="0" y="0" width="120" height="12"/><rect x="0" y="24" width="52" height="12"/><rect x="68" y="24" width="52" height="12"/><rect x="0" y="48" width="52" height="12"/><rect x="68" y="48" width="52" height="12"/><rect x="0" y="72" width="52" height="12"/><rect x="68" y="72" width="52" height="12"/><rect x="0" y="96" width="52" height="12"/><rect x="68" y="96" width="52" height="12"/><rect x="0" y="120" width="52" height="12"/><rect x="68" y="120" width="52" height="12"/></svg><p class="mo">剥 · 山地</p></div>
+</div>
+<p class="txt">二、三、四爻作下卦，三、四、五爻作上卦。64 卦的互卦只落在 16 个卦上。</p>
+</div>
+</div>
+<div class="band">泰否、随蛊、渐归妹、既济未济这 4 对，错卦和综卦恰好是同一个卦。</div>
+</section></div>
+<div class="slot"><section id="xugua" class="alt">
+<div class="head"><p class="eyebrow">结构 · 17</p><h2>卦序：两两一组，非覆即变</h2></div>
+<div class="row">
+<div class="col" style="flex:1.3">
+<ul class="pts">
+<li>通行本 64 卦两个一组，共 <b>32 组</b>。</li>
+<li><b>28 组互为综卦</b>（覆）：后一卦是前一卦倒过来。</li>
+<li><b>4 组倒过来还是自己</b>，就改用错卦（变）配对：乾坤、颐大过、坎离、中孚小过。</li>
+<li>唐代孔颖达《周易正义》概括为「二二相耦，非覆即变」。</li>
+<li>上经从乾坤起、到坎离止；下经从咸恒起、到既济未济止。</li>
+</ul>
+</div>
+<div class="col" style="gap:28px">
+<div class="pair" style="gap:20px">
+<div class="hx"><svg aria-label="屯" width="80" height="88" viewBox="0 0 80 88" fill="#1F1A17"><rect x="0" y="0" width="34" height="8"/><rect x="46" y="0" width="34" height="8"/><rect x="0" y="16" width="80" height="8"/><rect x="0" y="32" width="34" height="8"/><rect x="46" y="32" width="34" height="8"/><rect x="0" y="48" width="34" height="8"/><rect x="46" y="48" width="34" height="8"/><rect x="0" y="64" width="34" height="8"/><rect x="46" y="64" width="34" height="8"/><rect x="0" y="80" width="80" height="8"/></svg><p class="mo">屯</p></div>
+<div class="hx"><svg aria-label="蒙" width="80" height="88" viewBox="0 0 80 88" fill="#1F1A17"><rect x="0" y="0" width="80" height="8"/><rect x="0" y="16" width="34" height="8"/><rect x="46" y="16" width="34" height="8"/><rect x="0" y="32" width="34" height="8"/><rect x="46" y="32" width="34" height="8"/><rect x="0" y="48" width="34" height="8"/><rect x="46" y="48" width="34" height="8"/><rect x="0" y="64" width="80" height="8"/><rect x="0" y="80" width="34" height="8"/><rect x="46" y="80" width="34" height="8"/></svg><p class="mo">蒙</p></div>
+<p class="body" style="width:280px">第 3、4 卦：综</p>
+</div>
+<div class="pair" style="gap:20px">
+<div class="hx"><svg aria-label="坎" width="80" height="88" viewBox="0 0 80 88" fill="#A8322A"><rect x="0" y="0" width="34" height="8"/><rect x="46" y="0" width="34" height="8"/><rect x="0" y="16" width="80" height="8"/><rect x="0" y="32" width="34" height="8"/><rect x="46" y="32" width="34" height="8"/><rect x="0" y="48" width="34" height="8"/><rect x="46" y="48" width="34" height="8"/><rect x="0" y="64" width="80" height="8"/><rect x="0" y="80" width="34" height="8"/><rect x="46" y="80" width="34" height="8"/></svg><p class="mo">坎</p></div>
+<div class="hx"><svg aria-label="离" width="80" height="88" viewBox="0 0 80 88" fill="#A8322A"><rect x="0" y="0" width="80" height="8"/><rect x="0" y="16" width="34" height="8"/><rect x="46" y="16" width="34" height="8"/><rect x="0" y="32" width="80" height="8"/><rect x="0" y="48" width="80" height="8"/><rect x="0" y="64" width="34" height="8"/><rect x="46" y="64" width="34" height="8"/><rect x="0" y="80" width="80" height="8"/></svg><p class="mo">离</p></div>
+<p class="body" style="width:280px">第 29、30 卦：倒过来不变，改用错</p>
+</div>
+</div>
+</div>
+<div class="band">《序卦传》逐卦解释为什么这样排：「有天地，然后万物生焉……物之始生也，故受之以屯……物生必蒙，故受之以蒙。」</div>
+</section></div>
+<div class="slot"><section id="xiaoxi">
+<div class="head"><p class="eyebrow">结构 · 18</p><h2>十二消息卦：一年里的阴阳涨落</h2></div>
+<div class="row" style="justify-content:space-between; gap:20px">
+<div class="sym"><svg aria-label="复" width="80" height="88" viewBox="0 0 80 88" fill="#1F1A17"><rect x="0" y="0" width="34" height="8"/><rect x="46" y="0" width="34" height="8"/><rect x="0" y="16" width="34" height="8"/><rect x="46" y="16" width="34" height="8"/><rect x="0" y="32" width="34" height="8"/><rect x="46" y="32" width="34" height="8"/><rect x="0" y="48" width="34" height="8"/><rect x="46" y="48" width="34" height="8"/><rect x="0" y="64" width="34" height="8"/><rect x="46" y="64" width="34" height="8"/><rect x="0" y="80" width="80" height="8" fill="#A8322A"/></svg><p class="lab">复</p><p class="mo">十一月</p></div>
+<div class="sym"><svg aria-label="临" width="80" height="88" viewBox="0 0 80 88" fill="#1F1A17"><rect x="0" y="0" width="34" height="8"/><rect x="46" y="0" width="34" height="8"/><rect x="0" y="16" width="34" height="8"/><rect x="46" y="16" width="34" height="8"/><rect x="0" y="32" width="34" height="8"/><rect x="46" y="32" width="34" height="8"/><rect x="0" y="48" width="34" height="8"/><rect x="46" y="48" width="34" height="8"/><rect x="0" y="64" width="80" height="8" fill="#A8322A"/><rect x="0" y="80" width="80" height="8" fill="#A8322A"/></svg><p class="lab">临</p><p class="mo">十二月</p></div>
+<div class="sym"><svg aria-label="泰" width="80" height="88" viewBox="0 0 80 88" fill="#1F1A17"><rect x="0" y="0" width="34" height="8"/><rect x="46" y="0" width="34" height="8"/><rect x="0" y="16" width="34" height="8"/><rect x="46" y="16" width="34" height="8"/><rect x="0" y="32" width="34" height="8"/><rect x="46" y="32" width="34" height="8"/><rect x="0" y="48" width="80" height="8" fill="#A8322A"/><rect x="0" y="64" width="80" height="8" fill="#A8322A"/><rect x="0" y="80" width="80" height="8" fill="#A8322A"/></svg><p class="lab">泰</p><p class="mo">正月</p></div>
+<div class="sym"><svg aria-label="大壮" width="80" height="88" viewBox="0 0 80 88" fill="#1F1A17"><rect x="0" y="0" width="34" height="8"/><rect x="46" y="0" width="34" height="8"/><rect x="0" y="16" width="34" height="8"/><rect x="46" y="16" width="34" height="8"/><rect x="0" y="32" width="80" height="8" fill="#A8322A"/><rect x="0" y="48" width="80" height="8" fill="#A8322A"/><rect x="0" y="64" width="80" height="8" fill="#A8322A"/><rect x="0" y="80" width="80" height="8" fill="#A8322A"/></svg><p class="lab">大壮</p><p class="mo">二月</p></div>
+<div class="sym"><svg aria-label="夬" width="80" height="88" viewBox="0 0 80 88" fill="#1F1A17"><rect x="0" y="0" width="34" height="8"/><rect x="46" y="0" width="34" height="8"/><rect x="0" y="16" width="80" height="8" fill="#A8322A"/><rect x="0" y="32" width="80" height="8" fill="#A8322A"/><rect x="0" y="48" width="80" height="8" fill="#A8322A"/><rect x="0" y="64" width="80" height="8" fill="#A8322A"/><rect x="0" y="80" width="80" height="8" fill="#A8322A"/></svg><p class="lab">夬</p><p class="mo">三月</p></div>
+<div class="sym"><svg aria-label="乾" width="80" height="88" viewBox="0 0 80 88" fill="#A8322A"><rect x="0" y="0" width="80" height="8"/><rect x="0" y="16" width="80" height="8"/><rect x="0" y="32" width="80" height="8"/><rect x="0" y="48" width="80" height="8"/><rect x="0" y="64" width="80" height="8"/><rect x="0" y="80" width="80" height="8"/></svg><p class="lab">乾</p><p class="mo">四月</p></div>
+<div class="sym"><svg aria-label="姤" width="80" height="88" viewBox="0 0 80 88" fill="#1F1A17"><rect x="0" y="0" width="80" height="8"/><rect x="0" y="16" width="80" height="8"/><rect x="0" y="32" width="80" height="8"/><rect x="0" y="48" width="80" height="8"/><rect x="0" y="64" width="80" height="8"/><rect x="0" y="80" width="34" height="8"/><rect x="46" y="80" width="34" height="8"/></svg><p class="lab">姤</p><p class="mo">五月</p></div>
+<div class="sym"><svg aria-label="遁" width="80" height="88" viewBox="0 0 80 88" fill="#1F1A17"><rect x="0" y="0" width="80" height="8"/><rect x="0" y="16" width="80" height="8"/><rect x="0" y="32" width="80" height="8"/><rect x="0" y="48" width="80" height="8"/><rect x="0" y="64" width="34" height="8"/><rect x="46" y="64" width="34" height="8"/><rect x="0" y="80" width="34" height="8"/><rect x="46" y="80" width="34" height="8"/></svg><p class="lab">遁</p><p class="mo">六月</p></div>
+<div class="sym"><svg aria-label="否" width="80" height="88" viewBox="0 0 80 88" fill="#1F1A17"><rect x="0" y="0" width="80" height="8"/><rect x="0" y="16" width="80" height="8"/><rect x="0" y="32" width="80" height="8"/><rect x="0" y="48" width="34" height="8"/><rect x="46" y="48" width="34" height="8"/><rect x="0" y="64" width="34" height="8"/><rect x="46" y="64" width="34" height="8"/><rect x="0" y="80" width="34" height="8"/><rect x="46" y="80" width="34" height="8"/></svg><p class="lab">否</p><p class="mo">七月</p></div>
+<div class="sym"><svg aria-label="观" width="80" height="88" viewBox="0 0 80 88" fill="#1F1A17"><rect x="0" y="0" width="80" height="8"/><rect x="0" y="16" width="80" height="8"/><rect x="0" y="32" width="34" height="8"/><rect x="46" y="32" width="34" height="8"/><rect x="0" y="48" width="34" height="8"/><rect x="46" y="48" width="34" height="8"/><rect x="0" y="64" width="34" height="8"/><rect x="46" y="64" width="34" height="8"/><rect x="0" y="80" width="34" height="8"/><rect x="46" y="80" width="34" height="8"/></svg><p class="lab">观</p><p class="mo">八月</p></div>
+<div class="sym"><svg aria-label="剥" width="80" height="88" viewBox="0 0 80 88" fill="#1F1A17"><rect x="0" y="0" width="80" height="8"/><rect x="0" y="16" width="34" height="8"/><rect x="46" y="16" width="34" height="8"/><rect x="0" y="32" width="34" height="8"/><rect x="46" y="32" width="34" height="8"/><rect x="0" y="48" width="34" height="8"/><rect x="46" y="48" width="34" height="8"/><rect x="0" y="64" width="34" height="8"/><rect x="46" y="64" width="34" height="8"/><rect x="0" y="80" width="34" height="8"/><rect x="46" y="80" width="34" height="8"/></svg><p class="lab">剥</p><p class="mo">九月</p></div>
+<div class="sym"><svg aria-label="坤" width="80" height="88" viewBox="0 0 80 88" fill="#1F1A17"><rect x="0" y="0" width="34" height="8"/><rect x="46" y="0" width="34" height="8"/><rect x="0" y="16" width="34" height="8"/><rect x="46" y="16" width="34" height="8"/><rect x="0" y="32" width="34" height="8"/><rect x="46" y="32" width="34" height="8"/><rect x="0" y="48" width="34" height="8"/><rect x="46" y="48" width="34" height="8"/><rect x="0" y="64" width="34" height="8"/><rect x="46" y="64" width="34" height="8"/><rect x="0" y="80" width="34" height="8"/><rect x="46" y="80" width="34" height="8"/></svg><p class="lab">坤</p><p class="mo">十月</p></div>
+</div>
+<ul class="pts">
+<li>前六卦是「息」：复卦一阳从最下面生出来，一爻一爻往上长（红色），到乾六爻全阳。</li>
+<li>后六卦是「消」：姤卦一阴从下面生出来，阴往上长，到坤六爻全阴。</li>
+<li>汉代孟喜、京房拿它配十二个月（农历），成为「卦气说」。复卦配冬至所在的十一月，所以说「一阳来复」；泰配正月，所以说「三阳开泰」。</li>
+</ul>
+</section></div>
+<div class="slot"><section id="qigua" class="alt">
+<div class="head"><p class="eyebrow">用法与流派 · 19</p><h2>怎么起卦：本卦、动爻、之卦</h2></div>
+<div class="grid3">
+<div class="card"><p class="src">古法</p><h3>蓍草法</h3><p class="txt">《系辞》：「大衍之数五十，其用四十有九。」49 根蓍草三次分合得一爻，十八变成一卦，费时较长。</p></div>
+<div class="card"><p class="src">最常见</p><h3>铜钱法</h3><p class="txt">三枚铜钱掷六次，从下往上记。一种常见记法：正面 3、背面 2，相加得 6、7、8、9。出 6 和 9 的机会各 1/8，7 和 8 各 3/8。</p></div>
+<div class="card"><p class="src">宋代</p><h3>梅花易数</h3><p class="txt">托名邵雍。用年、月、日、时的数字直接算出上卦、下卦和动爻，不用任何工具。</p></div>
+</div>
+<div class="band">6 老阴、9 老阳是会变的<b>动爻</b>，7 少阳、8 少阴不变。起出来的叫<b>本卦</b>；把动爻翻过来，得到<b>之卦</b>（变卦）。看本卦怎么走到之卦，就是「易」的用法。义理派读书基本不占卦，只读文本。</div>
+</section></div>
+<div class="slot"><section id="schools">
+<div class="head"><p class="eyebrow">用法与流派 · 20</p><h2>两种读法：象数和义理</h2></div>
+<div class="grid2">
+<div class="card">
+<h3>象数派：看卦象和数字</h3>
+<ul class="pts" style="font-size:28px">
+<li>汉：孟喜、京房，卦气说、纳甲</li>
+<li>三国吴：虞翻，旁通、互体</li>
+<li>宋：邵雍，先天图、梅花易数</li>
+<li>今天的六爻占卜、梅花易数都属于这一路</li>
+</ul>
+</div>
+<div class="card">
+<h3>义理派：看文字讲道理</h3>
+<ul class="pts" style="font-size:28px">
+<li>魏：王弼《周易注》，「得意忘象」，扫掉汉代象数</li>
+<li>宋：程颐《周易程氏传》，用儒家道理解易</li>
+<li>宋：朱熹《周易本义》，说「易本卜筮之书」，象数义理兼取</li>
+</ul>
+</div>
+</div>
+<div class="band">近现代学者（高亨、李镜池等）用古文字和历史去还原卦爻辞本来的意思，出土文本也在不断补充。清代《四库全书总目》把历代易学概括为「两派六宗」。</div>
+</section></div>
+<div class="slot"><section id="books">
+<div class="head"><p class="eyebrow">学习路径 · 21</p><h2>接下来怎么学</h2></div>
+<div class="row">
+<div class="col" style="flex:0.8">
+<p class="src red" style="font-size:26px; font-weight:700">五步</p>
+<ol class="pts">
+<li>背《八卦取象歌》，认熟八个符号</li>
+<li>背《卦名次序歌》，卦名对上卦画</li>
+<li>细读乾、坤两卦，连同《文言》</li>
+<li>读《系辞》上下，名句多、讲总纲</li>
+<li>任挑一卦，找出它的错、综、内外、互卦，对照着读</li>
+</ol>
+</div>
+<div class="col" style="flex:1.2">
+<p class="src red" style="font-size:26px; font-weight:700">书单</p>
+<table style="font-size:26px">
+<tr class="th"><th style="width:52%">书</th><th>适合</th></tr>
+<tr><td>黄寿祺、张善文《周易译注》</td><td>入门首选，原文、注释、白话齐全</td></tr>
+<tr><td>朱熹《周易本义》</td><td>简明，宋以后的标准读本</td></tr>
+<tr><td>程颐《周易程氏传》</td><td>义理派代表，讲人事道理</td></tr>
+<tr><td>高亨《周易古经今注》</td><td>想知道经文本来什么意思</td></tr>
+<tr><td>南怀瑾《易经杂说》</td><td>讲座体，轻松入门</td></tr>
+</table>
+</div>
+</div>
+</section></div>
+<div class="slot"><section id="review" class="alt">
+<div class="head"><p class="eyebrow">自测 · 22</p><h2>合上讲义答一答</h2></div>
+<div class="col" style="gap:22px">
+<div class="qa"><p class="qq">1. 「地天泰」的内卦、外卦各是什么？</p><p class="aa fragment">内卦乾（天），外卦坤（地）。</p></div>
+<div class="qa"><p class="qq">2. 屯卦的错卦、综卦分别是哪一卦？</p><p class="aa fragment">错卦是鼎，综卦是蒙。</p></div>
+<div class="qa"><p class="qq">3. 为什么阳爻叫「九」、阴爻叫「六」？</p><p class="aa fragment">9 是老阳、6 是老阴，都是会变的爻，《周易》用会变的数给爻命名。</p></div>
+<div class="qa"><p class="qq">4. 哪 8 个卦倒过来还是自己？</p><p class="aa fragment">乾、坤、颐、大过、坎、离、中孚、小过。</p></div>
+<div class="qa"><p class="qq">5. 十二消息卦里，配冬至所在的十一月的是哪一卦？</p><p class="aa fragment">复卦，一阳来复。</p></div>
+</div>
+</section></div>
+</div>
+<div id="bar"></div>
+<div id="hud"><a href="/showcases/">← Showcases</a><span class="nav"><button id="nPrev" aria-label="上一页">‹</button> <span id="pos"></span> <button id="nNext" aria-label="下一页">›</button></span></div>
+<script>
+(() => {
+  const slots = [...document.querySelectorAll('.slot')];
+  const N = slots.length, bar = document.getElementById('bar'), pos = document.getElementById('pos');
+  let i = 0, scroll = false;
+  const frags = s => [...s.querySelectorAll('.fragment')];
+  function layout() {
+    scroll = innerWidth < 820;
+    document.body.classList.toggle('scroll', scroll);
+    const k = scroll ? (innerWidth - 16) / 1920 : Math.min(innerWidth / 1920, (innerHeight - 8) / 1080);
+    const w = 1920 * k, h = 1080 * k;
+    for (const s of slots) {
+      s.style.width = w + 'px'; s.style.height = h + 'px';
+      s.firstElementChild.style.transform = `scale(${k})`;
+      s.style.left = scroll ? '' : (innerWidth - w) / 2 + 'px';
+      s.style.top = scroll ? '' : Math.max(0, (innerHeight - h) / 2) + 'px';
+    }
+  }
+  function show(n, back) {
+    i = Math.max(0, Math.min(N - 1, n));
+    slots.forEach((s, k) => s.classList.toggle('on', k === i));
+    // 往回翻到的页直接全显示，往前翻到的页 fragment 从头开始
+    frags(slots[i]).forEach(f => f.classList.toggle('visible', !!back));
+    bar.style.width = ((i + 1) / N * 100) + '%';
+    pos.textContent = `${i + 1} / ${N}`;
+    history.replaceState(null, '', '#' + (i + 1));
+  }
+  function next() {
+    const f = frags(slots[i]).find(x => !x.classList.contains('visible'));
+    if (f) { f.classList.add('visible'); return; }
+    if (i < N - 1) show(i + 1);
+  }
+  function prev() { if (i > 0) show(i - 1, true); }
+  addEventListener('keydown', e => {
+    if (scroll) return;
+    if (['ArrowRight', 'ArrowDown', 'PageDown', ' ', 'Enter'].includes(e.key)) { e.preventDefault(); next(); }
+    else if (['ArrowLeft', 'ArrowUp', 'PageUp', 'Backspace'].includes(e.key)) { e.preventDefault(); prev(); }
+    else if (e.key === 'Home') show(0); else if (e.key === 'End') show(N - 1);
+  });
+  document.getElementById('deck').addEventListener('click', e => { if (scroll) return; (e.clientX > innerWidth / 3 ? next : prev)(); });
+  let tx = null;
+  addEventListener('touchstart', e => { tx = e.touches[0].clientX; }, { passive: true });
+  addEventListener('touchend', e => { if (scroll || tx == null) return; const d = e.changedTouches[0].clientX - tx; if (Math.abs(d) > 40) (d < 0 ? next : prev)(); tx = null; });
+  document.getElementById('nPrev').onclick = prev; document.getElementById('nNext').onclick = next;
+  addEventListener('resize', layout);
+  layout();
+  show((parseInt(location.hash.slice(1)) || 1) - 1);
+})();
+</script>
+</body>
+</html>
