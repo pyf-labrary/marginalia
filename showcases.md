@@ -8,10 +8,31 @@ wide: true
 
 带版式的多页作品集。每一份都是独立的 HTML deck，不走博客模板。配图均为 deck 实际页面截图。
 
-<section data-filter data-filter-all="全部" data-filter-order="影视 · 导演,Agent · 治理,Claude · LLM,佛经 · 短剧,国学 · 经典,游戏设计">
+<section data-filter data-filter-all="全部" data-filter-order="影视 · 导演,Agent · 治理,Claude · LLM,佛经 · 短剧,国学 · 经典,设计 · 色彩,游戏设计">
 <div class="mg-filter-bar" data-filter-chips></div>
 
 <ul class="cover-list" role="list">
+
+<li class="cover-row" data-cats="设计 · 色彩">
+<a class="cover-media" href="/showcases/color-theory/"><img src="/assets/img/site/covers/color-theory.jpg" alt="色彩讲义封面：左半是高饱和年画风胖娃娃抱鲤鱼，右半是同一题材的莫兰迪色重画，标题「颜色为什么土，为什么高级」" loading="lazy"></a>
+<div class="cover-body" markdown="1">
+## 颜色为什么土，为什么高级 · 22 页色彩入门
+
+起因是两个问题：莫兰迪色是什么颜色，为什么饱和度越高的画越土、越像农村年画。讲义先讲**基本量**：色相、饱和度、明度，以及色域切片，每个色相的最纯颜色只出现在一个明度上（黄在 0.91、红在 0.63、蓝在 0.49），所以要保住纯度就只能平涂。再讲**明度**：纯黄和纯蓝在 HSL 里明度都是 50%，按 OKLab 算一个 0.97 一个 0.45；等明度的红和绿去色后是同一块灰。
+
+中段是**颜色之间的影响**：色轮上的四种搭配，红配绿为什么会「跳」，阿尔伯斯的同时对比，色温，空气透视，然后是三种把颜色调灰的办法和六种莫兰迪色的实际色度（0.03–0.07，只有同明度最纯颜色的七分之一到三分之一）。
+
+后半**拆一幅年画**：原图里大红和翠绿的明度是 0.56 和 0.55；只用代码把饱和度压到三成，它仍然像年画；重画一遍改的是留白、明暗过渡、线条和色相范围。最后讲高饱和怎样用才高级（一个纯色配大片中性色、60-30-10 面积比），附七条配色清单和五道自测题。
+
+示意图全部由 Python 按 OKLab / OKLCH 计算后画出，文中数字都出自同一份脚本；年画、莫兰迪重画、两间客厅、山雾 5 张场景图由 gpt-image-2.6 生成。
+
+→ [打开 Showcase](/showcases/color-theory/)
+
+*整理时间：2026-12-03。*
+
+<div class="mg-card-react" data-mg-react data-mode="compact" data-slug="showcase:color-theory" data-title="颜色为什么土，为什么高级 · 22 页色彩入门" data-url="/showcases/color-theory/"></div>
+</div>
+</li>
 
 <li class="cover-row" data-cats="国学 · 经典">
 <a class="cover-media" href="/showcases/yijing/"><img src="/assets/img/site/covers/yijing.jpg" alt="易经讲义封面：左侧标题「易经 由浅入深」，右侧是乾卦六条阳爻和坤卦六条阴爻" loading="lazy"></a>

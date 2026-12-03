@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>颜色为什么土，为什么高级 · 色彩入门 · Marginalia</title>
+<meta name="description" content="22 页色彩入门讲义：色相、饱和度、明度和色域，明度为什么比色相重要，补色并置为什么会跳，同时对比、色温、空气透视，怎么把颜色调灰，莫兰迪色的数值，最后拿一幅年画拆开讲高饱和为什么容易显土、怎样用才高级。示意图由代码按 OKLab 计算画出，另有 5 张 gpt-image-2.6 生成图。">
+<link rel="canonical" href="https://jinzi.cyou/showcases/color-theory/">
+<meta property="og:title" content="颜色为什么土，为什么高级 · 色彩入门">
+<meta property="og:description" content="22 页色彩入门讲义：色相、饱和度、明度和色域，明度为什么比色相重要，补色并置为什么会跳，同时对比、色温、空气透视，怎么把颜色调灰，莫兰迪色的数值，最后拿一幅年画拆开讲高饱和为什么容易显土、怎样用才高级。示意图由代码按 OKLab 计算画出，另有 5 张 gpt-image-2.6 生成图。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://jinzi.cyou/showcases/color-theory/">
+<meta property="og:image" content="https://jinzi.cyou/assets/img/site/covers/color-theory.jpg">
+<meta property="og:site_name" content="Marginalia">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="颜色为什么土，为什么高级 · 色彩入门">
+<meta name="twitter:description" content="22 页色彩入门讲义：色相、饱和度、明度和色域，明度为什么比色相重要，补色并置为什么会跳，同时对比、色温、空气透视，怎么把颜色调灰，莫兰迪色的数值，最后拿一幅年画拆开讲高饱和为什么容易显土、怎样用才高级。示意图由代码按 OKLab 计算画出，另有 5 张 gpt-image-2.6 生成图。">
+<style>
+
+@font-face { font-family: 'MarginaliaSerif'; src: url('../../assets/fonts/MarginaliaSerif-Bold.woff2') format('woff2'); font-weight: 400 900; font-display: swap; }
+html, body { margin: 0; height: 100%; background: #14110F; }
+body { overflow: hidden; -webkit-text-size-adjust: 100%; }
+#deck { position: fixed; inset: 0; }
+.slot { position: absolute; overflow: hidden; display: none; box-shadow: 0 10px 40px rgba(0,0,0,.45); }
+.slot.on { display: block; }
+.slot > section { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; box-sizing: border-box; transform-origin: 0 0; margin: 0; }
+section * { box-sizing: border-box; margin: 0; }
+section ul, section ol { margin: 0; }
+section h1, section h2, section h3, section p { margin: 0; }
+x-shape { display: block; }
+x-shape[kind="arrow-right"] { clip-path: polygon(0 30%, 60% 30%, 60% 0, 100% 50%, 60% 100%, 60% 70%, 0 70%); }
+#bar { position: fixed; left: 0; bottom: 0; height: 3px; background: #A8322A; transition: width .25s; z-index: 5; }
+#hud { position: fixed; right: 14px; bottom: 10px; z-index: 5; font: 13px/1 -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif; color: #CFC3AE; display: flex; gap: 10px; align-items: center; }
+#hud a, #hud button { color: #CFC3AE; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 6px; padding: 5px 9px; font: inherit; cursor: pointer; text-decoration: none; }
+#hud a:hover, #hud button:hover { color: #fff; }
+body.scroll { overflow: auto; }
+body.scroll #deck { position: static; padding: 12px 0 40px; }
+body.scroll .slot { position: relative; display: block; margin: 0 auto 12px; }
+body.scroll .fragment { opacity: 1; }
+body.scroll #bar, body.scroll #hud .nav { display: none; }
+body.scroll #hud { position: static; justify-content: center; padding: 0 0 24px; }
+
+
+:root { --ink:#1F1A17; --paper:#F5F0E6; --paper2:#EAE2D3; --card:#FBF8F2; --red:#A8322A; --muted:#5A4F45; --line:#C9BBA4; }
+body { font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; }
+section { background: var(--paper); color: var(--ink); padding: 96px 120px 110px; font-size: 30px; line-height: 1.6;
+  display: flex; flex-direction: column; gap: 34px; }
+section.alt { background: var(--paper2); }
+section.dark { background: #1F1A17; color: #F0E8DA; justify-content: center; }
+.eyebrow { font-size: 24px; color: var(--red); letter-spacing: 4px; font-weight: 700; }
+section.dark .eyebrow { color: #E08A6E; }
+h1 { font-family: 'MarginaliaSerif', 'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Source Han Serif SC', 'SimSun', serif; font-size: 112px; font-weight: 900; line-height: 1.15; }
+h2 { font-family: 'MarginaliaSerif', 'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Source Han Serif SC', 'SimSun', serif; font-size: 54px; font-weight: 700; line-height: 1.3; }
+h3 { font-family: 'MarginaliaSerif', 'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Source Han Serif SC', 'SimSun', serif; font-size: 34px; font-weight: 700; line-height: 1.35; }
+.head { display: flex; flex-direction: column; gap: 6px; }
+.lead { font-size: 34px; color: var(--muted); line-height: 1.55; }
+section.dark .lead { color: #CFC3AE; }
+.small { font-size: 24px; color: var(--muted); line-height: 1.5; }
+.red { color: var(--red); }
+b { font-weight: 700; }
+.row { display: flex; gap: 44px; align-items: flex-start; }
+.row.mid { align-items: center; }
+.col { flex: 1; display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+.grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 26px; }
+.grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.card { background: var(--card); border: 2px solid var(--line); border-radius: 12px; padding: 24px 28px;
+  display: flex; flex-direction: column; gap: 10px; font-size: 27px; line-height: 1.55; }
+section.alt .card { background: var(--paper); }
+.card h3 { font-size: 32px; }
+.band { background: var(--card); border-left: 8px solid var(--red); padding: 18px 26px; font-size: 28px; line-height: 1.55; }
+section.alt .band { background: var(--paper); }
+.fig { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.fig img { display: block; width: 100%; border-radius: 6px; }
+.fig .cap { font-size: 22px; color: var(--muted); line-height: 1.45; }
+.labels { display: grid; gap: 22px; font-size: 24px; color: var(--muted); text-align: center; line-height: 1.4; }
+.labels b { color: var(--ink); font-size: 26px; }
+.ticks { position: relative; height: 34px; font-size: 21px; color: var(--muted); }
+.ticks span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+ul.pts, ol.pts { font-size: 29px; line-height: 1.55; padding-left: 40px; }
+ul.pts li, ol.pts li { margin-bottom: 10px; }
+ol.pts[style] li { margin-bottom: 22px; }
+table { border-collapse: collapse; font-size: 24px; line-height: 1.4; }
+th, td { padding: 8px 14px; text-align: left; border-bottom: 1px solid var(--line); }
+th { color: var(--muted); font-weight: 600; }
+.chip { display: inline-block; width: 26px; height: 26px; border-radius: 5px; vertical-align: -5px; margin-right: 8px; border: 1px solid rgba(0,0,0,.12); }
+.mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; font-size: .9em; }
+.fragment { opacity: 0; transition: opacity .3s; }
+.fragment.visible { opacity: 1; }
+.cover-imgs { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1fr; }
+.cover-imgs img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cover-box { position: relative; margin-top: auto; background: rgba(245,240,230,.94); padding: 44px 56px; border-radius: 14px;
+  align-self: flex-start; max-width: 1180px; display: flex; flex-direction: column; gap: 14px; }
+.pg { position: absolute; right: 120px; bottom: 44px; font-size: 20px; color: var(--muted); letter-spacing: 2px; }
+section.dark .pg { color: #8E8274; }
+
+</style>
+</head>
+<body>
+<div id="deck">
+<div class="slot"><section style="padding:0">
+<div class="cover-imgs"><img src="img/nianhua.jpg" alt="年画风格：胖娃娃抱红鲤鱼，满幅高饱和"><img src="img/ai_morandi.jpg" alt="同一题材的莫兰迪色版本"></div>
+<div style="position:relative;padding:0 96px 80px;display:flex;flex-direction:column;height:100%">
+<div class="cover-box">
+<div class="eyebrow">色彩入门讲义 · 22 页</div>
+<h1 style="font-size:96px">颜色为什么土，<br>为什么高级</h1>
+<div class="lead">从色相、饱和度、明度讲起，最后拆开一幅年画</div>
+</div></div></section></div>
+<div class="slot"><section class="alt">
+<div class="head"><div class="eyebrow">这份讲义回答什么</div><h2>三个问题</h2></div>
+<div class="grid3" style="margin-top:40px">
+<div class="card" style="font-size:31px;padding:34px 36px;gap:18px"><h3 style="font-size:40px">一种颜色由什么组成</h3>色相、饱和度、明度三个量。哪一个最决定画面结构？答案多半出乎意料：是明度。</div>
+<div class="card" style="font-size:31px;padding:34px 36px;gap:18px"><h3 style="font-size:40px">颜色之间怎么互相影响</h3>同一块灰放在橙底和蓝底上会变成两种颜色；红绿并排为什么会「跳」；暖色为什么往前跑。</div>
+<div class="card" style="font-size:31px;padding:34px 36px;gap:18px"><h3 style="font-size:40px">高饱和为什么容易土</h3>拿一幅年画做标本：只把饱和度降下来它仍然像年画，要改的不止颜色。再看高饱和怎么用才显得高级。</div>
+</div>
+<div class="band">图有两类：示意图全部由代码按 OKLab 色彩空间计算后画出，色值可以复算；场景图 5 张由 gpt-image-2.6 生成，用来说明效果，不当作数据。</div>
+<div class="pg">2 / 22</div></section></div>
+<div class="slot"><section>
+<div class="head"><div class="eyebrow">01 · 基本量</div><h2>色相、饱和度、明度</h2></div>
+<div class="row">
+<div class="fig" style="flex:1.35"><img src="img/hsl.png" alt="三条色带：色相环展开、灰到纯红、黑到纯红到白">
+</div>
+<div class="col" style="gap:30px">
+<div><h3>色相 Hue</h3>红、黄、绿、蓝这一圈，用 0–360° 表示。</div>
+<div><h3>饱和度 Saturation</h3>颜色有多「纯」。最左端是同样亮的灰，往右灰的成分越来越少。</div>
+<div><h3>明度 Lightness</h3>多亮多暗。纯红往下压是暗红到黑，往上提是粉到白。</div>
+</div></div>
+<div class="small">设计软件里的 HSL / HSB 用的就是这三个量。它们好用，但第 5 页会看到，HSL 的「明度」和人眼感觉到的亮度对不上。</div>
+<div class="pg">3 / 22</div></section></div>
+<div class="slot"><section class="alt">
+<div class="head"><div class="eyebrow">01 · 色域</div><h2>最纯的颜色只出现在一个明度上</h2></div>
+<div class="fig" style="width:1260px;align-self:center"><img src="img/gamut.png" alt="黄、红、蓝三个色相的色域切片，纵轴明度，横轴色度">
+<div class="labels" style="grid-template-columns:1fr 1fr 1fr">
+<div><b>黄</b><br>最纯处明度 0.91，色度 0.189</div>
+<div><b>红</b><br>最纯处明度 0.63，色度 0.256</div>
+<div><b>蓝</b><br>最纯处明度 0.49，色度 0.285</div></div></div>
+<div class="band">每张切片纵轴是明度（上亮下暗），横轴是色度（往右越纯），只画屏幕能显示的颜色，圆圈是最尖的那一点。纯色一旦变亮或变暗，色度就得往回收。<b>所以要保住最高纯度，一块颜色只能是一个明度，也就只能平涂</b>，这一点后面讲年画时会用到。</div>
+<div class="pg">4 / 22</div></section></div>
+<div class="slot"><section>
+<div class="head"><div class="eyebrow">02 · 明度</div><h2>同样是「纯色」，亮度差得很远</h2></div>
+<div class="fig"><img src="img/luma.png" alt="七个纯色与去色后的灰度">
+<div class="labels" style="grid-template-columns:repeat(7,1fr);gap:18px">
+<div><span class="mono">#FF0000</span><br>明度 0.63</div><div><span class="mono">#FF8000</span><br>明度 0.73</div><div><span class="mono">#FFFF00</span><br>明度 0.97</div><div><span class="mono">#00C000</span><br>明度 0.7</div><div><span class="mono">#00A0FF</span><br>明度 0.68</div><div><span class="mono">#0000FF</span><br>明度 0.45</div><div><span class="mono">#C000FF</span><br>明度 0.61</div>
+</div></div>
+<div class="row">
+<div class="col"><div class="band">上排是纯色，下排是把每个颜色换成同样亮度的灰。纯黄几乎是白的（0.97），纯蓝很暗（0.45）。除绿色外，这几种颜色在 HSL 里的明度全是 50%，HSL 的数字在这里不可信。</div></div>
+<div class="small" style="flex:.7">这里的明度用的是 OKLab（2020 年 Björn Ottosson 提出的感知均匀色彩空间）的 L，0 是黑，1 是白。CSS 里的 <span class="mono">oklch()</span> 就是它的极坐标写法。</div>
+</div><div class="pg">5 / 22</div></section></div>
+<div class="slot"><section class="alt">
+<div class="head"><div class="eyebrow">02 · 明度</div><h2>只有色相差，去色后就什么都没了</h2></div>
+<div class="row mid">
+<div class="fig" style="flex:1"><img src="img/isolum.png" alt="等明度的红和绿，去色后变成同一块灰"></div>
+<div class="col" style="flex:1.1">
+<div>上面这块红 <span class="chip" style="background:#D95448"></span><span class="mono">#D95448</span> 和绿 <span class="chip" style="background:#2F9F3D"></span><span class="mono">#2F9F3D</span> 明度相同，下面去色后是同一个灰 <span class="chip" style="background:#868686"></span><span class="mono">#868686</span>，分界线消失了。</div>
+<div>人眼判断形状、边缘、远近，主要靠明暗。色相差别负责「这是什么颜色」，撑不起「这里有条边」。神经生物学家 Margaret Livingstone 在《视觉与艺术》里专门讲过这件事。</div>
+<div class="band">实用做法：配完色把画面去色看一遍。灰度里看不清的地方，换多少种颜色都救不回来。色弱的读者看到的也接近这个效果。</div>
+</div></div><div class="pg">6 / 22</div></section></div>
+<div class="slot"><section>
+<div class="head"><div class="eyebrow">03 · 色相关系</div><h2>色轮上的四种常见搭配</h2></div>
+<div class="fig"><img src="img/harmony.png" alt="四个色轮：互补、类似、三角、分裂互补">
+<div class="labels" style="grid-template-columns:repeat(4,1fr)">
+<div><b>互补</b><br>色轮上正对面，对比最强</div>
+<div><b>类似</b><br>相邻的几格，最稳，容易单调</div>
+<div><b>三角</b><br>等距三色，热闹，要分主次</div>
+<div><b>分裂互补</b><br>主色加补色两侧，比互补柔和</div></div></div>
+<div class="band">色轮只管色相。同一组色相关系，配上不同的饱和度、明度和面积，可以很好看，也可以很难看。所以下面几页讲的东西比「选哪几个色相」更要紧。</div>
+<div class="pg">7 / 22</div></section></div>
+<div class="slot"><section class="alt">
+<div class="head"><div class="eyebrow">03 · 色相关系</div><h2>红配绿为什么「跳」</h2></div>
+<div class="fig"><img src="img/vibrate.png" alt="三组红绿条纹：高饱和等明度、拉开明度、一起降饱和">
+<div class="labels" style="grid-template-columns:1fr 1fr 1fr">
+<div><b>都饱和、明度相近</b><br>#FF1A1A / #00C040</div>
+<div><b>拉开明度</b><br>深红 #972620 / 浅绿 #9BD69C</div>
+<div><b>一起降饱和</b><br>#A77972 / #86A186</div></div></div>
+<div class="band">第一组盯久了边缘会发颤：两种颜色对比极强，但明暗几乎一样，眼睛定不住边界在哪。第二组只是把一边压暗、一边提亮，马上安稳；第三组两边都掺灰，变成可以长期看的配色。俗话「红配绿」难看，说的其实是第一组。</div>
+<div class="pg">8 / 22</div></section></div>
+<div class="slot"><section>
+<div class="head"><div class="eyebrow">04 · 颜色互相影响</div><h2>同一块灰，换个背景就变色</h2></div>
+<div class="row mid">
+<div class="fig" style="flex:1.7"><img src="img/albers.png" alt="同一块暖灰放在橙底和蓝底上，中间细条连着证明是同一色"></div>
+<div class="col">
+<div>两个方块都是 <span class="chip" style="background:#9A8F86"></span><span class="mono">#9A8F86</span>，中间那根细条把它们连起来，可以确认是同一个颜色。</div>
+<div>放在橙底上，它显得偏冷偏蓝；放在蓝底上，它显得偏暖偏粉。眼睛会把背景的颜色从周围「减掉」，于是中间的灰被推向背景的补色。</div>
+<div class="band">约瑟夫·阿尔伯斯的《色彩互动》（1963）整本书都在做这类练习。结论很朴素：<b>一个颜色单独拿出来谈不上好看难看，要看它旁边是什么。</b></div>
+</div></div><div class="pg">9 / 22</div></section></div>
+<div class="slot"><section class="alt">
+<div class="head"><div class="eyebrow">04 · 色温</div><h2>暖往前，冷往后</h2></div>
+<div class="fig"><img src="img/kelvin.png" alt="1700K 到 12000K 的色温色带">
+<div class="ticks"><span style="left:5.7%">1900K 烛光</span><span style="left:23.6%">2700K 暖白灯泡</span><span style="left:43.8%">4000K 中性白</span><span style="left:60.1%">5500K 正午日光</span><span style="left:85.2%">9000K 晴天阴影</span></div></div>
+<div class="grid2" style="margin-top:20px">
+<div class="card" style="font-size:30px;padding:30px 34px"><h3>光源的色温</h3>色温用开尔文（K）表示，数字越低光越黄红，越高越蓝白。烛光约 1900K，家用暖白灯 2700K，正午阳光约 5500K。同一面白墙，在这些光下拍出来是不同的颜色。</div>
+<div class="card" style="font-size:30px;padding:30px 34px"><h3>颜色的冷暖</h3>红橙黄算暖，蓝青算冷。画面里暖色显得近、冷色显得远：一是远处的东西本来就被空气染蓝（下一页），二是暖色常常更亮更饱和。想让主体跳出来，给它暖一点、背景冷一点。</div>
+</div><div class="pg">10 / 22</div></section></div>
+<div class="slot"><section>
+<div class="head"><div class="eyebrow">05 · 现实中的颜色</div><h2>真实世界里，颜色大多是灰的</h2></div>
+<div class="row">
+<div class="fig" style="flex:1.25"><img src="img/ai_mist.jpg" alt="晨雾中的层层山峦，越远越淡越灰越蓝"><div class="cap">gpt-image-2.6 生成。这张图的平均色度只有 0.045，纯红是 0.26。</div></div>
+<div class="col">
+<div><b>空气透视。</b>远处的东西和眼睛之间隔着一层空气，颜色一路被混进天空的淡蓝灰。达·芬奇在笔记里管这叫「消失的透视」。</div>
+<div><b>阴影和反光。</b>背光面是被周围环境反射的光照亮的，混进了邻近物体的颜色。</div>
+<div><b>光源本身不纯。</b>灯光、天光都带色温，照在物体上会把固有色往一个方向推。</div>
+<div class="band">所以满屏最纯的颜色会让人觉得「不像真的」，像贴纸、像印刷品。手机修图把饱和度拉满会显假，也是这个原因。</div>
+</div></div><div class="pg">11 / 22</div></section></div>
+<div class="slot"><section class="alt">
+<div class="head"><div class="eyebrow">06 · 调色</div><h2>把一个颜色调灰的三种办法</h2></div>
+<div class="row mid">
+<div class="fig" style="flex:1.2"><img src="img/mute.png" alt="纯红分别加灰、加白加黑、加补色的三排色阶"></div>
+<div class="col">
+<div><h3>加灰</h3>最直接。明度大致不变，颜色变「闷」。第一排从 <span class="chip" style="background:#D2302A"></span><span class="mono">#D2302A</span> 到 <span class="chip" style="background:#A37B76"></span><span class="mono">#A37B76</span>。</div>
+<div><h3>加白再加一点黑</h3>颜色变浅变柔，偏粉，适合大面积底色。</div>
+<div><h3>加补色</h3>红里加青绿，得到偏棕的暖灰 <span class="chip" style="background:#A07369"></span><span class="mono">#A07369</span>。比加灰更有温度，画家调色常用这个办法。</div>
+</div></div>
+<div class="small">三排都在线性光空间里按比例混合（模拟颜料或光的真实混合），不是直接对 RGB 数值取平均。</div>
+<div class="pg">12 / 22</div></section></div>
+<div class="slot"><section>
+<div class="head"><div class="eyebrow">06 · 调色</div><h2>莫兰迪色到底有多灰</h2></div>
+<div class="row">
+<div class="fig" style="flex:.85"><img src="img/morandi.png" alt="六种莫兰迪色，每行从同明度最纯的颜色逐步降到莫兰迪色"><div class="cap">每行最左是同明度、同色相下屏幕能显示的最纯颜色，最右是莫兰迪色本身。</div></div>
+<div class="col">
+<table><tr><th>名称</th><th>色值</th><th>明度 L</th><th>色度 C</th><th>同明度最纯可到</th></tr><tr><td>灰粉</td><td><span class="chip" style="background:#D8B4A8"></span><span class="mono">#D8B4A8</span></td><td>0.8</td><td>0.045</td><td>0.12</td></tr><tr><td>豆沙红</td><td><span class="chip" style="background:#B57F79"></span><span class="mono">#B57F79</span></td><td>0.65</td><td>0.068</td><td>0.236</td></tr><tr><td>燕麦</td><td><span class="chip" style="background:#CDBFA9"></span><span class="mono">#CDBFA9</span></td><td>0.81</td><td>0.034</td><td>0.168</td></tr><tr><td>鼠尾草绿</td><td><span class="chip" style="background:#A3B19B"></span><span class="mono">#A3B19B</span></td><td>0.74</td><td>0.035</td><td>0.213</td></tr><tr><td>雾霾蓝</td><td><span class="chip" style="background:#8FA5B5"></span><span class="mono">#8FA5B5</span></td><td>0.71</td><td>0.034</td><td>0.161</td></tr><tr><td>灰紫</td><td><span class="chip" style="background:#A99AAE"></span><span class="mono">#A99AAE</span></td><td>0.71</td><td>0.033</td><td>0.241</td></tr></table>
+<div class="band">莫兰迪色的色度在 0.03–0.07 之间，只有同明度最纯颜色的七分之一到三分之一；明度集中在 0.65–0.81，偏亮但不到白。这个名字来自意大利画家乔治·莫兰迪，他画了几十年瓶罐静物，用的就是这种灰调。</div>
+</div></div><div class="pg">13 / 22</div></section></div>
+<div class="slot"><section class="alt">
+<div class="head"><div class="eyebrow">07 · 拆一幅年画</div><h2>先去色：红底和绿叶一样亮</h2></div>
+<div class="grid2">
+<div class="fig"><img src="img/nianhua.jpg" alt="年画风格原图"><div class="cap">gpt-image-2.6 按传统木版年画风格生成</div></div>
+<div class="fig"><img src="img/nianhua_gray.jpg" alt="同一张图去色后的灰度"><div class="cap">代码去色，只保留 OKLab 明度</div></div>
+</div>
+<div class="band">量一下原图：大红区域平均明度 0.56，翠绿区域 0.55，几乎相等，正是第 8 页那种会「跳」的组合，而且占了画面三成以上。去色后层次主要靠黑色勾线撑着，色块之间分不太开。</div>
+<div class="pg">14 / 22</div></section></div>
+<div class="slot"><section>
+<div class="head"><div class="eyebrow">07 · 拆一幅年画</div><h2>只把饱和度降下来，它仍然像年画</h2></div>
+<div class="grid2">
+<div class="fig"><img src="img/nianhua.jpg" alt="年画原图"><div class="cap">原图，平均色度 0.155</div></div>
+<div class="fig"><img src="img/nianhua_morandi.jpg" alt="代码把色度压到三成后的版本"><div class="cap">代码处理：色度压到 30%，明度往中间收一点，平均色度 0.057</div></div>
+</div>
+<div class="band">颜色确实安静了，可一眼看过去还是年画：黑粗线勾边、色块平涂、花和云塞满整个画面，没有一处空地。<b>「土」不只是饱和度一个数字，还有平涂、满幅和没有主次。</b></div>
+<div class="pg">15 / 22</div></section></div>
+<div class="slot"><section class="alt">
+<div class="head"><div class="eyebrow">07 · 拆一幅年画</div><h2>重画一遍，改的是这几样</h2></div>
+<div class="row">
+<div class="fig" style="flex:1.2"><img src="img/ai_morandi.jpg" alt="gpt-image-2.6 重画的莫兰迪色版本"><div class="cap">gpt-image-2.6 按同一题材、莫兰迪色重画，平均色度 0.03</div></div>
+<div class="col">
+<ul class="pts" style="font-size:32px">
+<li><b>留白。</b>大面积米灰底，主体集中在中间，眼睛有地方歇。</li>
+<li><b>有明暗过渡。</b>花瓣、鱼鳞有深浅，第 4 页说过，色度降下来以后明度才有空间变化。</li>
+<li><b>线条变细变淡。</b>形状交给明暗去分，不再全靠黑线。</li>
+<li><b>色相收窄。</b>基本只剩粉、灰绿、灰蓝三族，彼此是近邻。</li>
+</ul>
+</div></div><div class="pg">16 / 22</div></section></div>
+<div class="slot"><section>
+<div class="head"><div class="eyebrow">08 · 结论</div><h2>高饱和为什么容易显土</h2></div>
+<div class="grid2">
+<div class="card"><h3>1　不像真实世界</h3>现实里纯色只占很小的面积（花、鸟羽、果子）。满屏纯色，眼睛判断它是贴纸、是印刷品。</div>
+<div class="card"><h3>2　没有主次</h3>五六种颜色都开到最纯，每块都同样响，视线找不到落点；补色还等量并置，边缘发颤。</div>
+<div class="card"><h3>3　只能平涂</h3>纯度最高的颜色只有一个明度，保住纯度就做不了深浅，画面扁平。</div>
+<div class="card"><h3>4　社会联想</h3>清末以后，便宜的进口化学染料进了民间印刷，鲜艳是成本最低的吸引力，又和节庆、吉利绑在一起。克制的灰调要靠讲究的材料和配色功夫，慢慢成了「有品位」的记号。社会学家布迪厄在《区分》（1979）里讲的就是这种机制：一种趣味普及之后，上层就转向别的东西来拉开距离。</div>
+</div><div class="pg">17 / 22</div></section></div>
+<div class="slot"><section class="alt">
+<div class="head"><div class="eyebrow">08 · 反例</div><h2>同样有纯色，差别在用了几种、用了多大面积</h2></div>
+<div class="grid2">
+<div class="fig"><img src="img/ai_loud.jpg" alt="每样家具都是不同的高饱和色的客厅"><div class="cap">六七种纯色等量铺开，平均色度 0.169</div></div>
+<div class="fig"><img src="img/ai_accent.jpg" alt="暖灰空房间里一把克莱因蓝单人椅"><div class="cap">满屋中性色，一把纯蓝椅子，平均色度 0.042</div></div>
+</div>
+<div class="band">右图那把椅子的蓝和左图地毯一样纯，可整间屋子的平均色度只有左图的四分之一。爱马仕橙、蒂芙尼蓝、克莱因蓝都是这个用法：<b>一个纯色，周围大片留给中性色。</b>（两张都是 gpt-image-2.6 生成）</div>
+<div class="pg">18 / 22</div></section></div>
+<div class="slot"><section>
+<div class="head"><div class="eyebrow">08 · 面积</div><h2>60 – 30 – 10</h2></div>
+<div class="fig" style="width:1180px;align-self:center"><img src="img/area.png" alt="三个色块构图：六色等面积、中性色加一个蓝色强调、强调色也调灰">
+<div class="labels" style="grid-template-columns:1fr 1fr 1fr">
+<div><b>六种纯色，面积差不多</b><br>哪块都想当主角</div>
+<div><b>60% 浅底 · 30% 灰 · 10% 纯蓝</b><br>视线直接落到蓝块上</div>
+<div><b>强调色也调灰</b><br>很安全，也很闷</div></div></div>
+<div class="band">室内设计常说的「60-30-10」：六成主色（通常是中性色）、三成辅色、一成强调色。比例不用死守，要点是面积拉开差距。第三张说明另一头也有问题：所有颜色都调灰、没有一处亮点，画面就没有焦点，莫兰迪色用过头也会这样。</div>
+<div class="pg">19 / 22</div></section></div>
+<div class="slot"><section class="alt">
+<div class="head"><div class="eyebrow">09 · 实操</div><h2>配色时可以对照的七条</h2></div>
+<ol class="pts" style="font-size:36px;line-height:1.6">
+<li><b>先定明度，再定色相。</b>配完去色看一遍，灰度里分得清，换颜色才有意义。</li>
+<li><b>纯色只留一到两个</b>，其余往灰里调；中性色给最大的面积。</li>
+<li><b>面积拉开。</b>主色、辅色、强调色大致按 6 : 3 : 1 分，别让几种颜色等量出现。</li>
+<li><b>补色并置时拉开明度</b>，或者至少一边降饱和，别让等亮的红绿直接贴着。</li>
+<li><b>调灰优先加补色</b>，比加纯灰更有温度。</li>
+<li><b>一个颜色好不好看要放在背景上判断</b>，单独看色卡不作数。</li>
+<li><b>别全灰。</b>莫兰迪色做底，留一处更纯、更亮或更暗的点，画面才有焦点。</li>
+</ol><div class="pg">20 / 22</div></section></div>
+<div class="slot"><section>
+<div class="head"><div class="eyebrow">10 · 自测</div><h2>五道题</h2><div class="small">按 → 逐条出答案</div></div>
+<div class="col" style="gap:16px"><div class="card" style="padding:18px 26px;gap:6px;font-size:26px"><div><b>1. 纯黄和纯蓝在 HSL 里明度都是 50%，为什么看着差那么多？</b></div><div class="fragment red">HSL 的明度是 RGB 最大最小值的平均，不按人眼的亮度感觉算。按 OKLab 算，纯黄 0.97、纯蓝 0.45。</div></div><div class="card" style="padding:18px 26px;gap:6px;font-size:26px"><div><b>2. 红绿两色饱和度、明度都一样，并排放会怎样？怎么改？</b></div><div class="fragment red">边缘发颤，去色后完全分不开。拉开两者的明度，或者一起降饱和。</div></div><div class="card" style="padding:18px 26px;gap:6px;font-size:26px"><div><b>3. 把一张高饱和的画整体降饱和，就会变「高级」吗？</b></div><div class="fragment red">不一定。平涂、满幅、黑粗线、没有主次都还在，它会变安静，但气质变化有限。</div></div><div class="card" style="padding:18px 26px;gap:6px;font-size:26px"><div><b>4. 为什么纯度最高的颜色只能平涂？</b></div><div class="fragment red">每个色相的最高色度只出现在某一个明度，一加深或提亮色度就得往回收。</div></div><div class="card" style="padding:18px 26px;gap:6px;font-size:26px"><div><b>5. 一间屋子想用克莱因蓝，怎么用不显土？</b></div><div class="fragment red">只在一件东西上用，面积一成左右，其余用暖灰、米色、木色这类中性色。</div></div></div><div class="pg">21 / 22</div></section></div>
+<div class="slot"><section class="dark">
+<div class="eyebrow">关于这份讲义</div>
+<h2 style="font-size:64px">饱和度不是罪过，<br>满屏一样响才是</h2>
+<div class="lead" style="max-width:1400px">示意图全部用 Python 按 OKLab / OKLCH 计算后画出，文中色值和明度数字都由同一份脚本算得；场景图 5 张（年画、莫兰迪重画、两间客厅、山雾）由 gpt-image-2.6 生成，年画的去色版和降饱和版是代码在生成图上处理的。</div>
+<div class="small" style="color:#8E8274">整理于 2026-12-03 · Marginalia</div>
+<div class="pg">22 / 22</div></section></div>
+</div>
+<div id="bar"></div>
+<div id="hud"><a href="/showcases/">← Showcases</a><span class="nav"><button id="nPrev" aria-label="上一页">‹</button> <span id="pos"></span> <button id="nNext" aria-label="下一页">›</button></span></div>
+<script>
+(() => {
+  const slots = [...document.querySelectorAll('.slot')];
+  const N = slots.length, bar = document.getElementById('bar'), pos = document.getElementById('pos');
+  let i = 0, scroll = false;
+  const frags = s => [...s.querySelectorAll('.fragment')];
+  function layout() {
+    scroll = innerWidth < 820;
+    document.body.classList.toggle('scroll', scroll);
+    const k = scroll ? (innerWidth - 16) / 1920 : Math.min(innerWidth / 1920, (innerHeight - 8) / 1080);
+    const w = 1920 * k, h = 1080 * k;
+    for (const s of slots) {
+      s.style.width = w + 'px'; s.style.height = h + 'px';
+      s.firstElementChild.style.transform = `scale(${k})`;
+      s.style.left = scroll ? '' : (innerWidth - w) / 2 + 'px';
+      s.style.top = scroll ? '' : Math.max(0, (innerHeight - h) / 2) + 'px';
+    }
+  }
+  function show(n, back) {
+    i = Math.max(0, Math.min(N - 1, n));
+    slots.forEach((s, k) => s.classList.toggle('on', k === i));
+    // 往回翻到的页直接全显示，往前翻到的页 fragment 从头开始
+    frags(slots[i]).forEach(f => f.classList.toggle('visible', !!back));
+    bar.style.width = ((i + 1) / N * 100) + '%';
+    pos.textContent = `${i + 1} / ${N}`;
+    history.replaceState(null, '', '#' + (i + 1));
+  }
+  function next() {
+    const f = frags(slots[i]).find(x => !x.classList.contains('visible'));
+    if (f) { f.classList.add('visible'); return; }
+    if (i < N - 1) show(i + 1);
+  }
+  function prev() { if (i > 0) show(i - 1, true); }
+  addEventListener('keydown', e => {
+    if (scroll) return;
+    if (['ArrowRight', 'ArrowDown', 'PageDown', ' ', 'Enter'].includes(e.key)) { e.preventDefault(); next(); }
+    else if (['ArrowLeft', 'ArrowUp', 'PageUp', 'Backspace'].includes(e.key)) { e.preventDefault(); prev(); }
+    else if (e.key === 'Home') show(0); else if (e.key === 'End') show(N - 1);
+  });
+  document.getElementById('deck').addEventListener('click', e => { if (scroll) return; (e.clientX > innerWidth / 3 ? next : prev)(); });
+  let tx = null;
+  addEventListener('touchstart', e => { tx = e.touches[0].clientX; }, { passive: true });
+  addEventListener('touchend', e => { if (scroll || tx == null) return; const d = e.changedTouches[0].clientX - tx; if (Math.abs(d) > 40) (d < 0 ? next : prev)(); tx = null; });
+  document.getElementById('nPrev').onclick = prev; document.getElementById('nNext').onclick = next;
+  addEventListener('resize', layout);
+  layout();
+  show((parseInt(location.hash.slice(1)) || 1) - 1);
+})();
+</script>
+</body>
+</html>

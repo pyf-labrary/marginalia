@@ -1,5 +1,12 @@
 # Showcase 索引数据 —— 供首页卡片 / 搜索 / 归档页使用。
 # showcases.md 仍是人读的详细介绍页；这里是机器可读的目录。
+- slug: color-theory
+  image: /assets/img/site/covers/color-theory.jpg
+  title: 颜色为什么土，为什么高级 · 22 页色彩入门
+  url: /showcases/color-theory/
+  date: 2026-12-03
+  tags: [色彩, 配色, 设计, 莫兰迪色, deck]
+  description: 从色相、饱和度、明度和色域讲起，再讲明度为什么比色相重要、红配绿为什么会跳、同时对比、色温和空气透视，怎么把颜色调灰、莫兰迪色的实际数值，最后拆一幅年画讲高饱和为什么容易显土、怎么用才高级。示意图由代码按 OKLab 计算画出，场景图由 gpt-image-2.6 生成。
 - slug: yijing
   image: /assets/img/site/covers/yijing.jpg
   title: 易经由浅入深 · 23 页入门讲义
