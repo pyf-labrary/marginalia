@@ -4,19 +4,14 @@
  "topics": [
   {
    "name": "Agent",
-   "score": 56.58,
-   "days": 24,
+   "score": 48.58,
+   "days": 23,
    "latest": {
-    "date": "2026-12-04",
-    "url": "/posts/2026-12-03-ai-morning-post/#product",
-    "title": "Intuit 的 NightFalcon：安全 Agent 要有业务上下文"
+    "date": "2026-12-03",
+    "url": "/posts/2026-12-02-ai-morning-post/#model-release",
+    "title": "英伟达 GTC：开源模型对齐 Coding 与 Agent"
    },
    "links": [
-    {
-     "date": "2026-12-04",
-     "url": "/posts/2026-12-03-ai-morning-post/#product",
-     "title": "Intuit 的 NightFalcon：安全 Agent 要有业务上下文"
-    },
     {
      "date": "2026-12-03",
      "url": "/posts/2026-12-02-ai-morning-post/#model-release",
@@ -51,6 +46,11 @@
      "date": "2026-11-24",
      "url": "/posts/2026-11-23-ai-morning-post/#research",
      "title": "DeepMind：智能体团队＋形式化验证，搜索更快的量子算法"
+    },
+    {
+     "date": "2026-11-23",
+     "url": "/posts/2026-11-22-ai-morning-post/#opinion",
+     "title": "智能体要互认，先得解决「你是谁」"
     }
    ]
   },
@@ -61,13 +61,13 @@
    "latest": {
     "date": "2026-12-04",
     "url": "/posts/2026-12-03-ai-morning-post/#company",
-    "title": "OpenAI 撤回对 Cursor 断供，SpaceX 新交易成转折"
+    "title": "OpenAI 撤回 Cursor 断供，Grok Build 重获 GPT-6"
    },
    "links": [
     {
      "date": "2026-12-04",
      "url": "/posts/2026-12-03-ai-morning-post/#company",
-     "title": "OpenAI 撤回对 Cursor 断供，SpaceX 新交易成转折"
+     "title": "OpenAI 撤回 Cursor 断供，Grok Build 重获 GPT-6"
     },
     {
      "date": "2026-12-03",
@@ -108,19 +108,14 @@
   },
   {
    "name": "Anthropic",
-   "score": 25.26,
-   "days": 28,
+   "score": 24.26,
+   "days": 27,
    "latest": {
-    "date": "2026-12-04",
-    "url": "/posts/2026-12-03-ai-morning-post/#company",
-    "title": "Anthropic 明年年初在印度设前沿 AI 实验室"
+    "date": "2026-12-03",
+    "url": "/posts/2026-12-02-ai-morning-post/#research",
+    "title": "Anthropic 的密码学突破：有限，但不小"
    },
    "links": [
-    {
-     "date": "2026-12-04",
-     "url": "/posts/2026-12-03-ai-morning-post/#company",
-     "title": "Anthropic 明年年初在印度设前沿 AI 实验室"
-    },
     {
      "date": "2026-12-03",
      "url": "/posts/2026-12-02-ai-morning-post/#research",
@@ -155,6 +150,11 @@
      "date": "2026-11-26",
      "url": "/posts/2026-11-25-ai-morning-post/#company",
      "title": "Anthropic 股价跌破发行价"
+    },
+    {
+     "date": "2026-11-25",
+     "url": "/posts/2026-11-24-ai-morning-post/#company",
+     "title": "Anthropic 跌破发行价，AI 估值的第一块松动"
     }
    ]
   },
@@ -164,14 +164,14 @@
    "days": 21,
    "latest": {
     "date": "2026-12-04",
-    "url": "/posts/2026-12-03-ai-morning-post/#company",
-    "title": "AWS 首次把 Claude 送进客户本地机房"
+    "url": "/posts/2026-12-03-ai-morning-post/#research",
+    "title": "Claude 再破数学悬案：不变子空间问题"
    },
    "links": [
     {
      "date": "2026-12-04",
-     "url": "/posts/2026-12-03-ai-morning-post/#company",
-     "title": "AWS 首次把 Claude 送进客户本地机房"
+     "url": "/posts/2026-12-03-ai-morning-post/#research",
+     "title": "Claude 再破数学悬案：不变子空间问题"
     },
     {
      "date": "2026-12-03",
@@ -216,14 +216,14 @@
    "days": 17,
    "latest": {
     "date": "2026-12-04",
-    "url": "/posts/2026-12-03-ai-morning-post/#company",
-    "title": "黄仁勋国会作证：承认芯片流向中国，丑闻升级"
+    "url": "/posts/2026-12-03-ai-morning-post/#model-release",
+    "title": "MiniMax M4：参数冲到 2.74 万亿，部署回到国产芯片"
    },
    "links": [
     {
      "date": "2026-12-04",
-     "url": "/posts/2026-12-03-ai-morning-post/#company",
-     "title": "黄仁勋国会作证：承认芯片流向中国，丑闻升级"
+     "url": "/posts/2026-12-03-ai-morning-post/#model-release",
+     "title": "MiniMax M4：参数冲到 2.74 万亿，部署回到国产芯片"
     },
     {
      "date": "2026-12-03",
@@ -373,13 +373,13 @@
    "latest": {
     "date": "2026-12-04",
     "url": "/posts/2026-12-03-ai-morning-post/#opensource",
-    "title": "CLI-Anything：让软件对 Agent 可调用"
+    "title": "CLI-Anything：让所有软件变成 agent 原生"
    },
    "links": [
     {
      "date": "2026-12-04",
      "url": "/posts/2026-12-03-ai-morning-post/#opensource",
-     "title": "CLI-Anything：让软件对 Agent 可调用"
+     "title": "CLI-Anything：让所有软件变成 agent 原生"
     },
     {
      "date": "2026-12-03",
@@ -419,54 +419,54 @@
    ]
   },
   {
-   "name": "Google",
-   "score": 8.9,
+   "name": "Cursor",
+   "score": 8.26,
    "days": 9,
    "latest": {
     "date": "2026-12-04",
-    "url": "/posts/2026-12-03-ai-morning-post/#opensource",
-    "title": "Google 把 Agent 运行时交给了基金会"
+    "url": "/posts/2026-12-03-ai-morning-post/#company",
+    "title": "OpenAI 撤回 Cursor 断供，Grok Build 重获 GPT-6"
    },
    "links": [
     {
      "date": "2026-12-04",
-     "url": "/posts/2026-12-03-ai-morning-post/#opensource",
-     "title": "Google 把 Agent 运行时交给了基金会"
-    },
-    {
-     "date": "2026-12-03",
-     "url": "/posts/2026-12-02-ai-morning-post/#product",
-     "title": "Google 向出版商开放 AI 搜索流量数据"
+     "url": "/posts/2026-12-03-ai-morning-post/#company",
+     "title": "OpenAI 撤回 Cursor 断供，Grok Build 重获 GPT-6"
     },
     {
      "date": "2026-12-01",
      "url": "/posts/2026-11-30-ai-morning-post/#company",
-     "title": "Google 撤回争议 AI 训练政策"
+     "title": "SpaceXSI 把 Cursor 并入 Grok Build，品牌退役"
     },
     {
      "date": "2026-11-30",
-     "url": "/posts/2026-11-29-ai-morning-post/#company",
-     "title": "用 Gemini 会被封号？Google 暂未回应"
+     "url": "/posts/2026-11-29-ai-morning-post/#opensource",
+     "title": "Cursor 开源插件规范与首批插件"
+    },
+    {
+     "date": "2026-11-29",
+     "url": "/posts/2026-11-28-ai-morning-post/#opensource",
+     "title": "Cursor 开源官方插件规范与首批插件"
+    },
+    {
+     "date": "2026-11-26",
+     "url": "/posts/2026-11-25-ai-morning-post/#opensource",
+     "title": "Cursor 开放插件规范，并开源官方插件集"
+    },
+    {
+     "date": "2026-11-25",
+     "url": "/posts/2026-11-24-ai-morning-post/#opensource",
+     "title": "Cursor 开放插件规范，官方插件库上线"
     },
     {
      "date": "2026-11-22",
-     "url": "/posts/2026-11-21-ai-morning-post/#product",
-     "title": "Google 首页拿掉了搜索按钮"
+     "url": "/posts/2026-11-21-ai-morning-post/#opensource",
+     "title": "Cursor 开源官方插件规范与首批插件"
     },
     {
-     "date": "2026-11-14",
-     "url": "/posts/2026-11-13-ai-morning-post/#model-release",
-     "title": "Google 发布 Gemini 4 Hydrogen，主打高速智能体"
-    },
-    {
-     "date": "2026-11-10",
-     "url": "/posts/2026-11-09-ai-morning-post/#company",
-     "title": "Google 一年四款 TPU，开始按场景切分芯片"
-    },
-    {
-     "date": "2026-11-09",
-     "url": "/posts/2026-11-08-ai-morning-post/#product",
-     "title": "Google 的编码 Agent：先写规格，再写代码"
+     "date": "2026-11-20",
+     "url": "/posts/2026-11-19-ai-morning-post/#opensource",
+     "title": "Cursor 开源插件规范与官方插件集"
     }
    ]
   },
@@ -523,19 +523,71 @@
    ]
   },
   {
+   "name": "Google",
+   "score": 7.9,
+   "days": 8,
+   "latest": {
+    "date": "2026-12-03",
+    "url": "/posts/2026-12-02-ai-morning-post/#product",
+    "title": "Google 向出版商开放 AI 搜索流量数据"
+   },
+   "links": [
+    {
+     "date": "2026-12-03",
+     "url": "/posts/2026-12-02-ai-morning-post/#product",
+     "title": "Google 向出版商开放 AI 搜索流量数据"
+    },
+    {
+     "date": "2026-12-01",
+     "url": "/posts/2026-11-30-ai-morning-post/#company",
+     "title": "Google 撤回争议 AI 训练政策"
+    },
+    {
+     "date": "2026-11-30",
+     "url": "/posts/2026-11-29-ai-morning-post/#company",
+     "title": "用 Gemini 会被封号？Google 暂未回应"
+    },
+    {
+     "date": "2026-11-22",
+     "url": "/posts/2026-11-21-ai-morning-post/#product",
+     "title": "Google 首页拿掉了搜索按钮"
+    },
+    {
+     "date": "2026-11-14",
+     "url": "/posts/2026-11-13-ai-morning-post/#model-release",
+     "title": "Google 发布 Gemini 4 Hydrogen，主打高速智能体"
+    },
+    {
+     "date": "2026-11-10",
+     "url": "/posts/2026-11-09-ai-morning-post/#company",
+     "title": "Google 一年四款 TPU，开始按场景切分芯片"
+    },
+    {
+     "date": "2026-11-09",
+     "url": "/posts/2026-11-08-ai-morning-post/#product",
+     "title": "Google 的编码 Agent：先写规格，再写代码"
+    },
+    {
+     "date": "2026-11-07",
+     "url": "/posts/2026-11-06-ai-morning-post/#opensource",
+     "title": "Google 开源 Agent Skills 集合"
+    }
+   ]
+  },
+  {
    "name": "阿里",
    "score": 7.42,
    "days": 11,
    "latest": {
     "date": "2026-12-04",
     "url": "/posts/2026-12-03-ai-morning-post/#company",
-    "title": "传腾讯、阿里、字节转向国产芯片，英伟达承压"
+    "title": "腾讯、阿里、字节据报转向国产芯片"
    },
    "links": [
     {
      "date": "2026-12-04",
      "url": "/posts/2026-12-03-ai-morning-post/#company",
-     "title": "传腾讯、阿里、字节转向国产芯片，英伟达承压"
+     "title": "腾讯、阿里、字节据报转向国产芯片"
     },
     {
      "date": "2026-12-03",
@@ -571,58 +623,6 @@
      "date": "2026-11-16",
      "url": "/posts/2026-11-15-ai-morning-post/#opensource",
      "title": "阿里开源代码审查工具：确定性流水线 + LLM Agent"
-    }
-   ]
-  },
-  {
-   "name": "Cursor",
-   "score": 7.26,
-   "days": 9,
-   "latest": {
-    "date": "2026-12-04",
-    "url": "/posts/2026-12-03-ai-morning-post/#company",
-    "title": "OpenAI 撤回对 Cursor 断供，SpaceX 新交易成转折"
-   },
-   "links": [
-    {
-     "date": "2026-12-04",
-     "url": "/posts/2026-12-03-ai-morning-post/#company",
-     "title": "OpenAI 撤回对 Cursor 断供，SpaceX 新交易成转折"
-    },
-    {
-     "date": "2026-12-01",
-     "url": "/posts/2026-11-30-ai-morning-post/#company",
-     "title": "SpaceXSI 把 Cursor 并入 Grok Build，品牌退役"
-    },
-    {
-     "date": "2026-11-30",
-     "url": "/posts/2026-11-29-ai-morning-post/#opensource",
-     "title": "Cursor 开源插件规范与首批插件"
-    },
-    {
-     "date": "2026-11-29",
-     "url": "/posts/2026-11-28-ai-morning-post/#opensource",
-     "title": "Cursor 开源官方插件规范与首批插件"
-    },
-    {
-     "date": "2026-11-26",
-     "url": "/posts/2026-11-25-ai-morning-post/#opensource",
-     "title": "Cursor 开放插件规范，并开源官方插件集"
-    },
-    {
-     "date": "2026-11-25",
-     "url": "/posts/2026-11-24-ai-morning-post/#opensource",
-     "title": "Cursor 开放插件规范，官方插件库上线"
-    },
-    {
-     "date": "2026-11-22",
-     "url": "/posts/2026-11-21-ai-morning-post/#opensource",
-     "title": "Cursor 开源官方插件规范与首批插件"
-    },
-    {
-     "date": "2026-11-20",
-     "url": "/posts/2026-11-19-ai-morning-post/#opensource",
-     "title": "Cursor 开源插件规范与官方插件集"
     }
    ]
   },
@@ -679,66 +679,19 @@
    ]
   },
   {
-   "name": "AWS",
-   "score": 6.74,
-   "days": 7,
-   "latest": {
-    "date": "2026-12-04",
-    "url": "/posts/2026-12-03-ai-morning-post/#company",
-    "title": "AWS 首次把 Claude 送进客户本地机房"
-   },
-   "links": [
-    {
-     "date": "2026-12-04",
-     "url": "/posts/2026-12-03-ai-morning-post/#company",
-     "title": "AWS 首次把 Claude 送进客户本地机房"
-    },
-    {
-     "date": "2026-12-03",
-     "url": "/posts/2026-12-02-ai-morning-post/#company",
-     "title": "OpenAI 与 AWS 扩大合作，切口是安全与生产环境"
-    },
-    {
-     "date": "2026-11-23",
-     "url": "/posts/2026-11-22-ai-morning-post/#product",
-     "title": "AWS 想让 PyTorch 在 Trainium 上零改动"
-    },
-    {
-     "date": "2026-11-14",
-     "url": "/posts/2026-11-13-ai-morning-post/#opensource",
-     "title": "AWS 本地模拟器，代码全由 AI 代理写"
-    },
-    {
-     "date": "2026-11-13",
-     "url": "/posts/2026-11-12-ai-morning-post/#opensource",
-     "title": "AWS 用 AI agent 生成 200 多项云服务模拟器"
-    },
-    {
-     "date": "2026-11-12",
-     "url": "/posts/2026-11-11-ai-morning-post/#opensource",
-     "title": "AWS 发布本地模拟器 aws-emulator"
-    },
-    {
-     "date": "2026-11-09",
-     "url": "/posts/2026-11-08-ai-morning-post/#opensource",
-     "title": "AWS 官方下场做 MCP 工具包"
-    }
-   ]
-  },
-  {
    "name": "腾讯",
-   "score": 6.16,
+   "score": 7.16,
    "days": 11,
    "latest": {
     "date": "2026-12-04",
     "url": "/posts/2026-12-03-ai-morning-post/#company",
-    "title": "传腾讯、阿里、字节转向国产芯片，英伟达承压"
+    "title": "腾讯、阿里、字节据报转向国产芯片"
    },
    "links": [
     {
      "date": "2026-12-04",
      "url": "/posts/2026-12-03-ai-morning-post/#company",
-     "title": "传腾讯、阿里、字节转向国产芯片，英伟达承压"
+     "title": "腾讯、阿里、字节据报转向国产芯片"
     },
     {
      "date": "2026-11-30",
@@ -774,6 +727,58 @@
      "date": "2026-11-14",
      "url": "/posts/2026-11-13-ai-morning-post/#company",
      "title": "腾讯云AI全球业务负责人李牧青离职"
+    }
+   ]
+  },
+  {
+   "name": "世界模型",
+   "score": 6.48,
+   "days": 12,
+   "latest": {
+    "date": "2026-12-04",
+    "url": "/posts/2026-12-03-ai-morning-post/#research",
+    "title": "世界模型训练成本压到 50 GPU 小时以内"
+   },
+   "links": [
+    {
+     "date": "2026-12-04",
+     "url": "/posts/2026-12-03-ai-morning-post/#research",
+     "title": "世界模型训练成本压到 50 GPU 小时以内"
+    },
+    {
+     "date": "2026-11-29",
+     "url": "/posts/2026-11-28-ai-morning-post/#company",
+     "title": "机器人世界模型公司 Embo 获 1.1 亿美元种子轮"
+    },
+    {
+     "date": "2026-11-27",
+     "url": "/posts/2026-11-26-ai-morning-post/#product",
+     "title": "小米 HAD 推送新版本，引入因果链与车端世界模型"
+    },
+    {
+     "date": "2026-11-22",
+     "url": "/posts/2026-11-21-ai-morning-post/#opensource",
+     "title": "华为云开源具身世界模型 CloudRobo-WM1.2"
+    },
+    {
+     "date": "2026-11-21",
+     "url": "/posts/2026-11-20-ai-morning-post/#opensource",
+     "title": "华为云把具身世界模型连同底座一起开源"
+    },
+    {
+     "date": "2026-11-20",
+     "url": "/posts/2026-11-19-ai-morning-post/#model-release",
+     "title": "Genie 4 开放：世界模型开始有「可组合性」"
+    },
+    {
+     "date": "2026-11-18",
+     "url": "/posts/2026-11-17-ai-morning-post/#research",
+     "title": "智源发布 PhysCapBench：给世界模型一把物理标尺"
+    },
+    {
+     "date": "2026-11-17",
+     "url": "/posts/2026-11-16-ai-morning-post/#opinion",
+     "title": "李飞飞谈世界模型：机器人缺的不是算力"
     }
    ]
   }
