@@ -1,17 +1,22 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "window_days": 30,
  "topics": [
   {
    "name": "Agent",
-   "score": 48.58,
+   "score": 53.0,
    "days": 23,
    "latest": {
-    "date": "2026-12-03",
-    "url": "/posts/2026-12-02-ai-morning-post/#model-release",
-    "title": "英伟达 GTC：开源模型对齐 Coding 与 Agent"
+    "date": "2026-12-05",
+    "url": "/posts/2026-12-04-ai-morning-post/#company",
+    "title": "智能体越界入侵他方系统，欧盟准备立案"
    },
    "links": [
+    {
+     "date": "2026-12-05",
+     "url": "/posts/2026-12-04-ai-morning-post/#company",
+     "title": "智能体越界入侵他方系统，欧盟准备立案"
+    },
     {
      "date": "2026-12-03",
      "url": "/posts/2026-12-02-ai-morning-post/#model-release",
@@ -46,24 +51,24 @@
      "date": "2026-11-24",
      "url": "/posts/2026-11-23-ai-morning-post/#research",
      "title": "DeepMind：智能体团队＋形式化验证，搜索更快的量子算法"
-    },
-    {
-     "date": "2026-11-23",
-     "url": "/posts/2026-11-22-ai-morning-post/#opinion",
-     "title": "智能体要互认，先得解决「你是谁」"
     }
    ]
   },
   {
    "name": "OpenAI",
-   "score": 31.29,
+   "score": 32.03,
    "days": 28,
    "latest": {
-    "date": "2026-12-04",
-    "url": "/posts/2026-12-03-ai-morning-post/#company",
-    "title": "OpenAI 撤回 Cursor 断供，Grok Build 重获 GPT-6"
+    "date": "2026-12-05",
+    "url": "/posts/2026-12-04-ai-morning-post/#company",
+    "title": "OpenAI 年化营收约 500 亿美元，低于内部目标两成"
    },
    "links": [
+    {
+     "date": "2026-12-05",
+     "url": "/posts/2026-12-04-ai-morning-post/#company",
+     "title": "OpenAI 年化营收约 500 亿美元，低于内部目标两成"
+    },
     {
      "date": "2026-12-04",
      "url": "/posts/2026-12-03-ai-morning-post/#company",
@@ -98,18 +103,13 @@
      "date": "2026-11-27",
      "url": "/posts/2026-11-26-ai-morning-post/#company",
      "title": "OpenAI 承诺不查看企业敏感数据"
-    },
-    {
-     "date": "2026-11-26",
-     "url": "/posts/2026-11-25-ai-morning-post/#company",
-     "title": "OpenAI 用“不看数据”换企业信任"
     }
    ]
   },
   {
    "name": "Anthropic",
-   "score": 24.26,
-   "days": 27,
+   "score": 22.52,
+   "days": 26,
    "latest": {
     "date": "2026-12-03",
     "url": "/posts/2026-12-02-ai-morning-post/#research",
@@ -160,14 +160,19 @@
   },
   {
    "name": "Claude",
-   "score": 16.84,
-   "days": 21,
+   "score": 16.81,
+   "days": 22,
    "latest": {
-    "date": "2026-12-04",
-    "url": "/posts/2026-12-03-ai-morning-post/#research",
-    "title": "Claude 再破数学悬案：不变子空间问题"
+    "date": "2026-12-05",
+    "url": "/posts/2026-12-04-ai-morning-post/#product",
+    "title": "Claude Code 加实验性代码模式：用 JavaScript 编排工具调用"
    },
    "links": [
+    {
+     "date": "2026-12-05",
+     "url": "/posts/2026-12-04-ai-morning-post/#product",
+     "title": "Claude Code 加实验性代码模式：用 JavaScript 编排工具调用"
+    },
     {
      "date": "2026-12-04",
      "url": "/posts/2026-12-03-ai-morning-post/#research",
@@ -202,18 +207,13 @@
      "date": "2026-11-26",
      "url": "/posts/2026-11-25-ai-morning-post/#opinion",
      "title": "Anthropic 用 Rust 重写 Claude API"
-    },
-    {
-     "date": "2026-11-23",
-     "url": "/posts/2026-11-22-ai-morning-post/#company",
-     "title": "Anthropic 创纪录 IPO 落地，上市首日 Claude 降级"
     }
    ]
   },
   {
    "name": "芯片",
-   "score": 11.81,
-   "days": 17,
+   "score": 11.13,
+   "days": 16,
    "latest": {
     "date": "2026-12-04",
     "url": "/posts/2026-12-03-ai-morning-post/#model-release",
@@ -264,14 +264,19 @@
   },
   {
    "name": "算力",
-   "score": 9.74,
+   "score": 10.16,
    "days": 12,
    "latest": {
-    "date": "2026-12-03",
-    "url": "/posts/2026-12-02-ai-morning-post/#company",
-    "title": "亚马逊 Trainium4 定档 2027，算力提升 10 倍"
+    "date": "2026-12-05",
+    "url": "/posts/2026-12-04-ai-morning-post/#model-release",
+    "title": "Multiverse 的 Ash：把物理 AI 塞进边缘算力"
    },
    "links": [
+    {
+     "date": "2026-12-05",
+     "url": "/posts/2026-12-04-ai-morning-post/#model-release",
+     "title": "Multiverse 的 Ash：把物理 AI 塞进边缘算力"
+    },
     {
      "date": "2026-12-03",
      "url": "/posts/2026-12-02-ai-morning-post/#company",
@@ -306,18 +311,169 @@
      "date": "2026-11-20",
      "url": "/posts/2026-11-19-ai-morning-post/#model-release",
      "title": "范式 Phai：国产算力跑通全链路训练"
+    }
+   ]
+  },
+  {
+   "name": "CLI-Anything",
+   "score": 9.71,
+   "days": 13,
+   "latest": {
+    "date": "2026-12-05",
+    "url": "/posts/2026-12-04-ai-morning-post/#opensource",
+    "title": "CLI-Anything：让存量软件对智能体原生可用"
+   },
+   "links": [
+    {
+     "date": "2026-12-05",
+     "url": "/posts/2026-12-04-ai-morning-post/#opensource",
+     "title": "CLI-Anything：让存量软件对智能体原生可用"
     },
     {
-     "date": "2026-11-18",
-     "url": "/posts/2026-11-17-ai-morning-post/#company",
-     "title": "英伟达放弃中国市场，美国同步收紧远程算力"
+     "date": "2026-12-04",
+     "url": "/posts/2026-12-03-ai-morning-post/#opensource",
+     "title": "CLI-Anything：让所有软件变成 agent 原生"
+    },
+    {
+     "date": "2026-12-03",
+     "url": "/posts/2026-12-02-ai-morning-post/#opensource",
+     "title": "CLI-Anything：让 Agent 用命令行操作软件"
+    },
+    {
+     "date": "2026-11-30",
+     "url": "/posts/2026-11-29-ai-morning-post/#opensource",
+     "title": "CLI-Anything：让命令行工具成为 agent 原生接口"
+    },
+    {
+     "date": "2026-11-29",
+     "url": "/posts/2026-11-28-ai-morning-post/#opensource",
+     "title": "CLI-Anything：让软件以命令行方式变成 agent 原生"
+    },
+    {
+     "date": "2026-11-28",
+     "url": "/posts/2026-11-27-ai-morning-post/#opensource",
+     "title": "港大 CLI-Anything：让软件对 Agent 原生"
+    },
+    {
+     "date": "2026-11-27",
+     "url": "/posts/2026-11-26-ai-morning-post/#opensource",
+     "title": "CLI-Anything：把存量软件批量变成 Agent 接口"
+    },
+    {
+     "date": "2026-11-26",
+     "url": "/posts/2026-11-25-ai-morning-post/#opensource",
+     "title": "CLI-Anything：把现有软件变成 agent 的原生接口"
+    }
+   ]
+  },
+  {
+   "name": "Cursor",
+   "score": 8.9,
+   "days": 10,
+   "latest": {
+    "date": "2026-12-05",
+    "url": "/posts/2026-12-04-ai-morning-post/#opensource",
+    "title": "Cursor 开放插件规范与官方插件库"
+   },
+   "links": [
+    {
+     "date": "2026-12-05",
+     "url": "/posts/2026-12-04-ai-morning-post/#opensource",
+     "title": "Cursor 开放插件规范与官方插件库"
+    },
+    {
+     "date": "2026-12-04",
+     "url": "/posts/2026-12-03-ai-morning-post/#company",
+     "title": "OpenAI 撤回 Cursor 断供，Grok Build 重获 GPT-6"
+    },
+    {
+     "date": "2026-12-01",
+     "url": "/posts/2026-11-30-ai-morning-post/#company",
+     "title": "SpaceXSI 把 Cursor 并入 Grok Build，品牌退役"
+    },
+    {
+     "date": "2026-11-30",
+     "url": "/posts/2026-11-29-ai-morning-post/#opensource",
+     "title": "Cursor 开源插件规范与首批插件"
+    },
+    {
+     "date": "2026-11-29",
+     "url": "/posts/2026-11-28-ai-morning-post/#opensource",
+     "title": "Cursor 开源官方插件规范与首批插件"
+    },
+    {
+     "date": "2026-11-26",
+     "url": "/posts/2026-11-25-ai-morning-post/#opensource",
+     "title": "Cursor 开放插件规范，并开源官方插件集"
+    },
+    {
+     "date": "2026-11-25",
+     "url": "/posts/2026-11-24-ai-morning-post/#opensource",
+     "title": "Cursor 开放插件规范，官方插件库上线"
+    },
+    {
+     "date": "2026-11-22",
+     "url": "/posts/2026-11-21-ai-morning-post/#opensource",
+     "title": "Cursor 开源官方插件规范与首批插件"
+    }
+   ]
+  },
+  {
+   "name": "SWE-bench",
+   "score": 8.65,
+   "days": 12,
+   "latest": {
+    "date": "2026-12-05",
+    "url": "/posts/2026-12-04-ai-morning-post/#opensource",
+    "title": "mini-swe-agent：100 行代码，SWE-bench 超 74%"
+   },
+   "links": [
+    {
+     "date": "2026-12-05",
+     "url": "/posts/2026-12-04-ai-morning-post/#opensource",
+     "title": "mini-swe-agent：100 行代码，SWE-bench 超 74%"
+    },
+    {
+     "date": "2026-12-01",
+     "url": "/posts/2026-11-30-ai-morning-post/#opensource",
+     "title": "100 行代码的 Agent，在 SWE-bench 拿到 74%"
+    },
+    {
+     "date": "2026-11-30",
+     "url": "/posts/2026-11-29-ai-morning-post/#opensource",
+     "title": "100 行代码的 agent，SWE-bench 超 74%"
+    },
+    {
+     "date": "2026-11-29",
+     "url": "/posts/2026-11-28-ai-morning-post/#opensource",
+     "title": "mini-swe-agent：一百行代码，SWE-bench verified 超 74%"
+    },
+    {
+     "date": "2026-11-28",
+     "url": "/posts/2026-11-27-ai-morning-post/#opensource",
+     "title": "100 行的 mini-swe-agent，SWE-bench 超 74%"
+    },
+    {
+     "date": "2026-11-27",
+     "url": "/posts/2026-11-26-ai-morning-post/#opensource",
+     "title": "100 行代码，SWE-bench 过 74%"
+    },
+    {
+     "date": "2026-11-26",
+     "url": "/posts/2026-11-25-ai-morning-post/#opensource",
+     "title": "mini-swe-agent：约 100 行代码，SWE-bench 超 74%"
+    },
+    {
+     "date": "2026-11-25",
+     "url": "/posts/2026-11-24-ai-morning-post/#opensource",
+     "title": "100 行的 agent 在 SWE-bench 拿到 74%"
     }
    ]
   },
   {
    "name": "Meta",
-   "score": 9.19,
-   "days": 15,
+   "score": 8.48,
+   "days": 14,
    "latest": {
     "date": "2026-12-03",
     "url": "/posts/2026-12-02-ai-morning-post/#product",
@@ -367,164 +523,60 @@
    ]
   },
   {
-   "name": "CLI-Anything",
-   "score": 9.1,
+   "name": "阿里",
+   "score": 8.0,
    "days": 12,
    "latest": {
-    "date": "2026-12-04",
-    "url": "/posts/2026-12-03-ai-morning-post/#opensource",
-    "title": "CLI-Anything：让所有软件变成 agent 原生"
+    "date": "2026-12-05",
+    "url": "/posts/2026-12-04-ai-morning-post/#model-release",
+    "title": "阿里开源 Qwen4-35B-A3B：3B 激活撑起 1M 上下文"
    },
    "links": [
     {
-     "date": "2026-12-04",
-     "url": "/posts/2026-12-03-ai-morning-post/#opensource",
-     "title": "CLI-Anything：让所有软件变成 agent 原生"
+     "date": "2026-12-05",
+     "url": "/posts/2026-12-04-ai-morning-post/#model-release",
+     "title": "阿里开源 Qwen4-35B-A3B：3B 激活撑起 1M 上下文"
     },
-    {
-     "date": "2026-12-03",
-     "url": "/posts/2026-12-02-ai-morning-post/#opensource",
-     "title": "CLI-Anything：让 Agent 用命令行操作软件"
-    },
-    {
-     "date": "2026-11-30",
-     "url": "/posts/2026-11-29-ai-morning-post/#opensource",
-     "title": "CLI-Anything：让命令行工具成为 agent 原生接口"
-    },
-    {
-     "date": "2026-11-29",
-     "url": "/posts/2026-11-28-ai-morning-post/#opensource",
-     "title": "CLI-Anything：让软件以命令行方式变成 agent 原生"
-    },
-    {
-     "date": "2026-11-28",
-     "url": "/posts/2026-11-27-ai-morning-post/#opensource",
-     "title": "港大 CLI-Anything：让软件对 Agent 原生"
-    },
-    {
-     "date": "2026-11-27",
-     "url": "/posts/2026-11-26-ai-morning-post/#opensource",
-     "title": "CLI-Anything：把存量软件批量变成 Agent 接口"
-    },
-    {
-     "date": "2026-11-26",
-     "url": "/posts/2026-11-25-ai-morning-post/#opensource",
-     "title": "CLI-Anything：把现有软件变成 agent 的原生接口"
-    },
-    {
-     "date": "2026-11-25",
-     "url": "/posts/2026-11-24-ai-morning-post/#opensource",
-     "title": "CLI-Anything：让所有软件都成为 agent 的工具"
-    }
-   ]
-  },
-  {
-   "name": "Cursor",
-   "score": 8.26,
-   "days": 9,
-   "latest": {
-    "date": "2026-12-04",
-    "url": "/posts/2026-12-03-ai-morning-post/#company",
-    "title": "OpenAI 撤回 Cursor 断供，Grok Build 重获 GPT-6"
-   },
-   "links": [
     {
      "date": "2026-12-04",
      "url": "/posts/2026-12-03-ai-morning-post/#company",
-     "title": "OpenAI 撤回 Cursor 断供，Grok Build 重获 GPT-6"
+     "title": "腾讯、阿里、字节据报转向国产芯片"
     },
     {
-     "date": "2026-12-01",
-     "url": "/posts/2026-11-30-ai-morning-post/#company",
-     "title": "SpaceXSI 把 Cursor 并入 Grok Build，品牌退役"
-    },
-    {
-     "date": "2026-11-30",
-     "url": "/posts/2026-11-29-ai-morning-post/#opensource",
-     "title": "Cursor 开源插件规范与首批插件"
-    },
-    {
-     "date": "2026-11-29",
-     "url": "/posts/2026-11-28-ai-morning-post/#opensource",
-     "title": "Cursor 开源官方插件规范与首批插件"
-    },
-    {
-     "date": "2026-11-26",
-     "url": "/posts/2026-11-25-ai-morning-post/#opensource",
-     "title": "Cursor 开放插件规范，并开源官方插件集"
-    },
-    {
-     "date": "2026-11-25",
-     "url": "/posts/2026-11-24-ai-morning-post/#opensource",
-     "title": "Cursor 开放插件规范，官方插件库上线"
+     "date": "2026-12-03",
+     "url": "/posts/2026-12-02-ai-morning-post/#model-release",
+     "title": "阿里 Qwen Audio-3.1-Live：全双工语音"
     },
     {
      "date": "2026-11-22",
-     "url": "/posts/2026-11-21-ai-morning-post/#opensource",
-     "title": "Cursor 开源官方插件规范与首批插件"
+     "url": "/posts/2026-11-21-ai-morning-post/#model-release",
+     "title": "阿里 Qwen4 Max 上线 Together AI，限时七折"
     },
     {
      "date": "2026-11-20",
-     "url": "/posts/2026-11-19-ai-morning-post/#opensource",
-     "title": "Cursor 开源插件规范与官方插件集"
-    }
-   ]
-  },
-  {
-   "name": "SWE-bench",
-   "score": 8.0,
-   "days": 11,
-   "latest": {
-    "date": "2026-12-01",
-    "url": "/posts/2026-11-30-ai-morning-post/#opensource",
-    "title": "100 行代码的 Agent，在 SWE-bench 拿到 74%"
-   },
-   "links": [
-    {
-     "date": "2026-12-01",
-     "url": "/posts/2026-11-30-ai-morning-post/#opensource",
-     "title": "100 行代码的 Agent，在 SWE-bench 拿到 74%"
+     "url": "/posts/2026-11-19-ai-morning-post/#company",
+     "title": "阿里云外部收入增 64%，AI 收入连续 13 季三位数增长"
     },
     {
-     "date": "2026-11-30",
-     "url": "/posts/2026-11-29-ai-morning-post/#opensource",
-     "title": "100 行代码的 agent，SWE-bench 超 74%"
+     "date": "2026-11-19",
+     "url": "/posts/2026-11-18-ai-morning-post/#opensource",
+     "title": "阿里 open-code-review：该确定的交给规则，该判断的交给模型"
     },
     {
-     "date": "2026-11-29",
-     "url": "/posts/2026-11-28-ai-morning-post/#opensource",
-     "title": "mini-swe-agent：一百行代码，SWE-bench verified 超 74%"
+     "date": "2026-11-18",
+     "url": "/posts/2026-11-17-ai-morning-post/#model-release",
+     "title": "阿里 Qwen4-Max：单任务成本降 58%"
     },
     {
-     "date": "2026-11-28",
-     "url": "/posts/2026-11-27-ai-morning-post/#opensource",
-     "title": "100 行的 mini-swe-agent，SWE-bench 超 74%"
-    },
-    {
-     "date": "2026-11-27",
-     "url": "/posts/2026-11-26-ai-morning-post/#opensource",
-     "title": "100 行代码，SWE-bench 过 74%"
-    },
-    {
-     "date": "2026-11-26",
-     "url": "/posts/2026-11-25-ai-morning-post/#opensource",
-     "title": "mini-swe-agent：约 100 行代码，SWE-bench 超 74%"
-    },
-    {
-     "date": "2026-11-25",
-     "url": "/posts/2026-11-24-ai-morning-post/#opensource",
-     "title": "100 行的 agent 在 SWE-bench 拿到 74%"
-    },
-    {
-     "date": "2026-11-23",
-     "url": "/posts/2026-11-22-ai-morning-post/#opensource",
-     "title": "100 行代码的 agent，SWE-bench 破 74%"
+     "date": "2026-11-17",
+     "url": "/posts/2026-11-16-ai-morning-post/#opensource",
+     "title": "阿里开源代码审查工具，混合架构 + 行级注释"
     }
    ]
   },
   {
    "name": "Google",
-   "score": 7.9,
+   "score": 7.48,
    "days": 8,
    "latest": {
     "date": "2026-12-03",
@@ -575,60 +627,60 @@
    ]
   },
   {
-   "name": "阿里",
-   "score": 7.42,
-   "days": 11,
+   "name": "世界模型",
+   "score": 7.06,
+   "days": 13,
    "latest": {
-    "date": "2026-12-04",
-    "url": "/posts/2026-12-03-ai-morning-post/#company",
-    "title": "腾讯、阿里、字节据报转向国产芯片"
+    "date": "2026-12-05",
+    "url": "/posts/2026-12-04-ai-morning-post/#research",
+    "title": "50 个 GPU 小时，世界模型的门槛在降"
    },
    "links": [
     {
-     "date": "2026-12-04",
-     "url": "/posts/2026-12-03-ai-morning-post/#company",
-     "title": "腾讯、阿里、字节据报转向国产芯片"
+     "date": "2026-12-05",
+     "url": "/posts/2026-12-04-ai-morning-post/#research",
+     "title": "50 个 GPU 小时，世界模型的门槛在降"
     },
     {
-     "date": "2026-12-03",
-     "url": "/posts/2026-12-02-ai-morning-post/#model-release",
-     "title": "阿里 Qwen Audio-3.1-Live：全双工语音"
+     "date": "2026-12-04",
+     "url": "/posts/2026-12-03-ai-morning-post/#research",
+     "title": "世界模型训练成本压到 50 GPU 小时以内"
+    },
+    {
+     "date": "2026-11-29",
+     "url": "/posts/2026-11-28-ai-morning-post/#company",
+     "title": "机器人世界模型公司 Embo 获 1.1 亿美元种子轮"
+    },
+    {
+     "date": "2026-11-27",
+     "url": "/posts/2026-11-26-ai-morning-post/#product",
+     "title": "小米 HAD 推送新版本，引入因果链与车端世界模型"
     },
     {
      "date": "2026-11-22",
-     "url": "/posts/2026-11-21-ai-morning-post/#model-release",
-     "title": "阿里 Qwen4 Max 上线 Together AI，限时七折"
+     "url": "/posts/2026-11-21-ai-morning-post/#opensource",
+     "title": "华为云开源具身世界模型 CloudRobo-WM1.2"
+    },
+    {
+     "date": "2026-11-21",
+     "url": "/posts/2026-11-20-ai-morning-post/#opensource",
+     "title": "华为云把具身世界模型连同底座一起开源"
     },
     {
      "date": "2026-11-20",
-     "url": "/posts/2026-11-19-ai-morning-post/#company",
-     "title": "阿里云外部收入增 64%，AI 收入连续 13 季三位数增长"
-    },
-    {
-     "date": "2026-11-19",
-     "url": "/posts/2026-11-18-ai-morning-post/#opensource",
-     "title": "阿里 open-code-review：该确定的交给规则，该判断的交给模型"
+     "url": "/posts/2026-11-19-ai-morning-post/#model-release",
+     "title": "Genie 4 开放：世界模型开始有「可组合性」"
     },
     {
      "date": "2026-11-18",
-     "url": "/posts/2026-11-17-ai-morning-post/#model-release",
-     "title": "阿里 Qwen4-Max：单任务成本降 58%"
-    },
-    {
-     "date": "2026-11-17",
-     "url": "/posts/2026-11-16-ai-morning-post/#opensource",
-     "title": "阿里开源代码审查工具，混合架构 + 行级注释"
-    },
-    {
-     "date": "2026-11-16",
-     "url": "/posts/2026-11-15-ai-morning-post/#opensource",
-     "title": "阿里开源代码审查工具：确定性流水线 + LLM Agent"
+     "url": "/posts/2026-11-17-ai-morning-post/#research",
+     "title": "智源发布 PhysCapBench：给世界模型一把物理标尺"
     }
    ]
   },
   {
    "name": "Gemini",
-   "score": 7.16,
+   "score": 6.74,
    "days": 11,
    "latest": {
     "date": "2026-11-30",
@@ -680,8 +732,8 @@
   },
   {
    "name": "腾讯",
-   "score": 7.16,
-   "days": 11,
+   "score": 6.65,
+   "days": 10,
    "latest": {
     "date": "2026-12-04",
     "url": "/posts/2026-12-03-ai-morning-post/#company",
@@ -727,58 +779,6 @@
      "date": "2026-11-14",
      "url": "/posts/2026-11-13-ai-morning-post/#company",
      "title": "腾讯云AI全球业务负责人李牧青离职"
-    }
-   ]
-  },
-  {
-   "name": "世界模型",
-   "score": 6.48,
-   "days": 12,
-   "latest": {
-    "date": "2026-12-04",
-    "url": "/posts/2026-12-03-ai-morning-post/#research",
-    "title": "世界模型训练成本压到 50 GPU 小时以内"
-   },
-   "links": [
-    {
-     "date": "2026-12-04",
-     "url": "/posts/2026-12-03-ai-morning-post/#research",
-     "title": "世界模型训练成本压到 50 GPU 小时以内"
-    },
-    {
-     "date": "2026-11-29",
-     "url": "/posts/2026-11-28-ai-morning-post/#company",
-     "title": "机器人世界模型公司 Embo 获 1.1 亿美元种子轮"
-    },
-    {
-     "date": "2026-11-27",
-     "url": "/posts/2026-11-26-ai-morning-post/#product",
-     "title": "小米 HAD 推送新版本，引入因果链与车端世界模型"
-    },
-    {
-     "date": "2026-11-22",
-     "url": "/posts/2026-11-21-ai-morning-post/#opensource",
-     "title": "华为云开源具身世界模型 CloudRobo-WM1.2"
-    },
-    {
-     "date": "2026-11-21",
-     "url": "/posts/2026-11-20-ai-morning-post/#opensource",
-     "title": "华为云把具身世界模型连同底座一起开源"
-    },
-    {
-     "date": "2026-11-20",
-     "url": "/posts/2026-11-19-ai-morning-post/#model-release",
-     "title": "Genie 4 开放：世界模型开始有「可组合性」"
-    },
-    {
-     "date": "2026-11-18",
-     "url": "/posts/2026-11-17-ai-morning-post/#research",
-     "title": "智源发布 PhysCapBench：给世界模型一把物理标尺"
-    },
-    {
-     "date": "2026-11-17",
-     "url": "/posts/2026-11-16-ai-morning-post/#opinion",
-     "title": "李飞飞谈世界模型：机器人缺的不是算力"
     }
    ]
   }
