@@ -71,7 +71,7 @@ tags: [tag1, tag2]
 
 ## 读者互动 + 分类筛选
 
-- **点赞 / 评论 / 消息盒子**：由自托管后端 `comments-server/`（`mg-api.panyifeng.xyz`，FastAPI+SQLite on pyf）驱动。`_config.yml` 的 `comments_api` 指向它；前端 `assets/js/reactions.js` 在 post/video 详情页挂完整态、在 showcase/game/note/video 卡片挂紧凑态 drawer，header「消息」slide-over 聚合全站最近评论。后端不可达时整层静默降级。部署/运维（含删垃圾评论命令）见 `comments-server/README.md`。
+- **点赞 / 评论 / 消息盒子**：由自托管后端 `comments-server/`（`mg-api.jinzi.cyou`，FastAPI+SQLite on pyf）驱动。`_config.yml` 的 `comments_api` 指向它；前端 `assets/js/reactions.js` 在 post/video 详情页挂完整态、在 showcase/game/note/video 卡片挂紧凑态 drawer，header「消息」slide-over 聚合全站最近评论。后端不可达时整层静默降级。部署/运维（含删垃圾评论命令）见 `comments-server/README.md`。
 - **分类筛选**：`assets/js/filter.js`（复用 `.ms-chip`，`?cat=` 同步 URL）作用于 `/notes/`、`/showcases/`、`/videos/`、`/games/`。posts 用 `category` front matter、games 用 `category`（`add-game.py --category`）、videos 按 `weekly` tag 派生周报/专题、showcases 在 `showcases.md` 的 `data-cats` 上标注。
 
 ## 本地预览（可选）

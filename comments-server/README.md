@@ -3,7 +3,7 @@
 Tiny FastAPI + SQLite backend that gives the static Marginalia site (GitHub
 Pages) reader interaction: **likes**, **comments**, and a sitewide **recent
 comments** feed for the header 消息盒子. Runs on the pyf server (广州), exposed
-over HTTPS at `mg-api.panyifeng.xyz`.
+over HTTPS at `mg-api.jinzi.cyou`.
 
 Excluded from the Jekyll build (`exclude: comments-server` in `_config.yml`),
 so it ships in the repo but is never served by Pages.
@@ -41,7 +41,7 @@ MG_RATE_WINDOW=60
 ## Deploy (pyf)
 
 ```bash
-# 1. DNS: alidns add A record mg-api.panyifeng.xyz -> pyf
+# 1. DNS: alidns add A record mg-api.jinzi.cyou -> pyf
 # 2. ship code
 ssh pyf 'sudo mkdir -p /opt/mg-comments && sudo chown $USER /opt/mg-comments'
 scp -r app.py requirements.txt pyf:/opt/mg-comments/
@@ -52,7 +52,7 @@ ssh pyf 'sudo tee /etc/mg-comments.env < ... ; sudo cp mg-comments.service /etc/
 ssh pyf 'sudo systemctl daemon-reload && sudo systemctl enable --now mg-comments'
 # 5. acme cert + nginx vhost reverse-proxy 127.0.0.1:8790 (see pyf-server-deploy skill)
 # 6. verify
-curl https://mg-api.panyifeng.xyz/api/health
+curl https://mg-api.jinzi.cyou/api/health
 ```
 
 ## Local dev
@@ -67,6 +67,6 @@ curl -s localhost:8790/api/health
 
 ```bash
 # delete a spam comment by id
-curl -X DELETE https://mg-api.panyifeng.xyz/api/comments/42 \
+curl -X DELETE https://mg-api.jinzi.cyou/api/comments/42 \
   -H "Authorization: Bearer $MG_ADMIN_TOKEN"
 ```

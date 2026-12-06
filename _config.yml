@@ -26,7 +26,7 @@ url: "https://jinzi.cyou"
 
 # 点赞/评论后端（自托管 FastAPI+SQLite，pyf 广州）。详见 comments-server/。
 # 留空则整个互动层（点赞/评论/消息盒子）静默禁用。
-comments_api: "https://mg-api.panyifeng.xyz"
+comments_api: "https://mg-api.jinzi.cyou"
 
 markdown: kramdown
 highlighter: rouge

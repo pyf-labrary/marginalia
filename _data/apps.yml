@@ -25,7 +25,7 @@
 - slug: claude-web-terminal
   image: /assets/img/site/covers/claude-web-terminal.jpg
   title: Claude Web Terminal
-  url: https://tty.panyifeng.xyz/
+  url: https://github.com/pyf-labrary/claude-web-terminal
   external: true
   date: 2026-05-24
   tags: [终端, Claude Code, tmux, 自托管]
@@ -33,7 +33,7 @@
 - slug: english-interview
   image: /assets/img/site/covers/english-interview.jpg
   title: English Interview · Drill
-  url: https://eng.panyifeng.xyz/
+  url: https://eng.jinzi.cyou/
   external: true
   date: 2026-05-31
   tags: [英语, 口语, PWA, DeepSeek]

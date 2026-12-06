@@ -13,7 +13,7 @@ cover: /assets/img/posts/2026-06-11-fable5/cover.jpg
 <figure>
 <video controls muted loop playsinline preload="metadata" style="width:100%;border-radius:3px"
        poster="/assets/img/posts/2026-06-11-fable5/cover.jpg">
-  <source src="https://game.panyifeng.xyz/media/posts/2026-06-11-fable5/forest.mp4" type="video/mp4">
+  <source src="https://game.jinzi.cyou/media/posts/2026-06-11-fable5/forest.mp4" type="video/mp4">
 </video>
 <figcaption>Fable 5 单 prompt 生成的 photoreal three.js 森林，浏览器实时渲染（<a href="https://x.com/mattshumer_/status/2064449498596757643">Matt Shumer 原帖</a>视频，已转存自托管）</figcaption>
 </figure>
@@ -49,7 +49,7 @@ Anthropic 于 2026-06-09 发布 Claude Fable 5（Mythos-class 模型加安全层
 
 <figure>
 <video controls muted loop playsinline preload="metadata" style="width:100%;border-radius:3px">
-  <source src="https://game.panyifeng.xyz/media/posts/2026-06-11-fable5/leveldevil.mp4" type="video/mp4">
+  <source src="https://game.jinzi.cyou/media/posts/2026-06-11-fable5/leveldevil.mp4" type="video/mp4">
 </video>
 <figcaption>《只有一道门》（Level Devil）复刻实录，medium effort 档单 prompt 产物（<a href="https://x.com/LexnLin/status/2064450732850348518">@LexnLin 原帖</a>视频，转存自托管）</figcaption>
 </figure>
@@ -67,7 +67,7 @@ Anthropic 于 2026-06-09 发布 Claude Fable 5（Mythos-class 模型加安全层
 
 <figure>
 <video controls muted loop playsinline preload="metadata" style="width:100%;border-radius:3px">
-  <source src="https://game.panyifeng.xyz/media/posts/2026-06-11-fable5/pskiller.mp4" type="video/mp4">
+  <source src="https://game.jinzi.cyou/media/posts/2026-06-11-fable5/pskiller.mp4" type="video/mp4">
 </video>
 <figcaption>「我用一句 prompt 杀死了一家 2400 亿美元的公司」——浏览器版 Photoshop 复刻演示（<a href="https://x.com/hewarsaber/status/2064404745452744793">@hewarsaber 原帖</a>视频，转存自托管）</figcaption>
 </figure>

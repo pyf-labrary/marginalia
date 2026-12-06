@@ -23,7 +23,7 @@ wide: true
 
 → [下载 APK](https://ftp.ssbx.site/apps/babel/babel-0.1.0.apk)（0.1.0，51MB，Android 8.0 及以上。侧装安装，手机会提示来自未知来源）
 
-→ [网页版](https://game.panyifeng.xyz/babel/)（2026-10-22 起，手机浏览器直接玩，进度存在浏览器里，和 App 的备份文件互通）
+→ [网页版](https://game.jinzi.cyou/babel/)（2026-10-22 起，手机浏览器直接玩，进度存在浏览器里，和 App 的备份文件互通）
 
 技术栈：Kotlin + Jetpack Compose。能力分、段位、复习间隔这些数值逻辑都在纯 Kotlin 层，带单测。题库是预制的 SQLite，随安装包分发；进度存在另一个库里，可以导出成 JSON，换手机后导入。题目和短文由 DeepSeek 生成，再让模型独立答一遍核对答案；单词和听力音频（9103 条）用 Edge TTS 预先合成。App 只申请振动权限，没有联网权限。
 
@@ -103,7 +103,7 @@ wide: true
 </li>
 
 <li class="cover-row">
-<a class="cover-media" href="https://tty.panyifeng.xyz/"><img src="/assets/img/site/covers/claude-web-terminal.jpg" alt="Claude Web Terminal 实际界面：浏览器里的 Claude Code 多窗口会话" loading="lazy"></a>
+<a class="cover-media" href="https://github.com/pyf-labrary/claude-web-terminal"><img src="/assets/img/site/covers/claude-web-terminal.jpg" alt="Claude Web Terminal 实际界面：浏览器里的 Claude Code 多窗口会话" loading="lazy"></a>
 <div class="cover-body" markdown="1">
 ## Claude Web Terminal
 
@@ -111,7 +111,6 @@ wide: true
 
 多窗口分页，随手增删；每个窗口由 **tmux** 托管，所以关掉标签页、重启服务、甚至重启整台机器后，会话依然在跑，重新打开就接回原处。记常用工作目录、用户名密码登录（HTTP + WebSocket 双重 cookie 鉴权）、xterm 本地打包（不依赖 CDN，弱网/被墙也能开）。
 
-→ [打开 Claude Web Terminal](https://tty.panyifeng.xyz/)（私人部署，需账号密码）
 → [源代码](https://github.com/pyf-labrary/claude-web-terminal)（MIT 开源）
 
 技术栈：Node + node-pty + ws + express 后端，原生 JS + xterm.js 前端，tmux 做会话持久层；nginx 反代 + TLS + systemd 自启。开箱即用的 systemd unit 和 nginx 配置都在仓库 `deploy/`。
@@ -119,13 +118,13 @@ wide: true
 </li>
 
 <li class="cover-row">
-<a class="cover-media" href="https://eng.panyifeng.xyz/"><img src="/assets/img/site/covers/english-interview.jpg" alt="English Interview Drill 实际界面" loading="lazy"></a>
+<a class="cover-media" href="https://eng.jinzi.cyou/"><img src="/assets/img/site/covers/english-interview.jpg" alt="English Interview Drill 实际界面" loading="lazy"></a>
 <div class="cover-body" markdown="1">
 ## English Interview · Drill
 
 英语口语面试训练器：抽题 → 对着麦克风说 → 实时转写 → AI 按面试官标准逐维度评分、给出改进版范答，还能和 AI 面试官多轮对练、观摩两个 AI 互相面试。全方位主题（自我介绍 / 行为面 / 系统设计 / 谈薪…），手机即开即用，为外企英面而生。
 
-→ [打开 Interview Drill](https://eng.panyifeng.xyz/)（私人 demo，需带访问 token）
+→ [打开 Interview Drill](https://eng.jinzi.cyou/)（私人 demo，需带访问 token）
 → [源代码](https://github.com/pyf-labrary/english-interview)
 
 技术栈：FastAPI 后端 + React/Tailwind 前端（预编译、全资源同域自托管）。LLM 走 DeepSeek V4，STT 以浏览器 Web Speech 实时转写为主、faster-whisper base.en 服务器兜底，TTS 走 Microsoft Edge Neural（英 / 印口音，对练模式双声线）。鉴权 + nginx 限流防白嫖。
