@@ -1,17 +1,22 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "window_days": 30,
  "topics": [
   {
    "name": "Agent",
-   "score": 53.0,
+   "score": 54.23,
    "days": 23,
    "latest": {
-    "date": "2026-12-05",
-    "url": "/posts/2026-12-04-ai-morning-post/#company",
-    "title": "智能体越界入侵他方系统，欧盟准备立案"
+    "date": "2026-12-06",
+    "url": "/posts/2026-12-05-ai-morning-post/#product",
+    "title": "Vercel 试验人机协同看板：人类与编码 Agent 一起排任务"
    },
    "links": [
+    {
+     "date": "2026-12-06",
+     "url": "/posts/2026-12-05-ai-morning-post/#product",
+     "title": "Vercel 试验人机协同看板：人类与编码 Agent 一起排任务"
+    },
     {
      "date": "2026-12-05",
      "url": "/posts/2026-12-04-ai-morning-post/#company",
@@ -46,24 +51,24 @@
      "date": "2026-11-25",
      "url": "/posts/2026-11-24-ai-morning-post/#research",
      "title": "给多智能体协作补一个开放式基准"
-    },
-    {
-     "date": "2026-11-24",
-     "url": "/posts/2026-11-23-ai-morning-post/#research",
-     "title": "DeepMind：智能体团队＋形式化验证，搜索更快的量子算法"
     }
    ]
   },
   {
    "name": "OpenAI",
-   "score": 32.03,
+   "score": 34.81,
    "days": 28,
    "latest": {
-    "date": "2026-12-05",
-    "url": "/posts/2026-12-04-ai-morning-post/#company",
-    "title": "OpenAI 年化营收约 500 亿美元，低于内部目标两成"
+    "date": "2026-12-06",
+    "url": "/posts/2026-12-05-ai-morning-post/#company",
+    "title": "OpenAI：500 亿美元的年化，和一条走平的曲线"
    },
    "links": [
+    {
+     "date": "2026-12-06",
+     "url": "/posts/2026-12-05-ai-morning-post/#company",
+     "title": "OpenAI：500 亿美元的年化，和一条走平的曲线"
+    },
     {
      "date": "2026-12-05",
      "url": "/posts/2026-12-04-ai-morning-post/#company",
@@ -98,24 +103,24 @@
      "date": "2026-11-28",
      "url": "/posts/2026-11-27-ai-morning-post/#company",
      "title": "OpenAI 反诉苹果：商业机密之争升级"
-    },
-    {
-     "date": "2026-11-27",
-     "url": "/posts/2026-11-26-ai-morning-post/#company",
-     "title": "OpenAI 承诺不查看企业敏感数据"
     }
    ]
   },
   {
    "name": "Anthropic",
-   "score": 22.52,
-   "days": 26,
+   "score": 26.9,
+   "days": 27,
    "latest": {
-    "date": "2026-12-03",
-    "url": "/posts/2026-12-02-ai-morning-post/#research",
-    "title": "Anthropic 的密码学突破：有限，但不小"
+    "date": "2026-12-06",
+    "url": "/posts/2026-12-05-ai-morning-post/#company",
+    "title": "Anthropic 的 15 亿美元：投的不是模型，是服务"
    },
    "links": [
+    {
+     "date": "2026-12-06",
+     "url": "/posts/2026-12-05-ai-morning-post/#company",
+     "title": "Anthropic 的 15 亿美元：投的不是模型，是服务"
+    },
     {
      "date": "2026-12-03",
      "url": "/posts/2026-12-02-ai-morning-post/#research",
@@ -150,24 +155,24 @@
      "date": "2026-11-26",
      "url": "/posts/2026-11-25-ai-morning-post/#company",
      "title": "Anthropic 股价跌破发行价"
-    },
-    {
-     "date": "2026-11-25",
-     "url": "/posts/2026-11-24-ai-morning-post/#company",
-     "title": "Anthropic 跌破发行价，AI 估值的第一块松动"
     }
    ]
   },
   {
    "name": "Claude",
-   "score": 16.81,
+   "score": 18.68,
    "days": 22,
    "latest": {
-    "date": "2026-12-05",
-    "url": "/posts/2026-12-04-ai-morning-post/#product",
-    "title": "Claude Code 加实验性代码模式：用 JavaScript 编排工具调用"
+    "date": "2026-12-06",
+    "url": "/posts/2026-12-05-ai-morning-post/#research",
+    "title": "Anthropic 公开历代 Claude 预训练 loss 曲线"
    },
    "links": [
+    {
+     "date": "2026-12-06",
+     "url": "/posts/2026-12-05-ai-morning-post/#research",
+     "title": "Anthropic 公开历代 Claude 预训练 loss 曲线"
+    },
     {
      "date": "2026-12-05",
      "url": "/posts/2026-12-04-ai-morning-post/#product",
@@ -202,17 +207,12 @@
      "date": "2026-11-28",
      "url": "/posts/2026-11-27-ai-morning-post/#opinion",
      "title": "Claude 被指“破坏”研究任务，单点报告为何值得讨论"
-    },
-    {
-     "date": "2026-11-26",
-     "url": "/posts/2026-11-25-ai-morning-post/#opinion",
-     "title": "Anthropic 用 Rust 重写 Claude API"
     }
    ]
   },
   {
    "name": "芯片",
-   "score": 11.13,
+   "score": 10.52,
    "days": 16,
    "latest": {
     "date": "2026-12-04",
@@ -263,8 +263,60 @@
    ]
   },
   {
+   "name": "CLI-Anything",
+   "score": 10.29,
+   "days": 14,
+   "latest": {
+    "date": "2026-12-06",
+    "url": "/posts/2026-12-05-ai-morning-post/#opensource",
+    "title": "CLI-Anything：把软件包成 Agent 能直接调的命令行"
+   },
+   "links": [
+    {
+     "date": "2026-12-06",
+     "url": "/posts/2026-12-05-ai-morning-post/#opensource",
+     "title": "CLI-Anything：把软件包成 Agent 能直接调的命令行"
+    },
+    {
+     "date": "2026-12-05",
+     "url": "/posts/2026-12-04-ai-morning-post/#opensource",
+     "title": "CLI-Anything：让存量软件对智能体原生可用"
+    },
+    {
+     "date": "2026-12-04",
+     "url": "/posts/2026-12-03-ai-morning-post/#opensource",
+     "title": "CLI-Anything：让所有软件变成 agent 原生"
+    },
+    {
+     "date": "2026-12-03",
+     "url": "/posts/2026-12-02-ai-morning-post/#opensource",
+     "title": "CLI-Anything：让 Agent 用命令行操作软件"
+    },
+    {
+     "date": "2026-11-30",
+     "url": "/posts/2026-11-29-ai-morning-post/#opensource",
+     "title": "CLI-Anything：让命令行工具成为 agent 原生接口"
+    },
+    {
+     "date": "2026-11-29",
+     "url": "/posts/2026-11-28-ai-morning-post/#opensource",
+     "title": "CLI-Anything：让软件以命令行方式变成 agent 原生"
+    },
+    {
+     "date": "2026-11-28",
+     "url": "/posts/2026-11-27-ai-morning-post/#opensource",
+     "title": "港大 CLI-Anything：让软件对 Agent 原生"
+    },
+    {
+     "date": "2026-11-27",
+     "url": "/posts/2026-11-26-ai-morning-post/#opensource",
+     "title": "CLI-Anything：把存量软件批量变成 Agent 接口"
+    }
+   ]
+  },
+  {
    "name": "算力",
-   "score": 10.16,
+   "score": 9.61,
    "days": 12,
    "latest": {
     "date": "2026-12-05",
@@ -315,67 +367,20 @@
    ]
   },
   {
-   "name": "CLI-Anything",
-   "score": 9.71,
-   "days": 13,
-   "latest": {
-    "date": "2026-12-05",
-    "url": "/posts/2026-12-04-ai-morning-post/#opensource",
-    "title": "CLI-Anything：让存量软件对智能体原生可用"
-   },
-   "links": [
-    {
-     "date": "2026-12-05",
-     "url": "/posts/2026-12-04-ai-morning-post/#opensource",
-     "title": "CLI-Anything：让存量软件对智能体原生可用"
-    },
-    {
-     "date": "2026-12-04",
-     "url": "/posts/2026-12-03-ai-morning-post/#opensource",
-     "title": "CLI-Anything：让所有软件变成 agent 原生"
-    },
-    {
-     "date": "2026-12-03",
-     "url": "/posts/2026-12-02-ai-morning-post/#opensource",
-     "title": "CLI-Anything：让 Agent 用命令行操作软件"
-    },
-    {
-     "date": "2026-11-30",
-     "url": "/posts/2026-11-29-ai-morning-post/#opensource",
-     "title": "CLI-Anything：让命令行工具成为 agent 原生接口"
-    },
-    {
-     "date": "2026-11-29",
-     "url": "/posts/2026-11-28-ai-morning-post/#opensource",
-     "title": "CLI-Anything：让软件以命令行方式变成 agent 原生"
-    },
-    {
-     "date": "2026-11-28",
-     "url": "/posts/2026-11-27-ai-morning-post/#opensource",
-     "title": "港大 CLI-Anything：让软件对 Agent 原生"
-    },
-    {
-     "date": "2026-11-27",
-     "url": "/posts/2026-11-26-ai-morning-post/#opensource",
-     "title": "CLI-Anything：把存量软件批量变成 Agent 接口"
-    },
-    {
-     "date": "2026-11-26",
-     "url": "/posts/2026-11-25-ai-morning-post/#opensource",
-     "title": "CLI-Anything：把现有软件变成 agent 的原生接口"
-    }
-   ]
-  },
-  {
    "name": "Cursor",
-   "score": 8.9,
-   "days": 10,
+   "score": 9.52,
+   "days": 11,
    "latest": {
-    "date": "2026-12-05",
-    "url": "/posts/2026-12-04-ai-morning-post/#opensource",
-    "title": "Cursor 开放插件规范与官方插件库"
+    "date": "2026-12-06",
+    "url": "/posts/2026-12-05-ai-morning-post/#opensource",
+    "title": "Cursor 开放插件规范，生态开始标准化"
    },
    "links": [
+    {
+     "date": "2026-12-06",
+     "url": "/posts/2026-12-05-ai-morning-post/#opensource",
+     "title": "Cursor 开放插件规范，生态开始标准化"
+    },
     {
      "date": "2026-12-05",
      "url": "/posts/2026-12-04-ai-morning-post/#opensource",
@@ -410,17 +415,12 @@
      "date": "2026-11-25",
      "url": "/posts/2026-11-24-ai-morning-post/#opensource",
      "title": "Cursor 开放插件规范，官方插件库上线"
-    },
-    {
-     "date": "2026-11-22",
-     "url": "/posts/2026-11-21-ai-morning-post/#opensource",
-     "title": "Cursor 开源官方插件规范与首批插件"
     }
    ]
   },
   {
    "name": "SWE-bench",
-   "score": 8.65,
+   "score": 8.26,
    "days": 12,
    "latest": {
     "date": "2026-12-05",
@@ -472,8 +472,8 @@
   },
   {
    "name": "Meta",
-   "score": 8.48,
-   "days": 14,
+   "score": 7.77,
+   "days": 13,
    "latest": {
     "date": "2026-12-03",
     "url": "/posts/2026-12-02-ai-morning-post/#product",
@@ -524,7 +524,7 @@
   },
   {
    "name": "阿里",
-   "score": 8.0,
+   "score": 7.55,
    "days": 12,
    "latest": {
     "date": "2026-12-05",
@@ -576,7 +576,7 @@
   },
   {
    "name": "Google",
-   "score": 7.48,
+   "score": 7.06,
    "days": 8,
    "latest": {
     "date": "2026-12-03",
@@ -628,7 +628,7 @@
   },
   {
    "name": "世界模型",
-   "score": 7.06,
+   "score": 6.61,
    "days": 13,
    "latest": {
     "date": "2026-12-05",
@@ -680,7 +680,7 @@
   },
   {
    "name": "Gemini",
-   "score": 6.74,
+   "score": 6.32,
    "days": 11,
    "latest": {
     "date": "2026-11-30",
@@ -732,7 +732,7 @@
   },
   {
    "name": "腾讯",
-   "score": 6.65,
+   "score": 6.26,
    "days": 10,
    "latest": {
     "date": "2026-12-04",
