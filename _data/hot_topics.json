@@ -1,17 +1,22 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "window_days": 30,
  "topics": [
   {
    "name": "Agent",
-   "score": 54.23,
+   "score": 57.61,
    "days": 23,
    "latest": {
-    "date": "2026-12-06",
-    "url": "/posts/2026-12-05-ai-morning-post/#product",
-    "title": "Vercel 试验人机协同看板：人类与编码 Agent 一起排任务"
+    "date": "2026-12-07",
+    "url": "/posts/2026-12-06-ai-morning-post/#research",
+    "title": "20 美元的假互联网，训出更强的研究 Agent"
    },
    "links": [
+    {
+     "date": "2026-12-07",
+     "url": "/posts/2026-12-06-ai-morning-post/#research",
+     "title": "20 美元的假互联网，训出更强的研究 Agent"
+    },
     {
      "date": "2026-12-06",
      "url": "/posts/2026-12-05-ai-morning-post/#product",
@@ -46,24 +51,24 @@
      "date": "2026-11-27",
      "url": "/posts/2026-11-26-ai-morning-post/#product",
      "title": "Snowflake 让数据开发走向 Agent 自主执行"
-    },
-    {
-     "date": "2026-11-25",
-     "url": "/posts/2026-11-24-ai-morning-post/#research",
-     "title": "给多智能体协作补一个开放式基准"
     }
    ]
   },
   {
    "name": "OpenAI",
-   "score": 34.81,
+   "score": 34.55,
    "days": 28,
    "latest": {
-    "date": "2026-12-06",
-    "url": "/posts/2026-12-05-ai-morning-post/#company",
-    "title": "OpenAI：500 亿美元的年化，和一条走平的曲线"
+    "date": "2026-12-07",
+    "url": "/posts/2026-12-06-ai-morning-post/#research",
+    "title": "OpenAI 模型宣称证明百年数学难题，Clay 暂缓颁奖"
    },
    "links": [
+    {
+     "date": "2026-12-07",
+     "url": "/posts/2026-12-06-ai-morning-post/#research",
+     "title": "OpenAI 模型宣称证明百年数学难题，Clay 暂缓颁奖"
+    },
     {
      "date": "2026-12-06",
      "url": "/posts/2026-12-05-ai-morning-post/#company",
@@ -98,18 +103,13 @@
      "date": "2026-11-29",
      "url": "/posts/2026-11-28-ai-morning-post/#company",
      "title": "OpenAI 反诉苹果：指控窃取商业机密与施压供应商"
-    },
-    {
-     "date": "2026-11-28",
-     "url": "/posts/2026-11-27-ai-morning-post/#company",
-     "title": "OpenAI 反诉苹果：商业机密之争升级"
     }
    ]
   },
   {
    "name": "Anthropic",
-   "score": 26.9,
-   "days": 27,
+   "score": 25.03,
+   "days": 26,
    "latest": {
     "date": "2026-12-06",
     "url": "/posts/2026-12-05-ai-morning-post/#company",
@@ -160,8 +160,8 @@
   },
   {
    "name": "Claude",
-   "score": 18.68,
-   "days": 22,
+   "score": 17.55,
+   "days": 21,
    "latest": {
     "date": "2026-12-06",
     "url": "/posts/2026-12-05-ai-morning-post/#research",
@@ -212,8 +212,8 @@
   },
   {
    "name": "芯片",
-   "score": 10.52,
-   "days": 16,
+   "score": 9.84,
+   "days": 15,
    "latest": {
     "date": "2026-12-04",
     "url": "/posts/2026-12-03-ai-morning-post/#model-release",
@@ -264,7 +264,7 @@
   },
   {
    "name": "CLI-Anything",
-   "score": 10.29,
+   "score": 9.84,
    "days": 14,
    "latest": {
     "date": "2026-12-06",
@@ -315,60 +315,8 @@
    ]
   },
   {
-   "name": "算力",
-   "score": 9.61,
-   "days": 12,
-   "latest": {
-    "date": "2026-12-05",
-    "url": "/posts/2026-12-04-ai-morning-post/#model-release",
-    "title": "Multiverse 的 Ash：把物理 AI 塞进边缘算力"
-   },
-   "links": [
-    {
-     "date": "2026-12-05",
-     "url": "/posts/2026-12-04-ai-morning-post/#model-release",
-     "title": "Multiverse 的 Ash：把物理 AI 塞进边缘算力"
-    },
-    {
-     "date": "2026-12-03",
-     "url": "/posts/2026-12-02-ai-morning-post/#company",
-     "title": "亚马逊 Trainium4 定档 2027，算力提升 10 倍"
-    },
-    {
-     "date": "2026-11-29",
-     "url": "/posts/2026-11-28-ai-morning-post/#company",
-     "title": "马斯克：谷歌有意向 SpaceX 租更多算力"
-    },
-    {
-     "date": "2026-11-28",
-     "url": "/posts/2026-11-27-ai-morning-post/#model-release",
-     "title": "LTX-2.5 跑上 Trainium3：视频生成的算力选项多了一个"
-    },
-    {
-     "date": "2026-11-26",
-     "url": "/posts/2026-11-25-ai-morning-post/#research",
-     "title": "DeepMind 让 agent 接管部分算力做 Gemini 实验"
-    },
-    {
-     "date": "2026-11-25",
-     "url": "/posts/2026-11-24-ai-morning-post/#company",
-     "title": "Anthropic 抢算力，xAI 从自建转向租用"
-    },
-    {
-     "date": "2026-11-24",
-     "url": "/posts/2026-11-23-ai-morning-post/#company",
-     "title": "英伟达联手 Paradromics，把算力接进脑机接口"
-    },
-    {
-     "date": "2026-11-20",
-     "url": "/posts/2026-11-19-ai-morning-post/#model-release",
-     "title": "范式 Phai：国产算力跑通全链路训练"
-    }
-   ]
-  },
-  {
    "name": "Cursor",
-   "score": 9.52,
+   "score": 9.1,
    "days": 11,
    "latest": {
     "date": "2026-12-06",
@@ -419,8 +367,60 @@
    ]
   },
   {
+   "name": "算力",
+   "score": 9.03,
+   "days": 11,
+   "latest": {
+    "date": "2026-12-05",
+    "url": "/posts/2026-12-04-ai-morning-post/#model-release",
+    "title": "Multiverse 的 Ash：把物理 AI 塞进边缘算力"
+   },
+   "links": [
+    {
+     "date": "2026-12-05",
+     "url": "/posts/2026-12-04-ai-morning-post/#model-release",
+     "title": "Multiverse 的 Ash：把物理 AI 塞进边缘算力"
+    },
+    {
+     "date": "2026-12-03",
+     "url": "/posts/2026-12-02-ai-morning-post/#company",
+     "title": "亚马逊 Trainium4 定档 2027，算力提升 10 倍"
+    },
+    {
+     "date": "2026-11-29",
+     "url": "/posts/2026-11-28-ai-morning-post/#company",
+     "title": "马斯克：谷歌有意向 SpaceX 租更多算力"
+    },
+    {
+     "date": "2026-11-28",
+     "url": "/posts/2026-11-27-ai-morning-post/#model-release",
+     "title": "LTX-2.5 跑上 Trainium3：视频生成的算力选项多了一个"
+    },
+    {
+     "date": "2026-11-26",
+     "url": "/posts/2026-11-25-ai-morning-post/#research",
+     "title": "DeepMind 让 agent 接管部分算力做 Gemini 实验"
+    },
+    {
+     "date": "2026-11-25",
+     "url": "/posts/2026-11-24-ai-morning-post/#company",
+     "title": "Anthropic 抢算力，xAI 从自建转向租用"
+    },
+    {
+     "date": "2026-11-24",
+     "url": "/posts/2026-11-23-ai-morning-post/#company",
+     "title": "英伟达联手 Paradromics，把算力接进脑机接口"
+    },
+    {
+     "date": "2026-11-20",
+     "url": "/posts/2026-11-19-ai-morning-post/#model-release",
+     "title": "范式 Phai：国产算力跑通全链路训练"
+    }
+   ]
+  },
+  {
    "name": "SWE-bench",
-   "score": 8.26,
+   "score": 7.87,
    "days": 12,
    "latest": {
     "date": "2026-12-05",
@@ -472,8 +472,8 @@
   },
   {
    "name": "Meta",
-   "score": 7.77,
-   "days": 13,
+   "score": 7.16,
+   "days": 12,
    "latest": {
     "date": "2026-12-03",
     "url": "/posts/2026-12-02-ai-morning-post/#product",
@@ -524,7 +524,7 @@
   },
   {
    "name": "阿里",
-   "score": 7.55,
+   "score": 7.1,
    "days": 12,
    "latest": {
     "date": "2026-12-05",
@@ -575,9 +575,113 @@
    ]
   },
   {
+   "name": "Gemini",
+   "score": 6.9,
+   "days": 12,
+   "latest": {
+    "date": "2026-12-07",
+    "url": "/posts/2026-12-06-ai-morning-post/#model-release",
+    "title": "Gemini API：对话中途可以改系统指令"
+   },
+   "links": [
+    {
+     "date": "2026-12-07",
+     "url": "/posts/2026-12-06-ai-morning-post/#model-release",
+     "title": "Gemini API：对话中途可以改系统指令"
+    },
+    {
+     "date": "2026-11-30",
+     "url": "/posts/2026-11-29-ai-morning-post/#company",
+     "title": "用 Gemini 会被封号？Google 暂未回应"
+    },
+    {
+     "date": "2026-11-26",
+     "url": "/posts/2026-11-25-ai-morning-post/#research",
+     "title": "DeepMind 让 agent 接管部分算力做 Gemini 实验"
+    },
+    {
+     "date": "2026-11-23",
+     "url": "/posts/2026-11-22-ai-morning-post/#product",
+     "title": "Gemini 的工具库：先检索，再加载"
+    },
+    {
+     "date": "2026-11-22",
+     "url": "/posts/2026-11-21-ai-morning-post/#product",
+     "title": "Gemini 在你工作时后台操作 Mac"
+    },
+    {
+     "date": "2026-11-21",
+     "url": "/posts/2026-11-20-ai-morning-post/#product",
+     "title": "Gemini 开始替你操作 Mac"
+    },
+    {
+     "date": "2026-11-20",
+     "url": "/posts/2026-11-19-ai-morning-post/#product",
+     "title": "Gemini 拿到 Mac 的操作权"
+    },
+    {
+     "date": "2026-11-19",
+     "url": "/posts/2026-11-18-ai-morning-post/#product",
+     "title": "谷歌给 Gemini 和 AI 搜索加隐私开关与无痕模式"
+    }
+   ]
+  },
+  {
+   "name": "腾讯",
+   "score": 6.87,
+   "days": 11,
+   "latest": {
+    "date": "2026-12-07",
+    "url": "/posts/2026-12-06-ai-morning-post/#research",
+    "title": "腾讯 HyMath：把开源模型训练成数学研究助手"
+   },
+   "links": [
+    {
+     "date": "2026-12-07",
+     "url": "/posts/2026-12-06-ai-morning-post/#research",
+     "title": "腾讯 HyMath：把开源模型训练成数学研究助手"
+    },
+    {
+     "date": "2026-12-04",
+     "url": "/posts/2026-12-03-ai-morning-post/#company",
+     "title": "腾讯、阿里、字节据报转向国产芯片"
+    },
+    {
+     "date": "2026-11-30",
+     "url": "/posts/2026-11-29-ai-morning-post/#product",
+     "title": "腾讯 AI 赛马见分晓：WorkBuddy 已立"
+    },
+    {
+     "date": "2026-11-28",
+     "url": "/posts/2026-11-27-ai-morning-post/#opensource",
+     "title": "腾讯 DFly2：投机解码不再额外吃显存"
+    },
+    {
+     "date": "2026-11-27",
+     "url": "/posts/2026-11-26-ai-morning-post/#model-release",
+     "title": "腾讯混元 Hy3D 3.6：3D 生成开始接入生产管线"
+    },
+    {
+     "date": "2026-11-22",
+     "url": "/posts/2026-11-21-ai-morning-post/#model-release",
+     "title": "腾讯混元 Hy4 开源，姚顺雨团队回应参数质疑"
+    },
+    {
+     "date": "2026-11-19",
+     "url": "/posts/2026-11-18-ai-morning-post/#opensource",
+     "title": "腾讯 LoopForge：把编码 Agent 塞进交付流水线"
+    },
+    {
+     "date": "2026-11-17",
+     "url": "/posts/2026-11-16-ai-morning-post/#opensource",
+     "title": "腾讯 LoopForge：给编码 agent 加人工审批闸门"
+    }
+   ]
+  },
+  {
    "name": "Google",
-   "score": 7.06,
-   "days": 8,
+   "score": 6.61,
+   "days": 7,
    "latest": {
     "date": "2026-12-03",
     "url": "/posts/2026-12-02-ai-morning-post/#product",
@@ -618,17 +722,12 @@
      "date": "2026-11-09",
      "url": "/posts/2026-11-08-ai-morning-post/#product",
      "title": "Google 的编码 Agent：先写规格，再写代码"
-    },
-    {
-     "date": "2026-11-07",
-     "url": "/posts/2026-11-06-ai-morning-post/#opensource",
-     "title": "Google 开源 Agent Skills 集合"
     }
    ]
   },
   {
    "name": "世界模型",
-   "score": 6.61,
+   "score": 6.16,
    "days": 13,
    "latest": {
     "date": "2026-12-05",
@@ -675,110 +774,6 @@
      "date": "2026-11-18",
      "url": "/posts/2026-11-17-ai-morning-post/#research",
      "title": "智源发布 PhysCapBench：给世界模型一把物理标尺"
-    }
-   ]
-  },
-  {
-   "name": "Gemini",
-   "score": 6.32,
-   "days": 11,
-   "latest": {
-    "date": "2026-11-30",
-    "url": "/posts/2026-11-29-ai-morning-post/#company",
-    "title": "用 Gemini 会被封号？Google 暂未回应"
-   },
-   "links": [
-    {
-     "date": "2026-11-30",
-     "url": "/posts/2026-11-29-ai-morning-post/#company",
-     "title": "用 Gemini 会被封号？Google 暂未回应"
-    },
-    {
-     "date": "2026-11-26",
-     "url": "/posts/2026-11-25-ai-morning-post/#research",
-     "title": "DeepMind 让 agent 接管部分算力做 Gemini 实验"
-    },
-    {
-     "date": "2026-11-23",
-     "url": "/posts/2026-11-22-ai-morning-post/#product",
-     "title": "Gemini 的工具库：先检索，再加载"
-    },
-    {
-     "date": "2026-11-22",
-     "url": "/posts/2026-11-21-ai-morning-post/#product",
-     "title": "Gemini 在你工作时后台操作 Mac"
-    },
-    {
-     "date": "2026-11-21",
-     "url": "/posts/2026-11-20-ai-morning-post/#product",
-     "title": "Gemini 开始替你操作 Mac"
-    },
-    {
-     "date": "2026-11-20",
-     "url": "/posts/2026-11-19-ai-morning-post/#product",
-     "title": "Gemini 拿到 Mac 的操作权"
-    },
-    {
-     "date": "2026-11-19",
-     "url": "/posts/2026-11-18-ai-morning-post/#product",
-     "title": "谷歌给 Gemini 和 AI 搜索加隐私开关与无痕模式"
-    },
-    {
-     "date": "2026-11-18",
-     "url": "/posts/2026-11-17-ai-morning-post/#product",
-     "title": "Gemini 把两个开关拆开了，但你换到的不全是自由"
-    }
-   ]
-  },
-  {
-   "name": "腾讯",
-   "score": 6.26,
-   "days": 10,
-   "latest": {
-    "date": "2026-12-04",
-    "url": "/posts/2026-12-03-ai-morning-post/#company",
-    "title": "腾讯、阿里、字节据报转向国产芯片"
-   },
-   "links": [
-    {
-     "date": "2026-12-04",
-     "url": "/posts/2026-12-03-ai-morning-post/#company",
-     "title": "腾讯、阿里、字节据报转向国产芯片"
-    },
-    {
-     "date": "2026-11-30",
-     "url": "/posts/2026-11-29-ai-morning-post/#product",
-     "title": "腾讯 AI 赛马见分晓：WorkBuddy 已立"
-    },
-    {
-     "date": "2026-11-28",
-     "url": "/posts/2026-11-27-ai-morning-post/#opensource",
-     "title": "腾讯 DFly2：投机解码不再额外吃显存"
-    },
-    {
-     "date": "2026-11-27",
-     "url": "/posts/2026-11-26-ai-morning-post/#model-release",
-     "title": "腾讯混元 Hy3D 3.6：3D 生成开始接入生产管线"
-    },
-    {
-     "date": "2026-11-22",
-     "url": "/posts/2026-11-21-ai-morning-post/#model-release",
-     "title": "腾讯混元 Hy4 开源，姚顺雨团队回应参数质疑"
-    },
-    {
-     "date": "2026-11-19",
-     "url": "/posts/2026-11-18-ai-morning-post/#opensource",
-     "title": "腾讯 LoopForge：把编码 Agent 塞进交付流水线"
-    },
-    {
-     "date": "2026-11-17",
-     "url": "/posts/2026-11-16-ai-morning-post/#opensource",
-     "title": "腾讯 LoopForge：给编码 agent 加人工审批闸门"
-    },
-    {
-     "date": "2026-11-14",
-     "url": "/posts/2026-11-13-ai-morning-post/#company",
-     "title": "腾讯云AI全球业务负责人李牧青离职"
     }
    ]
   }
