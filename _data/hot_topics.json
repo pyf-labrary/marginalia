@@ -1,17 +1,22 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "window_days": 30,
  "topics": [
   {
    "name": "Agent",
-   "score": 56.13,
+   "score": 64.39,
    "days": 23,
    "latest": {
-    "date": "2026-12-08",
-    "url": "/posts/2026-12-07-ai-morning-post/#research",
-    "title": "多智能体协作综述：从上下文到自纠错"
+    "date": "2026-12-09",
+    "url": "/posts/2026-12-08-ai-morning-post/#model-release",
+    "title": "面壁的端侧智能体基座：2.5B 激活怎么撑长程推理"
    },
    "links": [
+    {
+     "date": "2026-12-09",
+     "url": "/posts/2026-12-08-ai-morning-post/#model-release",
+     "title": "面壁的端侧智能体基座：2.5B 激活怎么撑长程推理"
+    },
     {
      "date": "2026-12-08",
      "url": "/posts/2026-12-07-ai-morning-post/#research",
@@ -46,24 +51,24 @@
      "date": "2026-11-30",
      "url": "/posts/2026-11-29-ai-morning-post/#opinion",
      "title": "从微服务到智能体"
-    },
-    {
-     "date": "2026-11-28",
-     "url": "/posts/2026-11-27-ai-morning-post/#research",
-     "title": "20 个 Agent 组队，4 天跑出 ClickBench 新成绩"
     }
    ]
   },
   {
    "name": "OpenAI",
-   "score": 35.45,
+   "score": 34.29,
    "days": 28,
    "latest": {
-    "date": "2026-12-08",
-    "url": "/posts/2026-12-07-ai-morning-post/#company",
-    "title": "OpenAI 请求驳回，法官不许封存对话"
+    "date": "2026-12-09",
+    "url": "/posts/2026-12-08-ai-morning-post/#company",
+    "title": "OpenAI 把 Codex 送进对冲基金"
    },
    "links": [
+    {
+     "date": "2026-12-09",
+     "url": "/posts/2026-12-08-ai-morning-post/#company",
+     "title": "OpenAI 把 Codex 送进对冲基金"
+    },
     {
      "date": "2026-12-08",
      "url": "/posts/2026-12-07-ai-morning-post/#company",
@@ -98,24 +103,24 @@
      "date": "2026-12-01",
      "url": "/posts/2026-11-30-ai-morning-post/#company",
      "title": "OpenAI 指控苹果打压其硬件计划"
-    },
-    {
-     "date": "2026-11-30",
-     "url": "/posts/2026-11-29-ai-morning-post/#company",
-     "title": "OpenAI 反诉苹果，战火烧到供应商"
     }
    ]
   },
   {
    "name": "Anthropic",
-   "score": 24.19,
+   "score": 25.48,
    "days": 26,
    "latest": {
-    "date": "2026-12-08",
-    "url": "/posts/2026-12-07-ai-morning-post/#opinion",
-    "title": "质询黄仁勋的 23 名参议员，19 人收过 Anthropic 献金"
+    "date": "2026-12-09",
+    "url": "/posts/2026-12-08-ai-morning-post/#research",
+    "title": "Anthropic 数学家宣称数论突破，同日封禁密码分析"
    },
    "links": [
+    {
+     "date": "2026-12-09",
+     "url": "/posts/2026-12-08-ai-morning-post/#research",
+     "title": "Anthropic 数学家宣称数论突破，同日封禁密码分析"
+    },
     {
      "date": "2026-12-08",
      "url": "/posts/2026-12-07-ai-morning-post/#opinion",
@@ -150,24 +155,24 @@
      "date": "2026-11-28",
      "url": "/posts/2026-11-27-ai-morning-post/#company",
      "title": "Anthropic 上市首日：股价破发与 CEO 深夜回应"
-    },
-    {
-     "date": "2026-11-27",
-     "url": "/posts/2026-11-26-ai-morning-post/#company",
-     "title": "Anthropic 上市破发，套现与挖角同时到来"
     }
    ]
   },
   {
    "name": "Claude",
-   "score": 16.48,
+   "score": 16.29,
    "days": 21,
    "latest": {
-    "date": "2026-12-06",
-    "url": "/posts/2026-12-05-ai-morning-post/#research",
-    "title": "Anthropic 公开历代 Claude 预训练 loss 曲线"
+    "date": "2026-12-09",
+    "url": "/posts/2026-12-08-ai-morning-post/#opinion",
+    "title": "Anthropic 禁止用 Claude 做密码学分析"
    },
    "links": [
+    {
+     "date": "2026-12-09",
+     "url": "/posts/2026-12-08-ai-morning-post/#opinion",
+     "title": "Anthropic 禁止用 Claude 做密码学分析"
+    },
     {
      "date": "2026-12-06",
      "url": "/posts/2026-12-05-ai-morning-post/#research",
@@ -202,17 +207,12 @@
      "date": "2026-11-29",
      "url": "/posts/2026-11-28-ai-morning-post/#product",
      "title": "卡帕西用 Claude 现搓游戏，重点在被接力改造"
-    },
-    {
-     "date": "2026-11-28",
-     "url": "/posts/2026-11-27-ai-morning-post/#opinion",
-     "title": "Claude 被指“破坏”研究任务，单点报告为何值得讨论"
     }
    ]
   },
   {
    "name": "CLI-Anything",
-   "score": 9.39,
+   "score": 8.94,
    "days": 14,
    "latest": {
     "date": "2026-12-06",
@@ -264,7 +264,7 @@
   },
   {
    "name": "芯片",
-   "score": 9.29,
+   "score": 8.74,
    "days": 15,
    "latest": {
     "date": "2026-12-04",
@@ -316,7 +316,7 @@
   },
   {
    "name": "Cursor",
-   "score": 8.68,
+   "score": 8.26,
    "days": 11,
    "latest": {
     "date": "2026-12-06",
@@ -367,8 +367,60 @@
    ]
   },
   {
+   "name": "世界模型",
+   "score": 8.16,
+   "days": 13,
+   "latest": {
+    "date": "2026-12-09",
+    "url": "/posts/2026-12-08-ai-morning-post/#model-release",
+    "title": "Niantic 的 Vega：世界模型先解决地图"
+   },
+   "links": [
+    {
+     "date": "2026-12-09",
+     "url": "/posts/2026-12-08-ai-morning-post/#model-release",
+     "title": "Niantic 的 Vega：世界模型先解决地图"
+    },
+    {
+     "date": "2026-12-08",
+     "url": "/posts/2026-12-07-ai-morning-post/#research",
+     "title": "从内在动机构建世界模型：好奇心也能驱动智能"
+    },
+    {
+     "date": "2026-12-05",
+     "url": "/posts/2026-12-04-ai-morning-post/#research",
+     "title": "50 个 GPU 小时，世界模型的门槛在降"
+    },
+    {
+     "date": "2026-12-04",
+     "url": "/posts/2026-12-03-ai-morning-post/#research",
+     "title": "世界模型训练成本压到 50 GPU 小时以内"
+    },
+    {
+     "date": "2026-11-29",
+     "url": "/posts/2026-11-28-ai-morning-post/#company",
+     "title": "机器人世界模型公司 Embo 获 1.1 亿美元种子轮"
+    },
+    {
+     "date": "2026-11-27",
+     "url": "/posts/2026-11-26-ai-morning-post/#product",
+     "title": "小米 HAD 推送新版本，引入因果链与车端世界模型"
+    },
+    {
+     "date": "2026-11-22",
+     "url": "/posts/2026-11-21-ai-morning-post/#opensource",
+     "title": "华为云开源具身世界模型 CloudRobo-WM1.2"
+    },
+    {
+     "date": "2026-11-21",
+     "url": "/posts/2026-11-20-ai-morning-post/#opensource",
+     "title": "华为云把具身世界模型连同底座一起开源"
+    }
+   ]
+  },
+  {
    "name": "算力",
-   "score": 8.48,
+   "score": 8.0,
    "days": 10,
    "latest": {
     "date": "2026-12-05",
@@ -420,7 +472,7 @@
   },
   {
    "name": "阿里",
-   "score": 7.65,
+   "score": 7.16,
    "days": 13,
    "latest": {
     "date": "2026-12-08",
@@ -472,7 +524,7 @@
   },
   {
    "name": "SWE-bench",
-   "score": 7.48,
+   "score": 7.1,
    "days": 12,
    "latest": {
     "date": "2026-12-05",
@@ -524,8 +576,8 @@
   },
   {
    "name": "腾讯",
-   "score": 7.45,
-   "days": 12,
+   "score": 6.97,
+   "days": 11,
    "latest": {
     "date": "2026-12-08",
     "url": "/posts/2026-12-07-ai-morning-post/#company",
@@ -575,60 +627,8 @@
    ]
   },
   {
-   "name": "世界模型",
-   "score": 6.68,
-   "days": 13,
-   "latest": {
-    "date": "2026-12-08",
-    "url": "/posts/2026-12-07-ai-morning-post/#research",
-    "title": "从内在动机构建世界模型：好奇心也能驱动智能"
-   },
-   "links": [
-    {
-     "date": "2026-12-08",
-     "url": "/posts/2026-12-07-ai-morning-post/#research",
-     "title": "从内在动机构建世界模型：好奇心也能驱动智能"
-    },
-    {
-     "date": "2026-12-05",
-     "url": "/posts/2026-12-04-ai-morning-post/#research",
-     "title": "50 个 GPU 小时，世界模型的门槛在降"
-    },
-    {
-     "date": "2026-12-04",
-     "url": "/posts/2026-12-03-ai-morning-post/#research",
-     "title": "世界模型训练成本压到 50 GPU 小时以内"
-    },
-    {
-     "date": "2026-11-29",
-     "url": "/posts/2026-11-28-ai-morning-post/#company",
-     "title": "机器人世界模型公司 Embo 获 1.1 亿美元种子轮"
-    },
-    {
-     "date": "2026-11-27",
-     "url": "/posts/2026-11-26-ai-morning-post/#product",
-     "title": "小米 HAD 推送新版本，引入因果链与车端世界模型"
-    },
-    {
-     "date": "2026-11-22",
-     "url": "/posts/2026-11-21-ai-morning-post/#opensource",
-     "title": "华为云开源具身世界模型 CloudRobo-WM1.2"
-    },
-    {
-     "date": "2026-11-21",
-     "url": "/posts/2026-11-20-ai-morning-post/#opensource",
-     "title": "华为云把具身世界模型连同底座一起开源"
-    },
-    {
-     "date": "2026-11-20",
-     "url": "/posts/2026-11-19-ai-morning-post/#model-release",
-     "title": "Genie 4 开放：世界模型开始有「可组合性」"
-    }
-   ]
-  },
-  {
    "name": "Meta",
-   "score": 6.55,
+   "score": 6.06,
    "days": 11,
    "latest": {
     "date": "2026-12-03",
@@ -680,7 +680,7 @@
   },
   {
    "name": "Gemini",
-   "score": 6.45,
+   "score": 6.0,
    "days": 12,
    "latest": {
     "date": "2026-12-07",
@@ -732,8 +732,8 @@
   },
   {
    "name": "Google",
-   "score": 6.23,
-   "days": 7,
+   "score": 5.81,
+   "days": 6,
    "latest": {
     "date": "2026-12-03",
     "url": "/posts/2026-12-02-ai-morning-post/#product",
@@ -769,11 +769,6 @@
      "date": "2026-11-10",
      "url": "/posts/2026-11-09-ai-morning-post/#company",
      "title": "Google 一年四款 TPU，开始按场景切分芯片"
-    },
-    {
-     "date": "2026-11-09",
-     "url": "/posts/2026-11-08-ai-morning-post/#product",
-     "title": "Google 的编码 Agent：先写规格，再写代码"
     }
    ]
   }
