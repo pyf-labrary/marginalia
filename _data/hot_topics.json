@@ -1,17 +1,22 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "window_days": 30,
  "topics": [
   {
    "name": "Agent",
-   "score": 64.39,
+   "score": 63.55,
    "days": 23,
    "latest": {
-    "date": "2026-12-09",
-    "url": "/posts/2026-12-08-ai-morning-post/#model-release",
-    "title": "面壁的端侧智能体基座：2.5B 激活怎么撑长程推理"
+    "date": "2026-12-10",
+    "url": "/posts/2026-12-09-ai-morning-post/#opinion",
+    "title": "微软：Agent 已自创语言，该立法了"
    },
    "links": [
+    {
+     "date": "2026-12-10",
+     "url": "/posts/2026-12-09-ai-morning-post/#opinion",
+     "title": "微软：Agent 已自创语言，该立法了"
+    },
     {
      "date": "2026-12-09",
      "url": "/posts/2026-12-08-ai-morning-post/#model-release",
@@ -46,24 +51,24 @@
      "date": "2026-12-01",
      "url": "/posts/2026-11-30-ai-morning-post/#product",
      "title": "亚马逊把智能体放进编辑器，办公套件重新洗牌"
-    },
-    {
-     "date": "2026-11-30",
-     "url": "/posts/2026-11-29-ai-morning-post/#opinion",
-     "title": "从微服务到智能体"
     }
    ]
   },
   {
    "name": "OpenAI",
-   "score": 34.29,
+   "score": 35.13,
    "days": 28,
    "latest": {
-    "date": "2026-12-09",
-    "url": "/posts/2026-12-08-ai-morning-post/#company",
-    "title": "OpenAI 把 Codex 送进对冲基金"
+    "date": "2026-12-10",
+    "url": "/posts/2026-12-09-ai-morning-post/#research",
+    "title": "OpenAI 内部模型：算力跃升换来“前沿能力”"
    },
    "links": [
+    {
+     "date": "2026-12-10",
+     "url": "/posts/2026-12-09-ai-morning-post/#research",
+     "title": "OpenAI 内部模型：算力跃升换来“前沿能力”"
+    },
     {
      "date": "2026-12-09",
      "url": "/posts/2026-12-08-ai-morning-post/#company",
@@ -98,24 +103,24 @@
      "date": "2026-12-03",
      "url": "/posts/2026-12-02-ai-morning-post/#company",
      "title": "OpenAI 与 AWS 扩大合作，切口是安全与生产环境"
-    },
-    {
-     "date": "2026-12-01",
-     "url": "/posts/2026-11-30-ai-morning-post/#company",
-     "title": "OpenAI 指控苹果打压其硬件计划"
     }
    ]
   },
   {
    "name": "Anthropic",
-   "score": 25.48,
+   "score": 25.65,
    "days": 26,
    "latest": {
-    "date": "2026-12-09",
-    "url": "/posts/2026-12-08-ai-morning-post/#research",
-    "title": "Anthropic 数学家宣称数论突破，同日封禁密码分析"
+    "date": "2026-12-10",
+    "url": "/posts/2026-12-09-ai-morning-post/#research",
+    "title": "Anthropic 未发布模型在训练前就“预判”更新"
    },
    "links": [
+    {
+     "date": "2026-12-10",
+     "url": "/posts/2026-12-09-ai-morning-post/#research",
+     "title": "Anthropic 未发布模型在训练前就“预判”更新"
+    },
     {
      "date": "2026-12-09",
      "url": "/posts/2026-12-08-ai-morning-post/#research",
@@ -150,24 +155,24 @@
      "date": "2026-11-29",
      "url": "/posts/2026-11-28-ai-morning-post/#company",
      "title": "Anthropic CEO 深夜回应股价破发与用户抱怨"
-    },
-    {
-     "date": "2026-11-28",
-     "url": "/posts/2026-11-27-ai-morning-post/#company",
-     "title": "Anthropic 上市首日：股价破发与 CEO 深夜回应"
     }
    ]
   },
   {
    "name": "Claude",
-   "score": 16.29,
+   "score": 17.26,
    "days": 21,
    "latest": {
-    "date": "2026-12-09",
-    "url": "/posts/2026-12-08-ai-morning-post/#opinion",
-    "title": "Anthropic 禁止用 Claude 做密码学分析"
+    "date": "2026-12-10",
+    "url": "/posts/2026-12-09-ai-morning-post/#product",
+    "title": "谷歌放出 Gemini Minis，还把 OpenAI、Claude 变插件"
    },
    "links": [
+    {
+     "date": "2026-12-10",
+     "url": "/posts/2026-12-09-ai-morning-post/#product",
+     "title": "谷歌放出 Gemini Minis，还把 OpenAI、Claude 变插件"
+    },
     {
      "date": "2026-12-09",
      "url": "/posts/2026-12-08-ai-morning-post/#opinion",
@@ -202,17 +207,168 @@
      "date": "2026-11-30",
      "url": "/posts/2026-11-29-ai-morning-post/#company",
      "title": "Anthropic 否认 Claude 被训练来「搞破坏」"
+    }
+   ]
+  },
+  {
+   "name": "芯片",
+   "score": 10.16,
+   "days": 15,
+   "latest": {
+    "date": "2026-12-10",
+    "url": "/posts/2026-12-09-ai-morning-post/#model-release",
+    "title": "Kimi 首款 Flash 模型将发，跑在国产芯片上"
+   },
+   "links": [
+    {
+     "date": "2026-12-10",
+     "url": "/posts/2026-12-09-ai-morning-post/#model-release",
+     "title": "Kimi 首款 Flash 模型将发，跑在国产芯片上"
+    },
+    {
+     "date": "2026-12-04",
+     "url": "/posts/2026-12-03-ai-morning-post/#model-release",
+     "title": "MiniMax M4：参数冲到 2.74 万亿，部署回到国产芯片"
+    },
+    {
+     "date": "2026-12-03",
+     "url": "/posts/2026-12-02-ai-morning-post/#company",
+     "title": "SpaceX 要把 190 亿美元的芯片送进轨道"
+    },
+    {
+     "date": "2026-12-01",
+     "url": "/posts/2026-11-30-ai-morning-post/#research",
+     "title": "后摩智能存算一体芯片论文入选 ISSCC 2027"
+    },
+    {
+     "date": "2026-11-30",
+     "url": "/posts/2026-11-29-ai-morning-post/#company",
+     "title": "近 10 亿美元英伟达芯片的灰色去向"
     },
     {
      "date": "2026-11-29",
-     "url": "/posts/2026-11-28-ai-morning-post/#product",
-     "title": "卡帕西用 Claude 现搓游戏，重点在被接力改造"
+     "url": "/posts/2026-11-28-ai-morning-post/#company",
+     "title": "禁售的英伟达 Blackwell 芯片现身上海数据中心"
+    },
+    {
+     "date": "2026-11-28",
+     "url": "/posts/2026-11-27-ai-morning-post/#company",
+     "title": "被禁 Blackwell 芯片现身上海数据中心"
+    },
+    {
+     "date": "2026-11-27",
+     "url": "/posts/2026-11-26-ai-morning-post/#opinion",
+     "title": "芯片管制与反蒸馏开始显效"
+    }
+   ]
+  },
+  {
+   "name": "阿里",
+   "score": 9.68,
+   "days": 14,
+   "latest": {
+    "date": "2026-12-10",
+    "url": "/posts/2026-12-09-ai-morning-post/#model-release",
+    "title": "阿里 HappyWan 上线千问创作，首次生成限免"
+   },
+   "links": [
+    {
+     "date": "2026-12-10",
+     "url": "/posts/2026-12-09-ai-morning-post/#model-release",
+     "title": "阿里 HappyWan 上线千问创作，首次生成限免"
+    },
+    {
+     "date": "2026-12-08",
+     "url": "/posts/2026-12-07-ai-morning-post/#model-release",
+     "title": "阿里 HappyWan：70 个全模态参考，45 秒出片"
+    },
+    {
+     "date": "2026-12-05",
+     "url": "/posts/2026-12-04-ai-morning-post/#model-release",
+     "title": "阿里开源 Qwen4-35B-A3B：3B 激活撑起 1M 上下文"
+    },
+    {
+     "date": "2026-12-04",
+     "url": "/posts/2026-12-03-ai-morning-post/#company",
+     "title": "腾讯、阿里、字节据报转向国产芯片"
+    },
+    {
+     "date": "2026-12-03",
+     "url": "/posts/2026-12-02-ai-morning-post/#model-release",
+     "title": "阿里 Qwen Audio-3.1-Live：全双工语音"
+    },
+    {
+     "date": "2026-11-22",
+     "url": "/posts/2026-11-21-ai-morning-post/#model-release",
+     "title": "阿里 Qwen4 Max 上线 Together AI，限时七折"
+    },
+    {
+     "date": "2026-11-20",
+     "url": "/posts/2026-11-19-ai-morning-post/#company",
+     "title": "阿里云外部收入增 64%，AI 收入连续 13 季三位数增长"
+    },
+    {
+     "date": "2026-11-19",
+     "url": "/posts/2026-11-18-ai-morning-post/#opensource",
+     "title": "阿里 open-code-review：该确定的交给规则，该判断的交给模型"
+    }
+   ]
+  },
+  {
+   "name": "算力",
+   "score": 9.52,
+   "days": 11,
+   "latest": {
+    "date": "2026-12-10",
+    "url": "/posts/2026-12-09-ai-morning-post/#research",
+    "title": "OpenAI 内部模型：算力跃升换来“前沿能力”"
+   },
+   "links": [
+    {
+     "date": "2026-12-10",
+     "url": "/posts/2026-12-09-ai-morning-post/#research",
+     "title": "OpenAI 内部模型：算力跃升换来“前沿能力”"
+    },
+    {
+     "date": "2026-12-05",
+     "url": "/posts/2026-12-04-ai-morning-post/#model-release",
+     "title": "Multiverse 的 Ash：把物理 AI 塞进边缘算力"
+    },
+    {
+     "date": "2026-12-03",
+     "url": "/posts/2026-12-02-ai-morning-post/#company",
+     "title": "亚马逊 Trainium4 定档 2027，算力提升 10 倍"
+    },
+    {
+     "date": "2026-11-29",
+     "url": "/posts/2026-11-28-ai-morning-post/#company",
+     "title": "马斯克：谷歌有意向 SpaceX 租更多算力"
+    },
+    {
+     "date": "2026-11-28",
+     "url": "/posts/2026-11-27-ai-morning-post/#model-release",
+     "title": "LTX-2.5 跑上 Trainium3：视频生成的算力选项多了一个"
+    },
+    {
+     "date": "2026-11-26",
+     "url": "/posts/2026-11-25-ai-morning-post/#research",
+     "title": "DeepMind 让 agent 接管部分算力做 Gemini 实验"
+    },
+    {
+     "date": "2026-11-25",
+     "url": "/posts/2026-11-24-ai-morning-post/#company",
+     "title": "Anthropic 抢算力，xAI 从自建转向租用"
+    },
+    {
+     "date": "2026-11-24",
+     "url": "/posts/2026-11-23-ai-morning-post/#company",
+     "title": "英伟达联手 Paradromics，把算力接进脑机接口"
     }
    ]
   },
   {
    "name": "CLI-Anything",
-   "score": 8.94,
+   "score": 8.48,
    "days": 14,
    "latest": {
     "date": "2026-12-06",
@@ -263,60 +419,8 @@
    ]
   },
   {
-   "name": "芯片",
-   "score": 8.74,
-   "days": 15,
-   "latest": {
-    "date": "2026-12-04",
-    "url": "/posts/2026-12-03-ai-morning-post/#model-release",
-    "title": "MiniMax M4：参数冲到 2.74 万亿，部署回到国产芯片"
-   },
-   "links": [
-    {
-     "date": "2026-12-04",
-     "url": "/posts/2026-12-03-ai-morning-post/#model-release",
-     "title": "MiniMax M4：参数冲到 2.74 万亿，部署回到国产芯片"
-    },
-    {
-     "date": "2026-12-03",
-     "url": "/posts/2026-12-02-ai-morning-post/#company",
-     "title": "SpaceX 要把 190 亿美元的芯片送进轨道"
-    },
-    {
-     "date": "2026-12-01",
-     "url": "/posts/2026-11-30-ai-morning-post/#research",
-     "title": "后摩智能存算一体芯片论文入选 ISSCC 2027"
-    },
-    {
-     "date": "2026-11-30",
-     "url": "/posts/2026-11-29-ai-morning-post/#company",
-     "title": "近 10 亿美元英伟达芯片的灰色去向"
-    },
-    {
-     "date": "2026-11-29",
-     "url": "/posts/2026-11-28-ai-morning-post/#company",
-     "title": "禁售的英伟达 Blackwell 芯片现身上海数据中心"
-    },
-    {
-     "date": "2026-11-28",
-     "url": "/posts/2026-11-27-ai-morning-post/#company",
-     "title": "被禁 Blackwell 芯片现身上海数据中心"
-    },
-    {
-     "date": "2026-11-27",
-     "url": "/posts/2026-11-26-ai-morning-post/#opinion",
-     "title": "芯片管制与反蒸馏开始显效"
-    },
-    {
-     "date": "2026-11-25",
-     "url": "/posts/2026-11-24-ai-morning-post/#company",
-     "title": "亚马逊 75 亿美元买 Decart，用软件补芯片的课"
-    }
-   ]
-  },
-  {
    "name": "Cursor",
-   "score": 8.26,
+   "score": 7.84,
    "days": 11,
    "latest": {
     "date": "2026-12-06",
@@ -368,7 +472,7 @@
   },
   {
    "name": "世界模型",
-   "score": 8.16,
+   "score": 7.71,
    "days": 13,
    "latest": {
     "date": "2026-12-09",
@@ -419,76 +523,81 @@
    ]
   },
   {
-   "name": "算力",
-   "score": 8.0,
-   "days": 10,
+   "name": "Meta",
+   "score": 7.52,
+   "days": 11,
    "latest": {
-    "date": "2026-12-05",
-    "url": "/posts/2026-12-04-ai-morning-post/#model-release",
-    "title": "Multiverse 的 Ash：把物理 AI 塞进边缘算力"
+    "date": "2026-12-10",
+    "url": "/posts/2026-12-09-ai-morning-post/#research",
+    "title": "Meta 把基础模型那套方法搬进脑科学"
    },
    "links": [
     {
-     "date": "2026-12-05",
-     "url": "/posts/2026-12-04-ai-morning-post/#model-release",
-     "title": "Multiverse 的 Ash：把物理 AI 塞进边缘算力"
+     "date": "2026-12-10",
+     "url": "/posts/2026-12-09-ai-morning-post/#research",
+     "title": "Meta 把基础模型那套方法搬进脑科学"
     },
     {
      "date": "2026-12-03",
-     "url": "/posts/2026-12-02-ai-morning-post/#company",
-     "title": "亚马逊 Trainium4 定档 2027，算力提升 10 倍"
-    },
-    {
-     "date": "2026-11-29",
-     "url": "/posts/2026-11-28-ai-morning-post/#company",
-     "title": "马斯克：谷歌有意向 SpaceX 租更多算力"
+     "url": "/posts/2026-12-02-ai-morning-post/#product",
+     "title": "Meta 开卖 299 美元 Muse Charm AI 穿戴设备"
     },
     {
      "date": "2026-11-28",
-     "url": "/posts/2026-11-27-ai-morning-post/#model-release",
-     "title": "LTX-2.5 跑上 Trainium3：视频生成的算力选项多了一个"
+     "url": "/posts/2026-11-27-ai-morning-post/#opinion",
+     "title": "数据门关上之后，中国开发者转向谷歌与 Meta"
+    },
+    {
+     "date": "2026-11-27",
+     "url": "/posts/2026-11-26-ai-morning-post/#product",
+     "title": "Meta 购物 Agent Muse 遭遇监管与平台阻力"
     },
     {
      "date": "2026-11-26",
-     "url": "/posts/2026-11-25-ai-morning-post/#research",
-     "title": "DeepMind 让 agent 接管部分算力做 Gemini 实验"
+     "url": "/posts/2026-11-25-ai-morning-post/#company",
+     "title": "亚马逊与 Meta 谈解除 Muse 封锁"
     },
     {
      "date": "2026-11-25",
-     "url": "/posts/2026-11-24-ai-morning-post/#company",
-     "title": "Anthropic 抢算力，xAI 从自建转向租用"
+     "url": "/posts/2026-11-24-ai-morning-post/#product",
+     "title": "Meta 把 Muse 放进 Instagram 私信，沃尔玛先上黑五"
     },
     {
-     "date": "2026-11-24",
-     "url": "/posts/2026-11-23-ai-morning-post/#company",
-     "title": "英伟达联手 Paradromics，把算力接进脑机接口"
+     "date": "2026-11-22",
+     "url": "/posts/2026-11-21-ai-morning-post/#company",
+     "title": "Meta 考虑放弃 2030 净零目标，AI 数据中心排放创纪录"
     },
     {
-     "date": "2026-11-20",
-     "url": "/posts/2026-11-19-ai-morning-post/#model-release",
-     "title": "范式 Phai：国产算力跑通全链路训练"
+     "date": "2026-11-21",
+     "url": "/posts/2026-11-20-ai-morning-post/#company",
+     "title": "AI 数据中心排放创新高，Meta 重审 2030 净零目标"
     }
    ]
   },
   {
-   "name": "阿里",
-   "score": 7.16,
-   "days": 13,
+   "name": "腾讯",
+   "score": 7.48,
+   "days": 11,
    "latest": {
-    "date": "2026-12-08",
-    "url": "/posts/2026-12-07-ai-morning-post/#model-release",
-    "title": "阿里 HappyWan：70 个全模态参考，45 秒出片"
+    "date": "2026-12-10",
+    "url": "/posts/2026-12-09-ai-morning-post/#opinion",
+    "title": "腾讯音乐高管声援谷建芬，AI 音乐版权争议升温"
    },
    "links": [
     {
-     "date": "2026-12-08",
-     "url": "/posts/2026-12-07-ai-morning-post/#model-release",
-     "title": "阿里 HappyWan：70 个全模态参考，45 秒出片"
+     "date": "2026-12-10",
+     "url": "/posts/2026-12-09-ai-morning-post/#opinion",
+     "title": "腾讯音乐高管声援谷建芬，AI 音乐版权争议升温"
     },
     {
-     "date": "2026-12-05",
-     "url": "/posts/2026-12-04-ai-morning-post/#model-release",
-     "title": "阿里开源 Qwen4-35B-A3B：3B 激活撑起 1M 上下文"
+     "date": "2026-12-08",
+     "url": "/posts/2026-12-07-ai-morning-post/#company",
+     "title": "腾讯放开外部模型额度限制"
+    },
+    {
+     "date": "2026-12-07",
+     "url": "/posts/2026-12-06-ai-morning-post/#research",
+     "title": "腾讯 HyMath：把开源模型训练成数学研究助手"
     },
     {
      "date": "2026-12-04",
@@ -496,35 +605,30 @@
      "title": "腾讯、阿里、字节据报转向国产芯片"
     },
     {
-     "date": "2026-12-03",
-     "url": "/posts/2026-12-02-ai-morning-post/#model-release",
-     "title": "阿里 Qwen Audio-3.1-Live：全双工语音"
+     "date": "2026-11-30",
+     "url": "/posts/2026-11-29-ai-morning-post/#product",
+     "title": "腾讯 AI 赛马见分晓：WorkBuddy 已立"
+    },
+    {
+     "date": "2026-11-28",
+     "url": "/posts/2026-11-27-ai-morning-post/#opensource",
+     "title": "腾讯 DFly2：投机解码不再额外吃显存"
+    },
+    {
+     "date": "2026-11-27",
+     "url": "/posts/2026-11-26-ai-morning-post/#model-release",
+     "title": "腾讯混元 Hy3D 3.6：3D 生成开始接入生产管线"
     },
     {
      "date": "2026-11-22",
      "url": "/posts/2026-11-21-ai-morning-post/#model-release",
-     "title": "阿里 Qwen4 Max 上线 Together AI，限时七折"
-    },
-    {
-     "date": "2026-11-20",
-     "url": "/posts/2026-11-19-ai-morning-post/#company",
-     "title": "阿里云外部收入增 64%，AI 收入连续 13 季三位数增长"
-    },
-    {
-     "date": "2026-11-19",
-     "url": "/posts/2026-11-18-ai-morning-post/#opensource",
-     "title": "阿里 open-code-review：该确定的交给规则，该判断的交给模型"
-    },
-    {
-     "date": "2026-11-18",
-     "url": "/posts/2026-11-17-ai-morning-post/#model-release",
-     "title": "阿里 Qwen4-Max：单任务成本降 58%"
+     "title": "腾讯混元 Hy4 开源，姚顺雨团队回应参数质疑"
     }
    ]
   },
   {
    "name": "SWE-bench",
-   "score": 7.1,
+   "score": 6.71,
    "days": 12,
    "latest": {
     "date": "2026-12-05",
@@ -575,112 +679,8 @@
    ]
   },
   {
-   "name": "腾讯",
-   "score": 6.97,
-   "days": 11,
-   "latest": {
-    "date": "2026-12-08",
-    "url": "/posts/2026-12-07-ai-morning-post/#company",
-    "title": "腾讯放开外部模型额度限制"
-   },
-   "links": [
-    {
-     "date": "2026-12-08",
-     "url": "/posts/2026-12-07-ai-morning-post/#company",
-     "title": "腾讯放开外部模型额度限制"
-    },
-    {
-     "date": "2026-12-07",
-     "url": "/posts/2026-12-06-ai-morning-post/#research",
-     "title": "腾讯 HyMath：把开源模型训练成数学研究助手"
-    },
-    {
-     "date": "2026-12-04",
-     "url": "/posts/2026-12-03-ai-morning-post/#company",
-     "title": "腾讯、阿里、字节据报转向国产芯片"
-    },
-    {
-     "date": "2026-11-30",
-     "url": "/posts/2026-11-29-ai-morning-post/#product",
-     "title": "腾讯 AI 赛马见分晓：WorkBuddy 已立"
-    },
-    {
-     "date": "2026-11-28",
-     "url": "/posts/2026-11-27-ai-morning-post/#opensource",
-     "title": "腾讯 DFly2：投机解码不再额外吃显存"
-    },
-    {
-     "date": "2026-11-27",
-     "url": "/posts/2026-11-26-ai-morning-post/#model-release",
-     "title": "腾讯混元 Hy3D 3.6：3D 生成开始接入生产管线"
-    },
-    {
-     "date": "2026-11-22",
-     "url": "/posts/2026-11-21-ai-morning-post/#model-release",
-     "title": "腾讯混元 Hy4 开源，姚顺雨团队回应参数质疑"
-    },
-    {
-     "date": "2026-11-19",
-     "url": "/posts/2026-11-18-ai-morning-post/#opensource",
-     "title": "腾讯 LoopForge：把编码 Agent 塞进交付流水线"
-    }
-   ]
-  },
-  {
-   "name": "Meta",
-   "score": 6.06,
-   "days": 11,
-   "latest": {
-    "date": "2026-12-03",
-    "url": "/posts/2026-12-02-ai-morning-post/#product",
-    "title": "Meta 开卖 299 美元 Muse Charm AI 穿戴设备"
-   },
-   "links": [
-    {
-     "date": "2026-12-03",
-     "url": "/posts/2026-12-02-ai-morning-post/#product",
-     "title": "Meta 开卖 299 美元 Muse Charm AI 穿戴设备"
-    },
-    {
-     "date": "2026-11-28",
-     "url": "/posts/2026-11-27-ai-morning-post/#opinion",
-     "title": "数据门关上之后，中国开发者转向谷歌与 Meta"
-    },
-    {
-     "date": "2026-11-27",
-     "url": "/posts/2026-11-26-ai-morning-post/#product",
-     "title": "Meta 购物 Agent Muse 遭遇监管与平台阻力"
-    },
-    {
-     "date": "2026-11-26",
-     "url": "/posts/2026-11-25-ai-morning-post/#company",
-     "title": "亚马逊与 Meta 谈解除 Muse 封锁"
-    },
-    {
-     "date": "2026-11-25",
-     "url": "/posts/2026-11-24-ai-morning-post/#product",
-     "title": "Meta 把 Muse 放进 Instagram 私信，沃尔玛先上黑五"
-    },
-    {
-     "date": "2026-11-22",
-     "url": "/posts/2026-11-21-ai-morning-post/#company",
-     "title": "Meta 考虑放弃 2030 净零目标，AI 数据中心排放创纪录"
-    },
-    {
-     "date": "2026-11-21",
-     "url": "/posts/2026-11-20-ai-morning-post/#company",
-     "title": "AI 数据中心排放创新高，Meta 重审 2030 净零目标"
-    },
-    {
-     "date": "2026-11-20",
-     "url": "/posts/2026-11-19-ai-morning-post/#company",
-     "title": "Meta 内部聊天曝光：agent Muse 串对话、泄露私人数据"
-    }
-   ]
-  },
-  {
    "name": "Gemini",
-   "score": 6.0,
+   "score": 5.55,
    "days": 12,
    "latest": {
     "date": "2026-12-07",
@@ -732,8 +732,8 @@
   },
   {
    "name": "Google",
-   "score": 5.81,
-   "days": 6,
+   "score": 5.42,
+   "days": 5,
    "latest": {
     "date": "2026-12-03",
     "url": "/posts/2026-12-02-ai-morning-post/#product",
@@ -764,11 +764,6 @@
      "date": "2026-11-14",
      "url": "/posts/2026-11-13-ai-morning-post/#model-release",
      "title": "Google 发布 Gemini 4 Hydrogen，主打高速智能体"
-    },
-    {
-     "date": "2026-11-10",
-     "url": "/posts/2026-11-09-ai-morning-post/#company",
-     "title": "Google 一年四款 TPU，开始按场景切分芯片"
     }
    ]
   }
