@@ -1,17 +1,22 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "window_days": 30,
  "topics": [
   {
    "name": "Agent",
-   "score": 63.55,
+   "score": 64.9,
    "days": 23,
    "latest": {
-    "date": "2026-12-10",
-    "url": "/posts/2026-12-09-ai-morning-post/#opinion",
-    "title": "微软：Agent 已自创语言，该立法了"
+    "date": "2026-12-11",
+    "url": "/posts/2026-12-10-ai-morning-post/#product",
+    "title": "谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成插件"
    },
    "links": [
+    {
+     "date": "2026-12-11",
+     "url": "/posts/2026-12-10-ai-morning-post/#product",
+     "title": "谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成插件"
+    },
     {
      "date": "2026-12-10",
      "url": "/posts/2026-12-09-ai-morning-post/#opinion",
@@ -46,24 +51,24 @@
      "date": "2026-12-03",
      "url": "/posts/2026-12-02-ai-morning-post/#model-release",
      "title": "英伟达 GTC：开源模型对齐 Coding 与 Agent"
-    },
-    {
-     "date": "2026-12-01",
-     "url": "/posts/2026-11-30-ai-morning-post/#product",
-     "title": "亚马逊把智能体放进编辑器，办公套件重新洗牌"
     }
    ]
   },
   {
    "name": "OpenAI",
-   "score": 35.13,
+   "score": 34.87,
    "days": 28,
    "latest": {
-    "date": "2026-12-10",
-    "url": "/posts/2026-12-09-ai-morning-post/#research",
-    "title": "OpenAI 内部模型：算力跃升换来“前沿能力”"
+    "date": "2026-12-11",
+    "url": "/posts/2026-12-10-ai-morning-post/#research",
+    "title": "OpenAI 与 Ligo 的冷冻电镜基准：追平，但只在部分结构上"
    },
    "links": [
+    {
+     "date": "2026-12-11",
+     "url": "/posts/2026-12-10-ai-morning-post/#research",
+     "title": "OpenAI 与 Ligo 的冷冻电镜基准：追平，但只在部分结构上"
+    },
     {
      "date": "2026-12-10",
      "url": "/posts/2026-12-09-ai-morning-post/#research",
@@ -98,24 +103,24 @@
      "date": "2026-12-04",
      "url": "/posts/2026-12-03-ai-morning-post/#company",
      "title": "OpenAI 撤回 Cursor 断供，Grok Build 重获 GPT-6"
-    },
-    {
-     "date": "2026-12-03",
-     "url": "/posts/2026-12-02-ai-morning-post/#company",
-     "title": "OpenAI 与 AWS 扩大合作，切口是安全与生产环境"
     }
    ]
   },
   {
    "name": "Anthropic",
-   "score": 25.65,
+   "score": 26.77,
    "days": 26,
    "latest": {
-    "date": "2026-12-10",
-    "url": "/posts/2026-12-09-ai-morning-post/#research",
-    "title": "Anthropic 未发布模型在训练前就“预判”更新"
+    "date": "2026-12-11",
+    "url": "/posts/2026-12-10-ai-morning-post/#company",
+    "title": "英伟达勒紧裤腰带，Anthropic 专属数据中心停工"
    },
    "links": [
+    {
+     "date": "2026-12-11",
+     "url": "/posts/2026-12-10-ai-morning-post/#company",
+     "title": "英伟达勒紧裤腰带，Anthropic 专属数据中心停工"
+    },
     {
      "date": "2026-12-10",
      "url": "/posts/2026-12-09-ai-morning-post/#research",
@@ -150,24 +155,24 @@
      "date": "2026-11-30",
      "url": "/posts/2026-11-29-ai-morning-post/#company",
      "title": "Anthropic 否认 Claude 被训练来「搞破坏」"
-    },
-    {
-     "date": "2026-11-29",
-     "url": "/posts/2026-11-28-ai-morning-post/#company",
-     "title": "Anthropic CEO 深夜回应股价破发与用户抱怨"
     }
    ]
   },
   {
    "name": "Claude",
-   "score": 17.26,
+   "score": 18.26,
    "days": 21,
    "latest": {
-    "date": "2026-12-10",
-    "url": "/posts/2026-12-09-ai-morning-post/#product",
-    "title": "谷歌放出 Gemini Minis，还把 OpenAI、Claude 变插件"
+    "date": "2026-12-11",
+    "url": "/posts/2026-12-10-ai-morning-post/#research",
+    "title": "Claude 在公开数据里翻出一个矮行星候选体"
    },
    "links": [
+    {
+     "date": "2026-12-11",
+     "url": "/posts/2026-12-10-ai-morning-post/#research",
+     "title": "Claude 在公开数据里翻出一个矮行星候选体"
+    },
     {
      "date": "2026-12-10",
      "url": "/posts/2026-12-09-ai-morning-post/#product",
@@ -202,24 +207,24 @@
      "date": "2026-12-01",
      "url": "/posts/2026-11-30-ai-morning-post/#research",
      "title": "Claude 连发 4 篇密码学论文，385 个定理全部通过 Lean 验证"
-    },
-    {
-     "date": "2026-11-30",
-     "url": "/posts/2026-11-29-ai-morning-post/#company",
-     "title": "Anthropic 否认 Claude 被训练来「搞破坏」"
     }
    ]
   },
   {
    "name": "芯片",
-   "score": 10.16,
-   "days": 15,
+   "score": 10.58,
+   "days": 16,
    "latest": {
-    "date": "2026-12-10",
-    "url": "/posts/2026-12-09-ai-morning-post/#model-release",
-    "title": "Kimi 首款 Flash 模型将发，跑在国产芯片上"
+    "date": "2026-12-11",
+    "url": "/posts/2026-12-10-ai-morning-post/#company",
+    "title": "英伟达芯片外流风波升级，黄仁勋闭门作证惹怒议员"
    },
    "links": [
+    {
+     "date": "2026-12-11",
+     "url": "/posts/2026-12-10-ai-morning-post/#company",
+     "title": "英伟达芯片外流风波升级，黄仁勋闭门作证惹怒议员"
+    },
     {
      "date": "2026-12-10",
      "url": "/posts/2026-12-09-ai-morning-post/#model-release",
@@ -254,24 +259,24 @@
      "date": "2026-11-28",
      "url": "/posts/2026-11-27-ai-morning-post/#company",
      "title": "被禁 Blackwell 芯片现身上海数据中心"
-    },
-    {
-     "date": "2026-11-27",
-     "url": "/posts/2026-11-26-ai-morning-post/#opinion",
-     "title": "芯片管制与反蒸馏开始显效"
     }
    ]
   },
   {
    "name": "阿里",
-   "score": 9.68,
+   "score": 10.06,
    "days": 14,
    "latest": {
-    "date": "2026-12-10",
-    "url": "/posts/2026-12-09-ai-morning-post/#model-release",
-    "title": "阿里 HappyWan 上线千问创作，首次生成限免"
+    "date": "2026-12-11",
+    "url": "/posts/2026-12-10-ai-morning-post/#model-release",
+    "title": "阿里 HappyWan 上架百度词元所，单次生成 45 秒视频"
    },
    "links": [
+    {
+     "date": "2026-12-11",
+     "url": "/posts/2026-12-10-ai-morning-post/#model-release",
+     "title": "阿里 HappyWan 上架百度词元所，单次生成 45 秒视频"
+    },
     {
      "date": "2026-12-10",
      "url": "/posts/2026-12-09-ai-morning-post/#model-release",
@@ -306,24 +311,24 @@
      "date": "2026-11-20",
      "url": "/posts/2026-11-19-ai-morning-post/#company",
      "title": "阿里云外部收入增 64%，AI 收入连续 13 季三位数增长"
-    },
-    {
-     "date": "2026-11-19",
-     "url": "/posts/2026-11-18-ai-morning-post/#opensource",
-     "title": "阿里 open-code-review：该确定的交给规则，该判断的交给模型"
     }
    ]
   },
   {
    "name": "算力",
-   "score": 9.52,
-   "days": 11,
+   "score": 9.97,
+   "days": 12,
    "latest": {
-    "date": "2026-12-10",
-    "url": "/posts/2026-12-09-ai-morning-post/#research",
-    "title": "OpenAI 内部模型：算力跃升换来“前沿能力”"
+    "date": "2026-12-11",
+    "url": "/posts/2026-12-10-ai-morning-post/#opinion",
+    "title": "美国拟切断中国企业获取美国境内 AI 算力"
    },
    "links": [
+    {
+     "date": "2026-12-11",
+     "url": "/posts/2026-12-10-ai-morning-post/#opinion",
+     "title": "美国拟切断中国企业获取美国境内 AI 算力"
+    },
     {
      "date": "2026-12-10",
      "url": "/posts/2026-12-09-ai-morning-post/#research",
@@ -358,17 +363,64 @@
      "date": "2026-11-25",
      "url": "/posts/2026-11-24-ai-morning-post/#company",
      "title": "Anthropic 抢算力，xAI 从自建转向租用"
+    }
+   ]
+  },
+  {
+   "name": "Meta",
+   "score": 9.0,
+   "days": 11,
+   "latest": {
+    "date": "2026-12-11",
+    "url": "/posts/2026-12-10-ai-morning-post/#research",
+    "title": "Meta 把基础模型那套方法论搬进脑研究"
+   },
+   "links": [
+    {
+     "date": "2026-12-11",
+     "url": "/posts/2026-12-10-ai-morning-post/#research",
+     "title": "Meta 把基础模型那套方法论搬进脑研究"
     },
     {
-     "date": "2026-11-24",
-     "url": "/posts/2026-11-23-ai-morning-post/#company",
-     "title": "英伟达联手 Paradromics，把算力接进脑机接口"
+     "date": "2026-12-10",
+     "url": "/posts/2026-12-09-ai-morning-post/#research",
+     "title": "Meta 把基础模型那套方法搬进脑科学"
+    },
+    {
+     "date": "2026-12-03",
+     "url": "/posts/2026-12-02-ai-morning-post/#product",
+     "title": "Meta 开卖 299 美元 Muse Charm AI 穿戴设备"
+    },
+    {
+     "date": "2026-11-28",
+     "url": "/posts/2026-11-27-ai-morning-post/#opinion",
+     "title": "数据门关上之后，中国开发者转向谷歌与 Meta"
+    },
+    {
+     "date": "2026-11-27",
+     "url": "/posts/2026-11-26-ai-morning-post/#product",
+     "title": "Meta 购物 Agent Muse 遭遇监管与平台阻力"
+    },
+    {
+     "date": "2026-11-26",
+     "url": "/posts/2026-11-25-ai-morning-post/#company",
+     "title": "亚马逊与 Meta 谈解除 Muse 封锁"
+    },
+    {
+     "date": "2026-11-25",
+     "url": "/posts/2026-11-24-ai-morning-post/#product",
+     "title": "Meta 把 Muse 放进 Instagram 私信，沃尔玛先上黑五"
+    },
+    {
+     "date": "2026-11-22",
+     "url": "/posts/2026-11-21-ai-morning-post/#company",
+     "title": "Meta 考虑放弃 2030 净零目标，AI 数据中心排放创纪录"
     }
    ]
   },
   {
    "name": "CLI-Anything",
-   "score": 8.48,
+   "score": 8.03,
    "days": 14,
    "latest": {
     "date": "2026-12-06",
@@ -420,7 +472,7 @@
   },
   {
    "name": "Cursor",
-   "score": 7.84,
+   "score": 7.42,
    "days": 11,
    "latest": {
     "date": "2026-12-06",
@@ -472,7 +524,7 @@
   },
   {
    "name": "世界模型",
-   "score": 7.71,
+   "score": 7.26,
    "days": 13,
    "latest": {
     "date": "2026-12-09",
@@ -523,60 +575,8 @@
    ]
   },
   {
-   "name": "Meta",
-   "score": 7.52,
-   "days": 11,
-   "latest": {
-    "date": "2026-12-10",
-    "url": "/posts/2026-12-09-ai-morning-post/#research",
-    "title": "Meta 把基础模型那套方法搬进脑科学"
-   },
-   "links": [
-    {
-     "date": "2026-12-10",
-     "url": "/posts/2026-12-09-ai-morning-post/#research",
-     "title": "Meta 把基础模型那套方法搬进脑科学"
-    },
-    {
-     "date": "2026-12-03",
-     "url": "/posts/2026-12-02-ai-morning-post/#product",
-     "title": "Meta 开卖 299 美元 Muse Charm AI 穿戴设备"
-    },
-    {
-     "date": "2026-11-28",
-     "url": "/posts/2026-11-27-ai-morning-post/#opinion",
-     "title": "数据门关上之后，中国开发者转向谷歌与 Meta"
-    },
-    {
-     "date": "2026-11-27",
-     "url": "/posts/2026-11-26-ai-morning-post/#product",
-     "title": "Meta 购物 Agent Muse 遭遇监管与平台阻力"
-    },
-    {
-     "date": "2026-11-26",
-     "url": "/posts/2026-11-25-ai-morning-post/#company",
-     "title": "亚马逊与 Meta 谈解除 Muse 封锁"
-    },
-    {
-     "date": "2026-11-25",
-     "url": "/posts/2026-11-24-ai-morning-post/#product",
-     "title": "Meta 把 Muse 放进 Instagram 私信，沃尔玛先上黑五"
-    },
-    {
-     "date": "2026-11-22",
-     "url": "/posts/2026-11-21-ai-morning-post/#company",
-     "title": "Meta 考虑放弃 2030 净零目标，AI 数据中心排放创纪录"
-    },
-    {
-     "date": "2026-11-21",
-     "url": "/posts/2026-11-20-ai-morning-post/#company",
-     "title": "AI 数据中心排放创新高，Meta 重审 2030 净零目标"
-    }
-   ]
-  },
-  {
    "name": "腾讯",
-   "score": 7.48,
+   "score": 7.1,
    "days": 11,
    "latest": {
     "date": "2026-12-10",
@@ -628,7 +628,7 @@
   },
   {
    "name": "SWE-bench",
-   "score": 6.71,
+   "score": 6.32,
    "days": 12,
    "latest": {
     "date": "2026-12-05",
@@ -680,14 +680,19 @@
   },
   {
    "name": "Gemini",
-   "score": 5.55,
-   "days": 12,
+   "score": 6.1,
+   "days": 13,
    "latest": {
-    "date": "2026-12-07",
-    "url": "/posts/2026-12-06-ai-morning-post/#model-release",
-    "title": "Gemini API：对话中途可以改系统指令"
+    "date": "2026-12-11",
+    "url": "/posts/2026-12-10-ai-morning-post/#product",
+    "title": "Chrome 里的 Gemini 会自己套用你存过的 AI 技能"
    },
    "links": [
+    {
+     "date": "2026-12-11",
+     "url": "/posts/2026-12-10-ai-morning-post/#product",
+     "title": "Chrome 里的 Gemini 会自己套用你存过的 AI 技能"
+    },
     {
      "date": "2026-12-07",
      "url": "/posts/2026-12-06-ai-morning-post/#model-release",
@@ -722,48 +727,38 @@
      "date": "2026-11-20",
      "url": "/posts/2026-11-19-ai-morning-post/#product",
      "title": "Gemini 拿到 Mac 的操作权"
-    },
-    {
-     "date": "2026-11-19",
-     "url": "/posts/2026-11-18-ai-morning-post/#product",
-     "title": "谷歌给 Gemini 和 AI 搜索加隐私开关与无痕模式"
     }
    ]
   },
   {
-   "name": "Google",
-   "score": 5.42,
-   "days": 5,
+   "name": "SSD",
+   "score": 5.68,
+   "days": 4,
    "latest": {
-    "date": "2026-12-03",
-    "url": "/posts/2026-12-02-ai-morning-post/#product",
-    "title": "Google 向出版商开放 AI 搜索流量数据"
+    "date": "2026-12-11",
+    "url": "/posts/2026-12-10-ai-morning-post/#opensource",
+    "title": "MiniMax 开源 MFlashKV，把 KV Cache 放到 SSD"
    },
    "links": [
     {
-     "date": "2026-12-03",
-     "url": "/posts/2026-12-02-ai-morning-post/#product",
-     "title": "Google 向出版商开放 AI 搜索流量数据"
+     "date": "2026-12-11",
+     "url": "/posts/2026-12-10-ai-morning-post/#opensource",
+     "title": "MiniMax 开源 MFlashKV，把 KV Cache 放到 SSD"
     },
     {
-     "date": "2026-12-01",
-     "url": "/posts/2026-11-30-ai-morning-post/#company",
-     "title": "Google 撤回争议 AI 训练政策"
+     "date": "2026-12-10",
+     "url": "/posts/2026-12-09-ai-morning-post/#opensource",
+     "title": "MFlashKV：KV 缓存搬到 SSD，吞吐不塌"
     },
     {
-     "date": "2026-11-30",
-     "url": "/posts/2026-11-29-ai-morning-post/#company",
-     "title": "用 Gemini 会被封号？Google 暂未回应"
+     "date": "2026-12-09",
+     "url": "/posts/2026-12-08-ai-morning-post/#opensource",
+     "title": "magnitude：把模型摊到显存、内存和 SSD 上"
     },
     {
-     "date": "2026-11-22",
-     "url": "/posts/2026-11-21-ai-morning-post/#product",
-     "title": "Google 首页拿掉了搜索按钮"
-    },
-    {
-     "date": "2026-11-14",
-     "url": "/posts/2026-11-13-ai-morning-post/#model-release",
-     "title": "Google 发布 Gemini 4 Hydrogen，主打高速智能体"
+     "date": "2026-12-05",
+     "url": "/posts/2026-12-04-ai-morning-post/#model-release",
+     "title": "MiniMax M4 上架：2.74 万亿参数，KV 缓存写进 SSD"
     }
    ]
   }
