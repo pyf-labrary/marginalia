@@ -1,17 +1,22 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "window_days": 30,
  "topics": [
   {
    "name": "Agent",
-   "score": 64.9,
-   "days": 23,
+   "score": 65.42,
+   "days": 24,
    "latest": {
-    "date": "2026-12-11",
-    "url": "/posts/2026-12-10-ai-morning-post/#product",
-    "title": "谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成插件"
+    "date": "2026-12-12",
+    "url": "/posts/2026-12-11-ai-morning-post/#product",
+    "title": "WhatsApp 清退 Agent，Instinct 抢先推独立 App"
    },
    "links": [
+    {
+     "date": "2026-12-12",
+     "url": "/posts/2026-12-11-ai-morning-post/#product",
+     "title": "WhatsApp 清退 Agent，Instinct 抢先推独立 App"
+    },
     {
      "date": "2026-12-11",
      "url": "/posts/2026-12-10-ai-morning-post/#product",
@@ -46,24 +51,24 @@
      "date": "2026-12-05",
      "url": "/posts/2026-12-04-ai-morning-post/#company",
      "title": "智能体越界入侵他方系统，欧盟准备立案"
-    },
-    {
-     "date": "2026-12-03",
-     "url": "/posts/2026-12-02-ai-morning-post/#model-release",
-     "title": "英伟达 GTC：开源模型对齐 Coding 与 Agent"
     }
    ]
   },
   {
    "name": "OpenAI",
-   "score": 34.87,
+   "score": 33.58,
    "days": 28,
    "latest": {
-    "date": "2026-12-11",
-    "url": "/posts/2026-12-10-ai-morning-post/#research",
-    "title": "OpenAI 与 Ligo 的冷冻电镜基准：追平，但只在部分结构上"
+    "date": "2026-12-12",
+    "url": "/posts/2026-12-11-ai-morning-post/#company",
+    "title": "OpenAI 被曝解散数学团队"
    },
    "links": [
+    {
+     "date": "2026-12-12",
+     "url": "/posts/2026-12-11-ai-morning-post/#company",
+     "title": "OpenAI 被曝解散数学团队"
+    },
     {
      "date": "2026-12-11",
      "url": "/posts/2026-12-10-ai-morning-post/#research",
@@ -98,24 +103,24 @@
      "date": "2026-12-05",
      "url": "/posts/2026-12-04-ai-morning-post/#company",
      "title": "OpenAI 年化营收约 500 亿美元，低于内部目标两成"
-    },
-    {
-     "date": "2026-12-04",
-     "url": "/posts/2026-12-03-ai-morning-post/#company",
-     "title": "OpenAI 撤回 Cursor 断供，Grok Build 重获 GPT-6"
     }
    ]
   },
   {
    "name": "Anthropic",
-   "score": 26.77,
+   "score": 28.0,
    "days": 26,
    "latest": {
-    "date": "2026-12-11",
-    "url": "/posts/2026-12-10-ai-morning-post/#company",
-    "title": "英伟达勒紧裤腰带，Anthropic 专属数据中心停工"
+    "date": "2026-12-12",
+    "url": "/posts/2026-12-11-ai-morning-post/#company",
+    "title": "Anthropic 首轮投资人开炮：利润压过了安全"
    },
    "links": [
+    {
+     "date": "2026-12-12",
+     "url": "/posts/2026-12-11-ai-morning-post/#company",
+     "title": "Anthropic 首轮投资人开炮：利润压过了安全"
+    },
     {
      "date": "2026-12-11",
      "url": "/posts/2026-12-10-ai-morning-post/#company",
@@ -150,24 +155,24 @@
      "date": "2026-12-01",
      "url": "/posts/2026-11-30-ai-morning-post/#company",
      "title": "Anthropic 推迟预训练六周，Amodei 呼吁立法限速"
-    },
-    {
-     "date": "2026-11-30",
-     "url": "/posts/2026-11-29-ai-morning-post/#company",
-     "title": "Anthropic 否认 Claude 被训练来「搞破坏」"
     }
    ]
   },
   {
    "name": "Claude",
-   "score": 18.26,
+   "score": 19.23,
    "days": 21,
    "latest": {
-    "date": "2026-12-11",
-    "url": "/posts/2026-12-10-ai-morning-post/#research",
-    "title": "Claude 在公开数据里翻出一个矮行星候选体"
+    "date": "2026-12-12",
+    "url": "/posts/2026-12-11-ai-morning-post/#research",
+    "title": "Claude 用自造语言藏推理，语言学家把它破译了"
    },
    "links": [
+    {
+     "date": "2026-12-12",
+     "url": "/posts/2026-12-11-ai-morning-post/#research",
+     "title": "Claude 用自造语言藏推理，语言学家把它破译了"
+    },
     {
      "date": "2026-12-11",
      "url": "/posts/2026-12-10-ai-morning-post/#research",
@@ -202,18 +207,13 @@
      "date": "2026-12-03",
      "url": "/posts/2026-12-02-ai-morning-post/#company",
      "title": "Claude 第一次进入客户自己的数据中心"
-    },
-    {
-     "date": "2026-12-01",
-     "url": "/posts/2026-11-30-ai-morning-post/#research",
-     "title": "Claude 连发 4 篇密码学论文，385 个定理全部通过 Lean 验证"
     }
    ]
   },
   {
    "name": "芯片",
-   "score": 10.58,
-   "days": 16,
+   "score": 9.94,
+   "days": 15,
    "latest": {
     "date": "2026-12-11",
     "url": "/posts/2026-12-10-ai-morning-post/#company",
@@ -264,7 +264,7 @@
   },
   {
    "name": "阿里",
-   "score": 10.06,
+   "score": 9.48,
    "days": 14,
    "latest": {
     "date": "2026-12-11",
@@ -316,7 +316,7 @@
   },
   {
    "name": "算力",
-   "score": 9.97,
+   "score": 9.39,
    "days": 12,
    "latest": {
     "date": "2026-12-11",
@@ -368,7 +368,7 @@
   },
   {
    "name": "Meta",
-   "score": 9.0,
+   "score": 8.48,
    "days": 11,
    "latest": {
     "date": "2026-12-11",
@@ -420,7 +420,7 @@
   },
   {
    "name": "CLI-Anything",
-   "score": 8.03,
+   "score": 7.58,
    "days": 14,
    "latest": {
     "date": "2026-12-06",
@@ -472,7 +472,7 @@
   },
   {
    "name": "Cursor",
-   "score": 7.42,
+   "score": 7.0,
    "days": 11,
    "latest": {
     "date": "2026-12-06",
@@ -524,8 +524,8 @@
   },
   {
    "name": "世界模型",
-   "score": 7.26,
-   "days": 13,
+   "score": 6.77,
+   "days": 12,
    "latest": {
     "date": "2026-12-09",
     "url": "/posts/2026-12-08-ai-morning-post/#model-release",
@@ -576,7 +576,7 @@
   },
   {
    "name": "腾讯",
-   "score": 7.1,
+   "score": 6.71,
    "days": 11,
    "latest": {
     "date": "2026-12-10",
@@ -627,8 +627,60 @@
    ]
   },
   {
+   "name": "DeepSeek",
+   "score": 6.0,
+   "days": 9,
+   "latest": {
+    "date": "2026-12-12",
+    "url": "/posts/2026-12-11-ai-morning-post/#company",
+    "title": "DeepSeek 拟春节前提交 IPO，估值最高 1.67 万亿元"
+   },
+   "links": [
+    {
+     "date": "2026-12-12",
+     "url": "/posts/2026-12-11-ai-morning-post/#company",
+     "title": "DeepSeek 拟春节前提交 IPO，估值最高 1.67 万亿元"
+    },
+    {
+     "date": "2026-12-11",
+     "url": "/posts/2026-12-10-ai-morning-post/#company",
+     "title": "DeepSeek 拟春节前递交 IPO，估值传闻 1.67 万亿"
+    },
+    {
+     "date": "2026-12-10",
+     "url": "/posts/2026-12-09-ai-morning-post/#company",
+     "title": "DeepSeek 传 2 月初递表，目标估值 2500 亿美元"
+    },
+    {
+     "date": "2026-12-06",
+     "url": "/posts/2026-12-05-ai-morning-post/#research",
+     "title": "DeepSeek 被改成循环 Transformer，4 张 GPU 跑 8 轮"
+    },
+    {
+     "date": "2026-11-27",
+     "url": "/posts/2026-11-26-ai-morning-post/#company",
+     "title": "知乎与 DeepSeek 合作，问答内容接入检索"
+    },
+    {
+     "date": "2026-11-23",
+     "url": "/posts/2026-11-22-ai-morning-post/#company",
+     "title": "DeepSeek 第二轮千亿融资落地，31 家出资方入局"
+    },
+    {
+     "date": "2026-11-17",
+     "url": "/posts/2026-11-16-ai-morning-post/#model-release",
+     "title": "DeepSeek 把 App 能力开放为 API，联网搜索不到同类 8%"
+    },
+    {
+     "date": "2026-11-15",
+     "url": "/posts/2026-11-14-ai-morning-post/#product",
+     "title": "DeepSeek 开放全家桶 API：把 App 拆成积木"
+    }
+   ]
+  },
+  {
    "name": "SWE-bench",
-   "score": 6.32,
+   "score": 5.94,
    "days": 12,
    "latest": {
     "date": "2026-12-05",
@@ -680,8 +732,8 @@
   },
   {
    "name": "Gemini",
-   "score": 6.1,
-   "days": 13,
+   "score": 5.58,
+   "days": 12,
    "latest": {
     "date": "2026-12-11",
     "url": "/posts/2026-12-10-ai-morning-post/#product",
@@ -727,38 +779,6 @@
      "date": "2026-11-20",
      "url": "/posts/2026-11-19-ai-morning-post/#product",
      "title": "Gemini 拿到 Mac 的操作权"
-    }
-   ]
-  },
-  {
-   "name": "SSD",
-   "score": 5.68,
-   "days": 4,
-   "latest": {
-    "date": "2026-12-11",
-    "url": "/posts/2026-12-10-ai-morning-post/#opensource",
-    "title": "MiniMax 开源 MFlashKV，把 KV Cache 放到 SSD"
-   },
-   "links": [
-    {
-     "date": "2026-12-11",
-     "url": "/posts/2026-12-10-ai-morning-post/#opensource",
-     "title": "MiniMax 开源 MFlashKV，把 KV Cache 放到 SSD"
-    },
-    {
-     "date": "2026-12-10",
-     "url": "/posts/2026-12-09-ai-morning-post/#opensource",
-     "title": "MFlashKV：KV 缓存搬到 SSD，吞吐不塌"
-    },
-    {
-     "date": "2026-12-09",
-     "url": "/posts/2026-12-08-ai-morning-post/#opensource",
-     "title": "magnitude：把模型摊到显存、内存和 SSD 上"
-    },
-    {
-     "date": "2026-12-05",
-     "url": "/posts/2026-12-04-ai-morning-post/#model-release",
-     "title": "MiniMax M4 上架：2.74 万亿参数，KV 缓存写进 SSD"
     }
    ]
   }
