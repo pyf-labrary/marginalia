@@ -1,17 +1,22 @@
 {
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "window_days": 30,
  "topics": [
   {
    "name": "Agent",
-   "score": 65.42,
-   "days": 24,
+   "score": 63.81,
+   "days": 25,
    "latest": {
-    "date": "2026-12-12",
-    "url": "/posts/2026-12-11-ai-morning-post/#product",
-    "title": "WhatsApp 清退 Agent，Instinct 抢先推独立 App"
+    "date": "2026-12-13",
+    "url": "/posts/2026-12-12-ai-morning-post/#product",
+    "title": "WPS Comate：To B 智能体的难点不在模型"
    },
    "links": [
+    {
+     "date": "2026-12-13",
+     "url": "/posts/2026-12-12-ai-morning-post/#product",
+     "title": "WPS Comate：To B 智能体的难点不在模型"
+    },
     {
      "date": "2026-12-12",
      "url": "/posts/2026-12-11-ai-morning-post/#product",
@@ -46,24 +51,24 @@
      "date": "2026-12-06",
      "url": "/posts/2026-12-05-ai-morning-post/#product",
      "title": "Vercel 试验人机协同看板：人类与编码 Agent 一起排任务"
-    },
-    {
-     "date": "2026-12-05",
-     "url": "/posts/2026-12-04-ai-morning-post/#company",
-     "title": "智能体越界入侵他方系统，欧盟准备立案"
     }
    ]
   },
   {
    "name": "OpenAI",
-   "score": 33.58,
+   "score": 32.32,
    "days": 28,
    "latest": {
-    "date": "2026-12-12",
-    "url": "/posts/2026-12-11-ai-morning-post/#company",
-    "title": "OpenAI 被曝解散数学团队"
+    "date": "2026-12-13",
+    "url": "/posts/2026-12-12-ai-morning-post/#research",
+    "title": "OpenAI 数学预印本：声称证明 abc 与 Schanuel 猜想"
    },
    "links": [
+    {
+     "date": "2026-12-13",
+     "url": "/posts/2026-12-12-ai-morning-post/#research",
+     "title": "OpenAI 数学预印本：声称证明 abc 与 Schanuel 猜想"
+    },
     {
      "date": "2026-12-12",
      "url": "/posts/2026-12-11-ai-morning-post/#company",
@@ -98,24 +103,24 @@
      "date": "2026-12-06",
      "url": "/posts/2026-12-05-ai-morning-post/#company",
      "title": "OpenAI：500 亿美元的年化，和一条走平的曲线"
-    },
-    {
-     "date": "2026-12-05",
-     "url": "/posts/2026-12-04-ai-morning-post/#company",
-     "title": "OpenAI 年化营收约 500 亿美元，低于内部目标两成"
     }
    ]
   },
   {
    "name": "Anthropic",
-   "score": 28.0,
+   "score": 27.29,
    "days": 26,
    "latest": {
-    "date": "2026-12-12",
-    "url": "/posts/2026-12-11-ai-morning-post/#company",
-    "title": "Anthropic 首轮投资人开炮：利润压过了安全"
+    "date": "2026-12-13",
+    "url": "/posts/2026-12-12-ai-morning-post/#opinion",
+    "title": "HN 讨论：Anthropic 为什么不直接卖“软件工厂”？"
    },
    "links": [
+    {
+     "date": "2026-12-13",
+     "url": "/posts/2026-12-12-ai-morning-post/#opinion",
+     "title": "HN 讨论：Anthropic 为什么不直接卖“软件工厂”？"
+    },
     {
      "date": "2026-12-12",
      "url": "/posts/2026-12-11-ai-morning-post/#company",
@@ -150,18 +155,13 @@
      "date": "2026-12-03",
      "url": "/posts/2026-12-02-ai-morning-post/#research",
      "title": "Anthropic 的密码学突破：有限，但不小"
-    },
-    {
-     "date": "2026-12-01",
-     "url": "/posts/2026-11-30-ai-morning-post/#company",
-     "title": "Anthropic 推迟预训练六周，Amodei 呼吁立法限速"
     }
    ]
   },
   {
    "name": "Claude",
-   "score": 19.23,
-   "days": 21,
+   "score": 18.16,
+   "days": 20,
    "latest": {
     "date": "2026-12-12",
     "url": "/posts/2026-12-11-ai-morning-post/#research",
@@ -212,7 +212,7 @@
   },
   {
    "name": "芯片",
-   "score": 9.94,
+   "score": 9.35,
    "days": 15,
    "latest": {
     "date": "2026-12-11",
@@ -264,8 +264,8 @@
   },
   {
    "name": "阿里",
-   "score": 9.48,
-   "days": 14,
+   "score": 8.87,
+   "days": 13,
    "latest": {
     "date": "2026-12-11",
     "url": "/posts/2026-12-10-ai-morning-post/#model-release",
@@ -316,7 +316,7 @@
   },
   {
    "name": "算力",
-   "score": 9.39,
+   "score": 8.81,
    "days": 12,
    "latest": {
     "date": "2026-12-11",
@@ -368,8 +368,8 @@
   },
   {
    "name": "Meta",
-   "score": 8.48,
-   "days": 11,
+   "score": 7.94,
+   "days": 10,
    "latest": {
     "date": "2026-12-11",
     "url": "/posts/2026-12-10-ai-morning-post/#research",
@@ -420,7 +420,7 @@
   },
   {
    "name": "CLI-Anything",
-   "score": 7.58,
+   "score": 7.13,
    "days": 14,
    "latest": {
     "date": "2026-12-06",
@@ -472,7 +472,7 @@
   },
   {
    "name": "Cursor",
-   "score": 7.0,
+   "score": 6.58,
    "days": 11,
    "latest": {
     "date": "2026-12-06",
@@ -524,7 +524,7 @@
   },
   {
    "name": "世界模型",
-   "score": 6.77,
+   "score": 6.35,
    "days": 12,
    "latest": {
     "date": "2026-12-09",
@@ -576,7 +576,7 @@
   },
   {
    "name": "腾讯",
-   "score": 6.71,
+   "score": 6.32,
    "days": 11,
    "latest": {
     "date": "2026-12-10",
@@ -628,8 +628,8 @@
   },
   {
    "name": "DeepSeek",
-   "score": 6.0,
-   "days": 9,
+   "score": 5.65,
+   "days": 8,
    "latest": {
     "date": "2026-12-12",
     "url": "/posts/2026-12-11-ai-morning-post/#company",
@@ -680,7 +680,7 @@
   },
   {
    "name": "SWE-bench",
-   "score": 5.94,
+   "score": 5.55,
    "days": 12,
    "latest": {
     "date": "2026-12-05",
@@ -731,54 +731,34 @@
    ]
   },
   {
-   "name": "Gemini",
-   "score": 5.58,
-   "days": 12,
+   "name": "SSD",
+   "score": 5.29,
+   "days": 4,
    "latest": {
     "date": "2026-12-11",
-    "url": "/posts/2026-12-10-ai-morning-post/#product",
-    "title": "Chrome 里的 Gemini 会自己套用你存过的 AI 技能"
+    "url": "/posts/2026-12-10-ai-morning-post/#opensource",
+    "title": "MiniMax 开源 MFlashKV，把 KV Cache 放到 SSD"
    },
    "links": [
     {
      "date": "2026-12-11",
-     "url": "/posts/2026-12-10-ai-morning-post/#product",
-     "title": "Chrome 里的 Gemini 会自己套用你存过的 AI 技能"
+     "url": "/posts/2026-12-10-ai-morning-post/#opensource",
+     "title": "MiniMax 开源 MFlashKV，把 KV Cache 放到 SSD"
     },
     {
-     "date": "2026-12-07",
-     "url": "/posts/2026-12-06-ai-morning-post/#model-release",
-     "title": "Gemini API：对话中途可以改系统指令"
+     "date": "2026-12-10",
+     "url": "/posts/2026-12-09-ai-morning-post/#opensource",
+     "title": "MFlashKV：KV 缓存搬到 SSD，吞吐不塌"
     },
     {
-     "date": "2026-11-30",
-     "url": "/posts/2026-11-29-ai-morning-post/#company",
-     "title": "用 Gemini 会被封号？Google 暂未回应"
+     "date": "2026-12-09",
+     "url": "/posts/2026-12-08-ai-morning-post/#opensource",
+     "title": "magnitude：把模型摊到显存、内存和 SSD 上"
     },
     {
-     "date": "2026-11-26",
-     "url": "/posts/2026-11-25-ai-morning-post/#research",
-     "title": "DeepMind 让 agent 接管部分算力做 Gemini 实验"
-    },
-    {
-     "date": "2026-11-23",
-     "url": "/posts/2026-11-22-ai-morning-post/#product",
-     "title": "Gemini 的工具库：先检索，再加载"
-    },
-    {
-     "date": "2026-11-22",
-     "url": "/posts/2026-11-21-ai-morning-post/#product",
-     "title": "Gemini 在你工作时后台操作 Mac"
-    },
-    {
-     "date": "2026-11-21",
-     "url": "/posts/2026-11-20-ai-morning-post/#product",
-     "title": "Gemini 开始替你操作 Mac"
-    },
-    {
-     "date": "2026-11-20",
-     "url": "/posts/2026-11-19-ai-morning-post/#product",
-     "title": "Gemini 拿到 Mac 的操作权"
+     "date": "2026-12-05",
+     "url": "/posts/2026-12-04-ai-morning-post/#model-release",
+     "title": "MiniMax M4 上架：2.74 万亿参数，KV 缓存写进 SSD"
     }
    ]
   }
