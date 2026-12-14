@@ -1,17 +1,22 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "window_days": 30,
  "topics": [
   {
    "name": "Agent",
-   "score": 63.81,
+   "score": 62.06,
    "days": 25,
    "latest": {
-    "date": "2026-12-13",
-    "url": "/posts/2026-12-12-ai-morning-post/#product",
-    "title": "WPS Comate：To B 智能体的难点不在模型"
+    "date": "2026-12-14",
+    "url": "/posts/2026-12-13-ai-morning-post/#research",
+    "title": "用几十年管理学研究，设计 AI Agent 团队"
    },
    "links": [
+    {
+     "date": "2026-12-14",
+     "url": "/posts/2026-12-13-ai-morning-post/#research",
+     "title": "用几十年管理学研究，设计 AI Agent 团队"
+    },
     {
      "date": "2026-12-13",
      "url": "/posts/2026-12-12-ai-morning-post/#product",
@@ -46,24 +51,24 @@
      "date": "2026-12-07",
      "url": "/posts/2026-12-06-ai-morning-post/#research",
      "title": "20 美元的假互联网，训出更强的研究 Agent"
-    },
-    {
-     "date": "2026-12-06",
-     "url": "/posts/2026-12-05-ai-morning-post/#product",
-     "title": "Vercel 试验人机协同看板：人类与编码 Agent 一起排任务"
     }
    ]
   },
   {
    "name": "OpenAI",
-   "score": 32.32,
+   "score": 32.19,
    "days": 28,
    "latest": {
-    "date": "2026-12-13",
-    "url": "/posts/2026-12-12-ai-morning-post/#research",
-    "title": "OpenAI 数学预印本：声称证明 abc 与 Schanuel 猜想"
+    "date": "2026-12-14",
+    "url": "/posts/2026-12-13-ai-morning-post/#model-release",
+    "title": "OpenAI：同价换旗舰，押注 24 小时长任务"
    },
    "links": [
+    {
+     "date": "2026-12-14",
+     "url": "/posts/2026-12-13-ai-morning-post/#model-release",
+     "title": "OpenAI：同价换旗舰，押注 24 小时长任务"
+    },
     {
      "date": "2026-12-13",
      "url": "/posts/2026-12-12-ai-morning-post/#research",
@@ -98,18 +103,13 @@
      "date": "2026-12-07",
      "url": "/posts/2026-12-06-ai-morning-post/#research",
      "title": "OpenAI 模型宣称证明百年数学难题，Clay 暂缓颁奖"
-    },
-    {
-     "date": "2026-12-06",
-     "url": "/posts/2026-12-05-ai-morning-post/#company",
-     "title": "OpenAI：500 亿美元的年化，和一条走平的曲线"
     }
    ]
   },
   {
    "name": "Anthropic",
-   "score": 27.29,
-   "days": 26,
+   "score": 25.71,
+   "days": 25,
    "latest": {
     "date": "2026-12-13",
     "url": "/posts/2026-12-12-ai-morning-post/#opinion",
@@ -160,8 +160,8 @@
   },
   {
    "name": "Claude",
-   "score": 18.16,
-   "days": 20,
+   "score": 17.13,
+   "days": 19,
    "latest": {
     "date": "2026-12-12",
     "url": "/posts/2026-12-11-ai-morning-post/#research",
@@ -212,8 +212,8 @@
   },
   {
    "name": "芯片",
-   "score": 9.35,
-   "days": 15,
+   "score": 8.74,
+   "days": 14,
    "latest": {
     "date": "2026-12-11",
     "url": "/posts/2026-12-10-ai-morning-post/#company",
@@ -264,7 +264,7 @@
   },
   {
    "name": "阿里",
-   "score": 8.87,
+   "score": 8.32,
    "days": 13,
    "latest": {
     "date": "2026-12-11",
@@ -316,7 +316,7 @@
   },
   {
    "name": "算力",
-   "score": 8.81,
+   "score": 8.23,
    "days": 12,
    "latest": {
     "date": "2026-12-11",
@@ -368,7 +368,7 @@
   },
   {
    "name": "Meta",
-   "score": 7.94,
+   "score": 7.45,
    "days": 10,
    "latest": {
     "date": "2026-12-11",
@@ -420,7 +420,7 @@
   },
   {
    "name": "CLI-Anything",
-   "score": 7.13,
+   "score": 6.68,
    "days": 14,
    "latest": {
     "date": "2026-12-06",
@@ -472,7 +472,7 @@
   },
   {
    "name": "Cursor",
-   "score": 6.58,
+   "score": 6.16,
    "days": 11,
    "latest": {
     "date": "2026-12-06",
@@ -524,8 +524,8 @@
   },
   {
    "name": "世界模型",
-   "score": 6.35,
-   "days": 12,
+   "score": 5.9,
+   "days": 11,
    "latest": {
     "date": "2026-12-09",
     "url": "/posts/2026-12-08-ai-morning-post/#model-release",
@@ -576,8 +576,8 @@
   },
   {
    "name": "腾讯",
-   "score": 6.32,
-   "days": 11,
+   "score": 5.9,
+   "days": 10,
    "latest": {
     "date": "2026-12-10",
     "url": "/posts/2026-12-09-ai-morning-post/#opinion",
@@ -628,7 +628,7 @@
   },
   {
    "name": "DeepSeek",
-   "score": 5.65,
+   "score": 5.35,
    "days": 8,
    "latest": {
     "date": "2026-12-12",
@@ -680,7 +680,7 @@
   },
   {
    "name": "SWE-bench",
-   "score": 5.55,
+   "score": 5.16,
    "days": 12,
    "latest": {
     "date": "2026-12-05",
@@ -732,7 +732,7 @@
   },
   {
    "name": "SSD",
-   "score": 5.29,
+   "score": 5.1,
    "days": 4,
    "latest": {
     "date": "2026-12-11",
