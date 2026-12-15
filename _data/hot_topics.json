@@ -1,17 +1,22 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "window_days": 30,
  "topics": [
   {
    "name": "Agent",
-   "score": 62.06,
+   "score": 63.32,
    "days": 25,
    "latest": {
-    "date": "2026-12-14",
-    "url": "/posts/2026-12-13-ai-morning-post/#research",
-    "title": "用几十年管理学研究，设计 AI Agent 团队"
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-14-ai-morning-post/#research",
+    "title": "多智能体团队人多了，是否更强"
    },
    "links": [
+    {
+     "date": "2026-12-15",
+     "url": "/posts/2026-12-14-ai-morning-post/#research",
+     "title": "多智能体团队人多了，是否更强"
+    },
     {
      "date": "2026-12-14",
      "url": "/posts/2026-12-13-ai-morning-post/#research",
@@ -46,24 +51,24 @@
      "date": "2026-12-08",
      "url": "/posts/2026-12-07-ai-morning-post/#research",
      "title": "多智能体协作综述：从上下文到自纠错"
-    },
-    {
-     "date": "2026-12-07",
-     "url": "/posts/2026-12-06-ai-morning-post/#research",
-     "title": "20 美元的假互联网，训出更强的研究 Agent"
     }
    ]
   },
   {
    "name": "OpenAI",
-   "score": 32.19,
+   "score": 36.1,
    "days": 28,
    "latest": {
-    "date": "2026-12-14",
-    "url": "/posts/2026-12-13-ai-morning-post/#model-release",
-    "title": "OpenAI：同价换旗舰，押注 24 小时长任务"
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-14-ai-morning-post/#company",
+    "title": "OpenAI 广告体系年化收入约 10 亿美元"
    },
    "links": [
+    {
+     "date": "2026-12-15",
+     "url": "/posts/2026-12-14-ai-morning-post/#company",
+     "title": "OpenAI 广告体系年化收入约 10 亿美元"
+    },
     {
      "date": "2026-12-14",
      "url": "/posts/2026-12-13-ai-morning-post/#model-release",
@@ -98,18 +103,13 @@
      "date": "2026-12-08",
      "url": "/posts/2026-12-07-ai-morning-post/#company",
      "title": "OpenAI 请求驳回，法官不许封存对话"
-    },
-    {
-     "date": "2026-12-07",
-     "url": "/posts/2026-12-06-ai-morning-post/#research",
-     "title": "OpenAI 模型宣称证明百年数学难题，Clay 暂缓颁奖"
     }
    ]
   },
   {
    "name": "Anthropic",
-   "score": 25.71,
-   "days": 25,
+   "score": 24.16,
+   "days": 24,
    "latest": {
     "date": "2026-12-13",
     "url": "/posts/2026-12-12-ai-morning-post/#opinion",
@@ -160,14 +160,19 @@
   },
   {
    "name": "Claude",
-   "score": 17.13,
+   "score": 18.13,
    "days": 19,
    "latest": {
-    "date": "2026-12-12",
-    "url": "/posts/2026-12-11-ai-morning-post/#research",
-    "title": "Claude 用自造语言藏推理，语言学家把它破译了"
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-14-ai-morning-post/#product",
+    "title": "Claude 上线手机桌面小组件，自己拼迷你 App"
    },
    "links": [
+    {
+     "date": "2026-12-15",
+     "url": "/posts/2026-12-14-ai-morning-post/#product",
+     "title": "Claude 上线手机桌面小组件，自己拼迷你 App"
+    },
     {
      "date": "2026-12-12",
      "url": "/posts/2026-12-11-ai-morning-post/#research",
@@ -202,24 +207,24 @@
      "date": "2026-12-04",
      "url": "/posts/2026-12-03-ai-morning-post/#research",
      "title": "Claude 再破数学悬案：不变子空间问题"
-    },
-    {
-     "date": "2026-12-03",
-     "url": "/posts/2026-12-02-ai-morning-post/#company",
-     "title": "Claude 第一次进入客户自己的数据中心"
     }
    ]
   },
   {
    "name": "芯片",
-   "score": 8.74,
+   "score": 10.16,
    "days": 14,
    "latest": {
-    "date": "2026-12-11",
-    "url": "/posts/2026-12-10-ai-morning-post/#company",
-    "title": "英伟达芯片外流风波升级，黄仁勋闭门作证惹怒议员"
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-14-ai-morning-post/#company",
+    "title": "英伟达暂停对华 AI 芯片发货"
    },
    "links": [
+    {
+     "date": "2026-12-15",
+     "url": "/posts/2026-12-14-ai-morning-post/#company",
+     "title": "英伟达暂停对华 AI 芯片发货"
+    },
     {
      "date": "2026-12-11",
      "url": "/posts/2026-12-10-ai-morning-post/#company",
@@ -254,24 +259,24 @@
      "date": "2026-11-29",
      "url": "/posts/2026-11-28-ai-morning-post/#company",
      "title": "禁售的英伟达 Blackwell 芯片现身上海数据中心"
-    },
-    {
-     "date": "2026-11-28",
-     "url": "/posts/2026-11-27-ai-morning-post/#company",
-     "title": "被禁 Blackwell 芯片现身上海数据中心"
     }
    ]
   },
   {
    "name": "阿里",
-   "score": 8.32,
+   "score": 8.74,
    "days": 13,
    "latest": {
-    "date": "2026-12-11",
-    "url": "/posts/2026-12-10-ai-morning-post/#model-release",
-    "title": "阿里 HappyWan 上架百度词元所，单次生成 45 秒视频"
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-14-ai-morning-post/#product",
+    "title": "阿里 HappyWan 明日上线 4K 与 4K HDR"
    },
    "links": [
+    {
+     "date": "2026-12-15",
+     "url": "/posts/2026-12-14-ai-morning-post/#product",
+     "title": "阿里 HappyWan 明日上线 4K 与 4K HDR"
+    },
     {
      "date": "2026-12-11",
      "url": "/posts/2026-12-10-ai-morning-post/#model-release",
@@ -306,17 +311,12 @@
      "date": "2026-11-22",
      "url": "/posts/2026-11-21-ai-morning-post/#model-release",
      "title": "阿里 Qwen4 Max 上线 Together AI，限时七折"
-    },
-    {
-     "date": "2026-11-20",
-     "url": "/posts/2026-11-19-ai-morning-post/#company",
-     "title": "阿里云外部收入增 64%，AI 收入连续 13 季三位数增长"
     }
    ]
   },
   {
    "name": "算力",
-   "score": 8.23,
+   "score": 7.65,
    "days": 12,
    "latest": {
     "date": "2026-12-11",
@@ -367,8 +367,60 @@
    ]
   },
   {
+   "name": "世界模型",
+   "score": 7.52,
+   "days": 12,
+   "latest": {
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-14-ai-morning-post/#model-release",
+    "title": "Genmo Mochi 2：45B 世界模型，单张 B200 实时控机器人"
+   },
+   "links": [
+    {
+     "date": "2026-12-15",
+     "url": "/posts/2026-12-14-ai-morning-post/#model-release",
+     "title": "Genmo Mochi 2：45B 世界模型，单张 B200 实时控机器人"
+    },
+    {
+     "date": "2026-12-09",
+     "url": "/posts/2026-12-08-ai-morning-post/#model-release",
+     "title": "Niantic 的 Vega：世界模型先解决地图"
+    },
+    {
+     "date": "2026-12-08",
+     "url": "/posts/2026-12-07-ai-morning-post/#research",
+     "title": "从内在动机构建世界模型：好奇心也能驱动智能"
+    },
+    {
+     "date": "2026-12-05",
+     "url": "/posts/2026-12-04-ai-morning-post/#research",
+     "title": "50 个 GPU 小时，世界模型的门槛在降"
+    },
+    {
+     "date": "2026-12-04",
+     "url": "/posts/2026-12-03-ai-morning-post/#research",
+     "title": "世界模型训练成本压到 50 GPU 小时以内"
+    },
+    {
+     "date": "2026-11-29",
+     "url": "/posts/2026-11-28-ai-morning-post/#company",
+     "title": "机器人世界模型公司 Embo 获 1.1 亿美元种子轮"
+    },
+    {
+     "date": "2026-11-27",
+     "url": "/posts/2026-11-26-ai-morning-post/#product",
+     "title": "小米 HAD 推送新版本，引入因果链与车端世界模型"
+    },
+    {
+     "date": "2026-11-22",
+     "url": "/posts/2026-11-21-ai-morning-post/#opensource",
+     "title": "华为云开源具身世界模型 CloudRobo-WM1.2"
+    }
+   ]
+  },
+  {
    "name": "Meta",
-   "score": 7.45,
+   "score": 6.97,
    "days": 10,
    "latest": {
     "date": "2026-12-11",
@@ -420,7 +472,7 @@
   },
   {
    "name": "CLI-Anything",
-   "score": 6.68,
+   "score": 6.23,
    "days": 14,
    "latest": {
     "date": "2026-12-06",
@@ -472,7 +524,7 @@
   },
   {
    "name": "Cursor",
-   "score": 6.16,
+   "score": 5.74,
    "days": 11,
    "latest": {
     "date": "2026-12-06",
@@ -523,60 +575,8 @@
    ]
   },
   {
-   "name": "世界模型",
-   "score": 5.9,
-   "days": 11,
-   "latest": {
-    "date": "2026-12-09",
-    "url": "/posts/2026-12-08-ai-morning-post/#model-release",
-    "title": "Niantic 的 Vega：世界模型先解决地图"
-   },
-   "links": [
-    {
-     "date": "2026-12-09",
-     "url": "/posts/2026-12-08-ai-morning-post/#model-release",
-     "title": "Niantic 的 Vega：世界模型先解决地图"
-    },
-    {
-     "date": "2026-12-08",
-     "url": "/posts/2026-12-07-ai-morning-post/#research",
-     "title": "从内在动机构建世界模型：好奇心也能驱动智能"
-    },
-    {
-     "date": "2026-12-05",
-     "url": "/posts/2026-12-04-ai-morning-post/#research",
-     "title": "50 个 GPU 小时，世界模型的门槛在降"
-    },
-    {
-     "date": "2026-12-04",
-     "url": "/posts/2026-12-03-ai-morning-post/#research",
-     "title": "世界模型训练成本压到 50 GPU 小时以内"
-    },
-    {
-     "date": "2026-11-29",
-     "url": "/posts/2026-11-28-ai-morning-post/#company",
-     "title": "机器人世界模型公司 Embo 获 1.1 亿美元种子轮"
-    },
-    {
-     "date": "2026-11-27",
-     "url": "/posts/2026-11-26-ai-morning-post/#product",
-     "title": "小米 HAD 推送新版本，引入因果链与车端世界模型"
-    },
-    {
-     "date": "2026-11-22",
-     "url": "/posts/2026-11-21-ai-morning-post/#opensource",
-     "title": "华为云开源具身世界模型 CloudRobo-WM1.2"
-    },
-    {
-     "date": "2026-11-21",
-     "url": "/posts/2026-11-20-ai-morning-post/#opensource",
-     "title": "华为云把具身世界模型连同底座一起开源"
-    }
-   ]
-  },
-  {
    "name": "腾讯",
-   "score": 5.9,
+   "score": 5.55,
    "days": 10,
    "latest": {
     "date": "2026-12-10",
@@ -628,8 +628,8 @@
   },
   {
    "name": "DeepSeek",
-   "score": 5.35,
-   "days": 8,
+   "score": 5.03,
+   "days": 7,
    "latest": {
     "date": "2026-12-12",
     "url": "/posts/2026-12-11-ai-morning-post/#company",
@@ -670,69 +670,12 @@
      "date": "2026-11-17",
      "url": "/posts/2026-11-16-ai-morning-post/#model-release",
      "title": "DeepSeek 把 App 能力开放为 API，联网搜索不到同类 8%"
-    },
-    {
-     "date": "2026-11-15",
-     "url": "/posts/2026-11-14-ai-morning-post/#product",
-     "title": "DeepSeek 开放全家桶 API：把 App 拆成积木"
-    }
-   ]
-  },
-  {
-   "name": "SWE-bench",
-   "score": 5.16,
-   "days": 12,
-   "latest": {
-    "date": "2026-12-05",
-    "url": "/posts/2026-12-04-ai-morning-post/#opensource",
-    "title": "mini-swe-agent：100 行代码，SWE-bench 超 74%"
-   },
-   "links": [
-    {
-     "date": "2026-12-05",
-     "url": "/posts/2026-12-04-ai-morning-post/#opensource",
-     "title": "mini-swe-agent：100 行代码，SWE-bench 超 74%"
-    },
-    {
-     "date": "2026-12-01",
-     "url": "/posts/2026-11-30-ai-morning-post/#opensource",
-     "title": "100 行代码的 Agent，在 SWE-bench 拿到 74%"
-    },
-    {
-     "date": "2026-11-30",
-     "url": "/posts/2026-11-29-ai-morning-post/#opensource",
-     "title": "100 行代码的 agent，SWE-bench 超 74%"
-    },
-    {
-     "date": "2026-11-29",
-     "url": "/posts/2026-11-28-ai-morning-post/#opensource",
-     "title": "mini-swe-agent：一百行代码，SWE-bench verified 超 74%"
-    },
-    {
-     "date": "2026-11-28",
-     "url": "/posts/2026-11-27-ai-morning-post/#opensource",
-     "title": "100 行的 mini-swe-agent，SWE-bench 超 74%"
-    },
-    {
-     "date": "2026-11-27",
-     "url": "/posts/2026-11-26-ai-morning-post/#opensource",
-     "title": "100 行代码，SWE-bench 过 74%"
-    },
-    {
-     "date": "2026-11-26",
-     "url": "/posts/2026-11-25-ai-morning-post/#opensource",
-     "title": "mini-swe-agent：约 100 行代码，SWE-bench 超 74%"
-    },
-    {
-     "date": "2026-11-25",
-     "url": "/posts/2026-11-24-ai-morning-post/#opensource",
-     "title": "100 行的 agent 在 SWE-bench 拿到 74%"
     }
    ]
   },
   {
    "name": "SSD",
-   "score": 5.1,
+   "score": 4.9,
    "days": 4,
    "latest": {
     "date": "2026-12-11",
@@ -759,6 +702,53 @@
      "date": "2026-12-05",
      "url": "/posts/2026-12-04-ai-morning-post/#model-release",
      "title": "MiniMax M4 上架：2.74 万亿参数，KV 缓存写进 SSD"
+    }
+   ]
+  },
+  {
+   "name": "DoorDash",
+   "score": 4.81,
+   "days": 7,
+   "latest": {
+    "date": "2026-12-12",
+    "url": "/posts/2026-12-11-ai-morning-post/#product",
+    "title": "DoorDash 把大模型搜索成本砍掉 98%"
+   },
+   "links": [
+    {
+     "date": "2026-12-12",
+     "url": "/posts/2026-12-11-ai-morning-post/#product",
+     "title": "DoorDash 把大模型搜索成本砍掉 98%"
+    },
+    {
+     "date": "2026-12-09",
+     "url": "/posts/2026-12-08-ai-morning-post/#product",
+     "title": "Instinct 联手 DoorDash，让 Agent 替你点外卖"
+    },
+    {
+     "date": "2026-12-08",
+     "url": "/posts/2026-12-07-ai-morning-post/#product",
+     "title": "Instinct 接入 DoorDash，agent 开始替人点外卖"
+    },
+    {
+     "date": "2026-12-06",
+     "url": "/posts/2026-12-05-ai-morning-post/#company",
+     "title": "DoorDash：AI 攻击进入披露口径"
+    },
+    {
+     "date": "2026-12-03",
+     "url": "/posts/2026-12-02-ai-morning-post/#product",
+     "title": "DoorDash 用 MCP 网关把 LLM 搜索成本降 98%"
+    },
+    {
+     "date": "2026-12-01",
+     "url": "/posts/2026-11-30-ai-morning-post/#product",
+     "title": "DoorDash 把搜索从模型里拆出来，成本降 98%"
+    },
+    {
+     "date": "2026-11-28",
+     "url": "/posts/2026-11-27-ai-morning-post/#product",
+     "title": "DoorDash 把复购延迟从 16 秒压到 2 秒"
     }
    ]
   }
