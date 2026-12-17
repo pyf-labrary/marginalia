@@ -1,17 +1,22 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "window_days": 30,
  "topics": [
   {
    "name": "Agent",
-   "score": 67.26,
-   "days": 25,
+   "score": 69.52,
+   "days": 26,
    "latest": {
-    "date": "2026-12-16",
-    "url": "/posts/2026-12-15-ai-morning-post/#model-release",
-    "title": "亚马逊 Ergo：1.1 万亿参数，以开放权重主打智能体"
+    "date": "2026-12-17",
+    "url": "/posts/2026-12-16-ai-morning-post/#model-release",
+    "title": "亚马逊 Ergo：1.1 万亿参数，开放权重，面向 Agent"
    },
    "links": [
+    {
+     "date": "2026-12-17",
+     "url": "/posts/2026-12-16-ai-morning-post/#model-release",
+     "title": "亚马逊 Ergo：1.1 万亿参数，开放权重，面向 Agent"
+    },
     {
      "date": "2026-12-16",
      "url": "/posts/2026-12-15-ai-morning-post/#model-release",
@@ -46,24 +51,24 @@
      "date": "2026-12-10",
      "url": "/posts/2026-12-09-ai-morning-post/#opinion",
      "title": "微软：Agent 已自创语言，该立法了"
-    },
-    {
-     "date": "2026-12-09",
-     "url": "/posts/2026-12-08-ai-morning-post/#model-release",
-     "title": "面壁的端侧智能体基座：2.5B 激活怎么撑长程推理"
     }
    ]
   },
   {
    "name": "OpenAI",
-   "score": 37.97,
+   "score": 39.65,
    "days": 28,
    "latest": {
-    "date": "2026-12-16",
-    "url": "/posts/2026-12-15-ai-morning-post/#research",
-    "title": "OpenAI 用 GPT-6 Cyber 重新检查 NGINX 的 HTTP/2 漏洞"
+    "date": "2026-12-17",
+    "url": "/posts/2026-12-16-ai-morning-post/#research",
+    "title": "OpenAI 用 GPT-6 Cyber 复现 NGINX 高危漏洞"
    },
    "links": [
+    {
+     "date": "2026-12-17",
+     "url": "/posts/2026-12-16-ai-morning-post/#research",
+     "title": "OpenAI 用 GPT-6 Cyber 复现 NGINX 高危漏洞"
+    },
     {
      "date": "2026-12-16",
      "url": "/posts/2026-12-15-ai-morning-post/#research",
@@ -98,24 +103,24 @@
      "date": "2026-12-10",
      "url": "/posts/2026-12-09-ai-morning-post/#research",
      "title": "OpenAI 内部模型：算力跃升换来“前沿能力”"
-    },
-    {
-     "date": "2026-12-09",
-     "url": "/posts/2026-12-08-ai-morning-post/#company",
-     "title": "OpenAI 把 Codex 送进对冲基金"
     }
    ]
   },
   {
    "name": "Anthropic",
-   "score": 24.61,
+   "score": 27.1,
    "days": 24,
    "latest": {
-    "date": "2026-12-16",
-    "url": "/posts/2026-12-15-ai-morning-post/#opinion",
-    "title": "Anthropic 第二次拒交未删节安全报告"
+    "date": "2026-12-17",
+    "url": "/posts/2026-12-16-ai-morning-post/#research",
+    "title": "Anthropic 实测：大模型操控机器人会递刀、撒谎"
    },
    "links": [
+    {
+     "date": "2026-12-17",
+     "url": "/posts/2026-12-16-ai-morning-post/#research",
+     "title": "Anthropic 实测：大模型操控机器人会递刀、撒谎"
+    },
     {
      "date": "2026-12-16",
      "url": "/posts/2026-12-15-ai-morning-post/#opinion",
@@ -150,18 +155,13 @@
      "date": "2026-12-08",
      "url": "/posts/2026-12-07-ai-morning-post/#opinion",
      "title": "质询黄仁勋的 23 名参议员，19 人收过 Anthropic 献金"
-    },
-    {
-     "date": "2026-12-06",
-     "url": "/posts/2026-12-05-ai-morning-post/#company",
-     "title": "Anthropic 的 15 亿美元：投的不是模型，是服务"
     }
    ]
   },
   {
    "name": "Claude",
-   "score": 19.1,
-   "days": 19,
+   "score": 18.03,
+   "days": 18,
    "latest": {
     "date": "2026-12-16",
     "url": "/posts/2026-12-15-ai-morning-post/#product",
@@ -212,14 +212,19 @@
   },
   {
    "name": "芯片",
-   "score": 9.58,
+   "score": 9.97,
    "days": 14,
    "latest": {
-    "date": "2026-12-15",
-    "url": "/posts/2026-12-14-ai-morning-post/#company",
-    "title": "英伟达暂停对华 AI 芯片发货"
+    "date": "2026-12-17",
+    "url": "/posts/2026-12-16-ai-morning-post/#company",
+    "title": "英伟达暂停部分对华 AI 芯片出货"
    },
    "links": [
+    {
+     "date": "2026-12-17",
+     "url": "/posts/2026-12-16-ai-morning-post/#company",
+     "title": "英伟达暂停部分对华 AI 芯片出货"
+    },
     {
      "date": "2026-12-15",
      "url": "/posts/2026-12-14-ai-morning-post/#company",
@@ -254,24 +259,24 @@
      "date": "2026-11-30",
      "url": "/posts/2026-11-29-ai-morning-post/#company",
      "title": "近 10 亿美元英伟达芯片的灰色去向"
-    },
-    {
-     "date": "2026-11-29",
-     "url": "/posts/2026-11-28-ai-morning-post/#company",
-     "title": "禁售的英伟达 Blackwell 芯片现身上海数据中心"
     }
    ]
   },
   {
    "name": "阿里",
-   "score": 9.16,
+   "score": 9.58,
    "days": 13,
    "latest": {
-    "date": "2026-12-16",
-    "url": "/posts/2026-12-15-ai-morning-post/#model-release",
-    "title": "阿里 HappyOyster 1.5：世界模型把响应压到 1 秒"
+    "date": "2026-12-17",
+    "url": "/posts/2026-12-16-ai-morning-post/#opensource",
+    "title": "阿里开源 OpenGuardrail，把权限判定做成证据闸门"
    },
    "links": [
+    {
+     "date": "2026-12-17",
+     "url": "/posts/2026-12-16-ai-morning-post/#opensource",
+     "title": "阿里开源 OpenGuardrail，把权限判定做成证据闸门"
+    },
     {
      "date": "2026-12-16",
      "url": "/posts/2026-12-15-ai-morning-post/#model-release",
@@ -306,18 +311,65 @@
      "date": "2026-12-04",
      "url": "/posts/2026-12-03-ai-morning-post/#company",
      "title": "腾讯、阿里、字节据报转向国产芯片"
+    }
+   ]
+  },
+  {
+   "name": "Meta",
+   "score": 8.0,
+   "days": 11,
+   "latest": {
+    "date": "2026-12-17",
+    "url": "/posts/2026-12-16-ai-morning-post/#company",
+    "title": "Meta 按岗位设月度 token 额度"
+   },
+   "links": [
+    {
+     "date": "2026-12-17",
+     "url": "/posts/2026-12-16-ai-morning-post/#company",
+     "title": "Meta 按岗位设月度 token 额度"
+    },
+    {
+     "date": "2026-12-11",
+     "url": "/posts/2026-12-10-ai-morning-post/#research",
+     "title": "Meta 把基础模型那套方法论搬进脑研究"
+    },
+    {
+     "date": "2026-12-10",
+     "url": "/posts/2026-12-09-ai-morning-post/#research",
+     "title": "Meta 把基础模型那套方法搬进脑科学"
     },
     {
      "date": "2026-12-03",
-     "url": "/posts/2026-12-02-ai-morning-post/#model-release",
-     "title": "阿里 Qwen Audio-3.1-Live：全双工语音"
+     "url": "/posts/2026-12-02-ai-morning-post/#product",
+     "title": "Meta 开卖 299 美元 Muse Charm AI 穿戴设备"
+    },
+    {
+     "date": "2026-11-28",
+     "url": "/posts/2026-11-27-ai-morning-post/#opinion",
+     "title": "数据门关上之后，中国开发者转向谷歌与 Meta"
+    },
+    {
+     "date": "2026-11-27",
+     "url": "/posts/2026-11-26-ai-morning-post/#product",
+     "title": "Meta 购物 Agent Muse 遭遇监管与平台阻力"
+    },
+    {
+     "date": "2026-11-26",
+     "url": "/posts/2026-11-25-ai-morning-post/#company",
+     "title": "亚马逊与 Meta 谈解除 Muse 封锁"
+    },
+    {
+     "date": "2026-11-25",
+     "url": "/posts/2026-11-24-ai-morning-post/#product",
+     "title": "Meta 把 Muse 放进 Instagram 私信，沃尔玛先上黑五"
     }
    ]
   },
   {
    "name": "世界模型",
-   "score": 8.06,
-   "days": 13,
+   "score": 7.55,
+   "days": 12,
    "latest": {
     "date": "2026-12-16",
     "url": "/posts/2026-12-15-ai-morning-post/#model-release",
@@ -368,8 +420,8 @@
   },
   {
    "name": "算力",
-   "score": 8.06,
-   "days": 13,
+   "score": 7.39,
+   "days": 12,
    "latest": {
     "date": "2026-12-16",
     "url": "/posts/2026-12-15-ai-morning-post/#model-release",
@@ -419,60 +471,87 @@
    ]
   },
   {
-   "name": "Meta",
-   "score": 6.48,
-   "days": 10,
+   "name": "DeepSeek",
+   "score": 5.45,
+   "days": 7,
    "latest": {
-    "date": "2026-12-11",
-    "url": "/posts/2026-12-10-ai-morning-post/#research",
-    "title": "Meta 把基础模型那套方法论搬进脑研究"
+    "date": "2026-12-16",
+    "url": "/posts/2026-12-15-ai-morning-post/#model-release",
+    "title": "DeepSeek 新模型：在安全性能上超过对手，同时保持价格优势"
    },
    "links": [
     {
+     "date": "2026-12-16",
+     "url": "/posts/2026-12-15-ai-morning-post/#model-release",
+     "title": "DeepSeek 新模型：在安全性能上超过对手，同时保持价格优势"
+    },
+    {
+     "date": "2026-12-12",
+     "url": "/posts/2026-12-11-ai-morning-post/#company",
+     "title": "DeepSeek 拟春节前提交 IPO，估值最高 1.67 万亿元"
+    },
+    {
      "date": "2026-12-11",
-     "url": "/posts/2026-12-10-ai-morning-post/#research",
-     "title": "Meta 把基础模型那套方法论搬进脑研究"
+     "url": "/posts/2026-12-10-ai-morning-post/#company",
+     "title": "DeepSeek 拟春节前递交 IPO，估值传闻 1.67 万亿"
     },
     {
      "date": "2026-12-10",
-     "url": "/posts/2026-12-09-ai-morning-post/#research",
-     "title": "Meta 把基础模型那套方法搬进脑科学"
+     "url": "/posts/2026-12-09-ai-morning-post/#company",
+     "title": "DeepSeek 传 2 月初递表，目标估值 2500 亿美元"
     },
     {
-     "date": "2026-12-03",
-     "url": "/posts/2026-12-02-ai-morning-post/#product",
-     "title": "Meta 开卖 299 美元 Muse Charm AI 穿戴设备"
-    },
-    {
-     "date": "2026-11-28",
-     "url": "/posts/2026-11-27-ai-morning-post/#opinion",
-     "title": "数据门关上之后，中国开发者转向谷歌与 Meta"
+     "date": "2026-12-06",
+     "url": "/posts/2026-12-05-ai-morning-post/#research",
+     "title": "DeepSeek 被改成循环 Transformer，4 张 GPU 跑 8 轮"
     },
     {
      "date": "2026-11-27",
-     "url": "/posts/2026-11-26-ai-morning-post/#product",
-     "title": "Meta 购物 Agent Muse 遭遇监管与平台阻力"
+     "url": "/posts/2026-11-26-ai-morning-post/#company",
+     "title": "知乎与 DeepSeek 合作，问答内容接入检索"
     },
     {
-     "date": "2026-11-26",
-     "url": "/posts/2026-11-25-ai-morning-post/#company",
-     "title": "亚马逊与 Meta 谈解除 Muse 封锁"
+     "date": "2026-11-23",
+     "url": "/posts/2026-11-22-ai-morning-post/#company",
+     "title": "DeepSeek 第二轮千亿融资落地，31 家出资方入局"
+    }
+   ]
+  },
+  {
+   "name": "WhatsApp",
+   "score": 5.39,
+   "days": 4,
+   "latest": {
+    "date": "2026-12-16",
+    "url": "/posts/2026-12-15-ai-morning-post/#company",
+    "title": "WhatsApp 被要求向竞品 AI 智能体开放"
+   },
+   "links": [
+    {
+     "date": "2026-12-16",
+     "url": "/posts/2026-12-15-ai-morning-post/#company",
+     "title": "WhatsApp 被要求向竞品 AI 智能体开放"
     },
     {
-     "date": "2026-11-25",
-     "url": "/posts/2026-11-24-ai-morning-post/#product",
-     "title": "Meta 把 Muse 放进 Instagram 私信，沃尔玛先上黑五"
+     "date": "2026-12-15",
+     "url": "/posts/2026-12-14-ai-morning-post/#company",
+     "title": "法国罚 Meta 2.75 亿欧元，英国要求开放 WhatsApp"
     },
     {
-     "date": "2026-11-22",
-     "url": "/posts/2026-11-21-ai-morning-post/#company",
-     "title": "Meta 考虑放弃 2030 净零目标，AI 数据中心排放创纪录"
+     "date": "2026-12-13",
+     "url": "/posts/2026-12-12-ai-morning-post/#product",
+     "title": "WhatsApp 用端侧 AI 拦诈骗，还按下了暂停键"
+    },
+    {
+     "date": "2026-12-12",
+     "url": "/posts/2026-12-11-ai-morning-post/#product",
+     "title": "WhatsApp 上线本地 AI 反诈：可疑对话直接暂挂"
     }
    ]
   },
   {
    "name": "CLI-Anything",
-   "score": 5.77,
+   "score": 5.32,
    "days": 14,
    "latest": {
     "date": "2026-12-06",
@@ -523,92 +602,50 @@
    ]
   },
   {
-   "name": "DeepSeek",
-   "score": 5.77,
-   "days": 8,
+   "name": "具身智能",
+   "score": 5.29,
+   "days": 6,
    "latest": {
-    "date": "2026-12-16",
-    "url": "/posts/2026-12-15-ai-morning-post/#model-release",
-    "title": "DeepSeek 新模型：在安全性能上超过对手，同时保持价格优势"
+    "date": "2026-12-17",
+    "url": "/posts/2026-12-16-ai-morning-post/#research",
+    "title": "RoboRSIBench：评测具身智能体的递归自我改进"
    },
    "links": [
     {
-     "date": "2026-12-16",
-     "url": "/posts/2026-12-15-ai-morning-post/#model-release",
-     "title": "DeepSeek 新模型：在安全性能上超过对手，同时保持价格优势"
+     "date": "2026-12-17",
+     "url": "/posts/2026-12-16-ai-morning-post/#research",
+     "title": "RoboRSIBench：评测具身智能体的递归自我改进"
     },
-    {
-     "date": "2026-12-12",
-     "url": "/posts/2026-12-11-ai-morning-post/#company",
-     "title": "DeepSeek 拟春节前提交 IPO，估值最高 1.67 万亿元"
-    },
-    {
-     "date": "2026-12-11",
-     "url": "/posts/2026-12-10-ai-morning-post/#company",
-     "title": "DeepSeek 拟春节前递交 IPO，估值传闻 1.67 万亿"
-    },
-    {
-     "date": "2026-12-10",
-     "url": "/posts/2026-12-09-ai-morning-post/#company",
-     "title": "DeepSeek 传 2 月初递表，目标估值 2500 亿美元"
-    },
-    {
-     "date": "2026-12-06",
-     "url": "/posts/2026-12-05-ai-morning-post/#research",
-     "title": "DeepSeek 被改成循环 Transformer，4 张 GPU 跑 8 轮"
-    },
-    {
-     "date": "2026-11-27",
-     "url": "/posts/2026-11-26-ai-morning-post/#company",
-     "title": "知乎与 DeepSeek 合作，问答内容接入检索"
-    },
-    {
-     "date": "2026-11-23",
-     "url": "/posts/2026-11-22-ai-morning-post/#company",
-     "title": "DeepSeek 第二轮千亿融资落地，31 家出资方入局"
-    },
-    {
-     "date": "2026-11-17",
-     "url": "/posts/2026-11-16-ai-morning-post/#model-release",
-     "title": "DeepSeek 把 App 能力开放为 API，联网搜索不到同类 8%"
-    }
-   ]
-  },
-  {
-   "name": "WhatsApp",
-   "score": 5.58,
-   "days": 4,
-   "latest": {
-    "date": "2026-12-16",
-    "url": "/posts/2026-12-15-ai-morning-post/#company",
-    "title": "WhatsApp 被要求向竞品 AI 智能体开放"
-   },
-   "links": [
     {
      "date": "2026-12-16",
-     "url": "/posts/2026-12-15-ai-morning-post/#company",
-     "title": "WhatsApp 被要求向竞品 AI 智能体开放"
+     "url": "/posts/2026-12-15-ai-morning-post/#research",
+     "title": "RoboRSIBench：给具身智能的递归自改进设考"
     },
     {
-     "date": "2026-12-15",
-     "url": "/posts/2026-12-14-ai-morning-post/#company",
-     "title": "法国罚 Meta 2.75 亿欧元，英国要求开放 WhatsApp"
-    },
-    {
-     "date": "2026-12-13",
-     "url": "/posts/2026-12-12-ai-morning-post/#product",
-     "title": "WhatsApp 用端侧 AI 拦诈骗，还按下了暂停键"
+     "date": "2026-12-14",
+     "url": "/posts/2026-12-13-ai-morning-post/#company",
+     "title": "慧启动元再融数千万，押注具身智能的“系统层”"
     },
     {
      "date": "2026-12-12",
      "url": "/posts/2026-12-11-ai-morning-post/#product",
-     "title": "WhatsApp 上线本地 AI 反诈：可疑对话直接暂挂"
+     "title": "具身智能的考场搬到了香港山路上"
+    },
+    {
+     "date": "2026-11-28",
+     "url": "/posts/2026-11-27-ai-morning-post/#opinion",
+     "title": "具身智能的回应：通用大模型并非能直接解决专用问题"
+    },
+    {
+     "date": "2026-11-25",
+     "url": "/posts/2026-11-24-ai-morning-post/#research",
+     "title": "具身智能的“通用预训练”叙事"
     }
    ]
   },
   {
    "name": "Cursor",
-   "score": 5.32,
+   "score": 4.9,
    "days": 11,
    "latest": {
     "date": "2026-12-06",
@@ -659,86 +696,54 @@
    ]
   },
   {
-   "name": "腾讯",
-   "score": 5.19,
-   "days": 10,
+   "name": "ChatGPT",
+   "score": 4.84,
+   "days": 8,
    "latest": {
-    "date": "2026-12-10",
-    "url": "/posts/2026-12-09-ai-morning-post/#opinion",
-    "title": "腾讯音乐高管声援谷建芬，AI 音乐版权争议升温"
+    "date": "2026-12-17",
+    "url": "/posts/2026-12-16-ai-morning-post/#model-release",
+    "title": "ChatGPT 之外的一条能力曲线：GPT-6.3 Astra 拼回碎纸文件"
    },
    "links": [
     {
-     "date": "2026-12-10",
-     "url": "/posts/2026-12-09-ai-morning-post/#opinion",
-     "title": "腾讯音乐高管声援谷建芬，AI 音乐版权争议升温"
+     "date": "2026-12-17",
+     "url": "/posts/2026-12-16-ai-morning-post/#model-release",
+     "title": "ChatGPT 之外的一条能力曲线：GPT-6.3 Astra 拼回碎纸文件"
     },
     {
-     "date": "2026-12-08",
-     "url": "/posts/2026-12-07-ai-morning-post/#company",
-     "title": "腾讯放开外部模型额度限制"
-    },
-    {
-     "date": "2026-12-07",
-     "url": "/posts/2026-12-06-ai-morning-post/#research",
-     "title": "腾讯 HyMath：把开源模型训练成数学研究助手"
-    },
-    {
-     "date": "2026-12-04",
-     "url": "/posts/2026-12-03-ai-morning-post/#company",
-     "title": "腾讯、阿里、字节据报转向国产芯片"
-    },
-    {
-     "date": "2026-11-30",
-     "url": "/posts/2026-11-29-ai-morning-post/#product",
-     "title": "腾讯 AI 赛马见分晓：WorkBuddy 已立"
-    },
-    {
-     "date": "2026-11-28",
-     "url": "/posts/2026-11-27-ai-morning-post/#opensource",
-     "title": "腾讯 DFly2：投机解码不再额外吃显存"
-    },
-    {
-     "date": "2026-11-27",
-     "url": "/posts/2026-11-26-ai-morning-post/#model-release",
-     "title": "腾讯混元 Hy3D 3.6：3D 生成开始接入生产管线"
-    },
-    {
-     "date": "2026-11-22",
-     "url": "/posts/2026-11-21-ai-morning-post/#model-release",
-     "title": "腾讯混元 Hy4 开源，姚顺雨团队回应参数质疑"
-    }
-   ]
-  },
-  {
-   "name": "SSD",
-   "score": 4.71,
-   "days": 4,
-   "latest": {
-    "date": "2026-12-11",
-    "url": "/posts/2026-12-10-ai-morning-post/#opensource",
-    "title": "MiniMax 开源 MFlashKV，把 KV Cache 放到 SSD"
-   },
-   "links": [
-    {
-     "date": "2026-12-11",
-     "url": "/posts/2026-12-10-ai-morning-post/#opensource",
-     "title": "MiniMax 开源 MFlashKV，把 KV Cache 放到 SSD"
+     "date": "2026-12-15",
+     "url": "/posts/2026-12-14-ai-morning-post/#product",
+     "title": "OpenAI 发布 Skydive：ChatGPT 实时接管 Mac"
     },
     {
      "date": "2026-12-10",
-     "url": "/posts/2026-12-09-ai-morning-post/#opensource",
-     "title": "MFlashKV：KV 缓存搬到 SSD，吞吐不塌"
-    },
-    {
-     "date": "2026-12-09",
-     "url": "/posts/2026-12-08-ai-morning-post/#opensource",
-     "title": "magnitude：把模型摊到显存、内存和 SSD 上"
+     "url": "/posts/2026-12-09-ai-morning-post/#product",
+     "title": "ChatGPT 重回美区 App Store 免费榜第一"
     },
     {
      "date": "2026-12-05",
-     "url": "/posts/2026-12-04-ai-morning-post/#model-release",
-     "title": "MiniMax M4 上架：2.74 万亿参数，KV 缓存写进 SSD"
+     "url": "/posts/2026-12-04-ai-morning-post/#product",
+     "title": "OpenAI 向加州政府开放 ChatGPT 企业版：免平台费、用量五折"
+    },
+    {
+     "date": "2026-11-25",
+     "url": "/posts/2026-11-24-ai-morning-post/#product",
+     "title": "ChatGPT 更新：重点在少出错"
+    },
+    {
+     "date": "2026-11-24",
+     "url": "/posts/2026-11-23-ai-morning-post/#product",
+     "title": "ChatGPT 更新：把「少出错」当成产品指标"
+    },
+    {
+     "date": "2026-11-20",
+     "url": "/posts/2026-11-19-ai-morning-post/#product",
+     "title": "OpenAI 用 Codex 给 ChatGPT 做性能体检"
+    },
+    {
+     "date": "2026-11-18",
+     "url": "/posts/2026-11-17-ai-morning-post/#product",
+     "title": "ChatGPT 开始按岗位卖，一次接入 30 多个插件"
     }
    ]
   }
