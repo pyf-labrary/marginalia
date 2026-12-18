@@ -100,42 +100,73 @@ layout: default
   </section>
   {% endif %}
 
+  {%- comment -%}
+    首页混排：报告（不含晨报）、视频、应用、Showcase、游戏按发布日期倒序。
+    各来源的 date 类型不一（Time / Date / 字符串），不能直接 sort，
+    先拼成「日期|类型|下标」的字符串排序，再按下标取回原对象。
+  {%- endcomment -%}
+  {%- capture feed_keys -%}
+    {%- for p in site.posts -%}{%- unless p.tags contains 'ai-hot' -%}{{ p.date | date: "%Y%m%d%H%M" }}|post|{{ forloop.index0 }};{%- endunless -%}{%- endfor -%}
+    {%- for v in site.videos -%}{%- if v.date -%}{{ v.date | date: "%Y%m%d%H%M" }}|video|{{ forloop.index0 }};{%- endif -%}{%- endfor -%}
+    {%- for g in site.games -%}{%- if g.date -%}{{ g.date | date: "%Y%m%d%H%M" }}|game|{{ forloop.index0 }};{%- endif -%}{%- endfor -%}
+    {%- for x in site.data.apps -%}{%- if x.date -%}{{ x.date | date: "%Y%m%d%H%M" }}|app|{{ forloop.index0 }};{%- endif -%}{%- endfor -%}
+    {%- for x in site.data.showcases -%}{%- if x.date -%}{{ x.date | date: "%Y%m%d%H%M" }}|showcase|{{ forloop.index0 }};{%- endif -%}{%- endfor -%}
+  {%- endcapture -%}
+  {%- assign feed = feed_keys | strip | split: ";" | sort | reverse -%}
+
   <section class="post-list-section" id="notes">
-    <h2 class="section-title">最近的批注 · Recent Notes</h2>
-    {% if note_count == 0 %}
-      <p class="empty-state">还没有文章。<code>_posts/</code> 目录里丢一个 <code>YYYY-MM-DD-slug.md</code> 就出现了。</p>
-    {% else %}
+    <h2 class="section-title">最近更新 · Latest</h2>
     <ol class="posts" role="list">
-      {% for post in site.posts %}
-      {% unless post.tags contains 'ai-hot' %}
-      <li class="post-item reveal">
+      {%- for key in feed limit: 40 -%}
+      {%- assign parts = key | split: "|" -%}
+      {%- assign kind = parts[1] -%}
+      {%- assign i = parts[2] | plus: 0 -%}
+      {%- assign ext = false -%}{%- assign tags = nil -%}{%- assign label_tag = nil -%}
+      {%- case kind -%}
+        {%- when "post" -%}{%- assign it = site.posts[i] -%}{%- assign label = "报告" -%}
+          {%- assign href = it.url | relative_url -%}{%- assign thumb = it.cover -%}{%- assign tags = it.tags -%}
+          {%- capture blurb -%}{{ it.excerpt | strip_html | strip_newlines }}{%- endcapture -%}
+        {%- when "video" -%}{%- assign it = site.videos[i] -%}{%- assign label = "视频" -%}
+          {%- assign href = it.url | relative_url -%}{%- assign thumb = it.poster -%}{%- assign blurb = it.description -%}
+        {%- when "game" -%}{%- assign it = site.games[i] -%}{%- assign label = "游戏" -%}
+          {%- assign href = it.play_url | relative_url -%}{%- assign thumb = it.cover -%}{%- assign blurb = it.description -%}{%- assign label_tag = it.category -%}
+        {%- when "app" -%}{%- assign it = site.data.apps[i] -%}{%- assign label = "应用" -%}
+          {%- assign href = it.url -%}{%- unless it.external -%}{%- assign href = it.url | relative_url -%}{%- endunless -%}
+          {%- assign ext = it.external -%}{%- assign thumb = it.image -%}{%- assign blurb = it.description -%}
+        {%- when "showcase" -%}{%- assign it = site.data.showcases[i] -%}{%- assign label = "Showcase" -%}
+          {%- assign href = it.url -%}{%- unless it.external -%}{%- assign href = it.url | relative_url -%}{%- endunless -%}
+          {%- assign ext = it.external -%}{%- assign thumb = it.image -%}{%- assign blurb = it.description -%}
+      {%- endcase -%}
+      <li class="post-item reveal" data-kind="{{ kind }}">
         <aside class="margin-note">
-          <time datetime="{{ post.date | date_to_xmlschema }}">
-            <span class="m-y">{{ post.date | date: '%Y' }}</span>
-            <span class="m-md">{{ post.date | date: '%m · %d' }}</span>
+          <time datetime="{{ it.date | date_to_xmlschema }}">
+            <span class="m-y">{{ it.date | date: '%Y' }}</span>
+            <span class="m-md">{{ it.date | date: '%m · %d' }}</span>
           </time>
-          {% if post.tags and post.tags.size > 0 %}
+          <span class="kind-tag kind-tag--{{ kind }}">{{ label }}</span>
+          {%- if tags and tags.size > 0 %}
           <ul class="tags" role="list">
-            {% for t in post.tags %}<li><a href="{{ '/archive/' | relative_url }}?tag={{ t | uri_escape }}">#{{ t }}</a></li>{% endfor %}
+            {% for t in tags %}<li><a href="{{ '/archive/' | relative_url }}?tag={{ t | uri_escape }}">#{{ t }}</a></li>{% endfor %}
           </ul>
-          {% endif %}
+          {%- elsif label_tag %}
+          <ul class="tags" role="list"><li>{{ label_tag }}</li></ul>
+          {%- endif %}
         </aside>
-        <article class="post-summary{% if post.cover %} has-cover{% endif %}">
+        <article class="post-summary{% if thumb %} has-cover{% endif %}">
           <div class="post-summary-text">
-            <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-            {% if post.excerpt %}<p class="excerpt">{{ post.excerpt | strip_html | strip_newlines | truncate: 200 }}</p>{% endif %}
+            <h3><a href="{{ href }}"{% if ext %} target="_blank" rel="noopener"{% endif %}>{{ it.title }}</a></h3>
+            {% if blurb and blurb != "" %}<p class="excerpt">{{ blurb | strip_html | strip_newlines | truncate: 200 }}</p>{% endif %}
           </div>
-          {% if post.cover %}
-          <a class="post-thumb" href="{{ post.url | relative_url }}" aria-hidden="true" tabindex="-1">
-            <img src="{{ post.cover | relative_url }}" alt="" loading="lazy">
+          {% if thumb %}
+          <a class="post-thumb" href="{{ href }}"{% if ext %} target="_blank" rel="noopener"{% endif %} aria-hidden="true" tabindex="-1">
+            <img src="{{ thumb | relative_url }}" alt="" loading="lazy">
           </a>
           {% endif %}
         </article>
       </li>
-      {% endunless %}
-      {% endfor %}
+      {%- endfor -%}
     </ol>
-    {% endif %}
+    <p class="feed-more"><a href="{{ '/archive/' | relative_url }}">全部内容见索引 →</a></p>
   </section>
 
   <section class="home-coda reveal">

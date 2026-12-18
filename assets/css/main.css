@@ -340,6 +340,13 @@ li > ul, li > ol { margin-top: .35em; margin-bottom: .35em; }
 }
 .margin-note .tags li { font-size: .72rem; letter-spacing: .03em; }
 
+.margin-note .kind-tag {
+  display: inline-block; margin-top: .55em; padding: .05em .55em;
+  font-size: .7rem; letter-spacing: .08em; color: var(--accent);
+  border: 1px solid currentColor; border-radius: 2px; opacity: .85;
+}
+.margin-note .kind-tag--post { color: var(--ink-soft); }
+.feed-more { margin: 1.2rem 0 0; text-align: right; font-size: .9rem; }
 .post-summary h3 {
   margin: 0 0 .4em;
   font-size: 1.35rem;
@@ -900,6 +907,7 @@ li > ul, li > ol { margin-top: .35em; margin-bottom: .35em; }
   }
   .margin-note { text-align: left; padding-top: 0; display: flex; align-items: center; gap: .9em; flex-wrap: wrap; }
   .margin-note::after { display: none; }
+  .margin-note .kind-tag { margin-top: 0; }
   .margin-note time { display: inline; }
   .margin-note .m-y, .margin-note .m-md { display: inline; }
   .margin-note .m-y::after { content: " · "; color: var(--rule); }

@@ -1,5 +1,13 @@
 # Showcase 索引数据 —— 供首页卡片 / 搜索 / 归档页使用。
 # showcases.md 仍是人读的详细介绍页；这里是机器可读的目录。
+- slug: guanshen
+  image: /assets/img/site/covers/guanshen.jpg
+  title: 观身 · 不净观人体图谱
+  url: https://ftp.ssbx.site/showcases/guanshen/
+  external: true
+  date: 2026-12-18
+  tags: [不净观, 佛法, 观修, 三维, 人体解剖, WebGL]
+  description: 浏览器里的三维人体，给修不净观用。12 个解剖图层、男女两套人体，表里对照拖动金线由皮肤看到骨架；按三十二身分逐项观修，每项三段提示；另有剖切、心跳呼吸蠕动和八个组织放大模型。模型来自 Z-Anatomy 与 HuBMAP，未经临床审校。外链托管，跳转打开。
 - slug: color-theory
   image: /assets/img/site/covers/color-theory.jpg
   title: 颜色为什么土，为什么高级 · 22 页色彩入门
