@@ -133,29 +133,33 @@ permalink: /games/
     letter-spacing: 0.32em;
     text-transform: uppercase;
     color: #b8615c;
-    margin: 0 0 1rem;
+    margin: 0 0 0.6rem;
   }
+  /* 标题和导语并排，导语底边对齐标题 */
+  .games-head { display: flex; align-items: flex-end; gap: 2.6rem; margin: 0 0 1.1rem; }
   .games-title {
     font-size: clamp(3rem, 8vw, 5.5rem);
     line-height: 0.95;
     letter-spacing: -0.02em;
-    margin: 0 0 1.2rem;
+    margin: 0;
     color: #f5efe1;
     font-weight: 700;
+    flex: none;
   }
   .games-lede {
-    max-width: 640px;
-    font-size: 1.05rem;
-    line-height: 1.7;
+    max-width: 540px;
+    font-size: 0.98rem;
+    line-height: 1.6;
     color: #b8b1a3;
-    margin: 0 0 4rem;
+    margin: 0;
+    padding-bottom: 0.55rem;
     font-style: italic;
   }
   .games-rule {
     width: 60px;
     height: 3px;
     background: #8b2e2a;
-    margin: 0 0 4rem;
+    margin: 0 0 2.4rem;
     border: 0;
   }
 
@@ -322,6 +326,8 @@ permalink: /games/
   .games-inner .mg-filter-empty { color: #8a7f73; }
 
   @media (max-width: 800px) {
+    .games-head { flex-direction: column; align-items: flex-start; gap: 0.8rem; }
+    .games-lede { padding-bottom: 0; }
     .games-shell { padding: 3rem 0 4rem; }
     .games-inner { padding: 0 1.2rem; }
     .games-grid { gap: 1.5rem; }
@@ -337,11 +343,13 @@ permalink: /games/
   <canvas id="games-fx" aria-hidden="true"></canvas>
   <div class="games-inner">
     <p class="games-eyebrow">¶ The Arcade Wing</p>
-    <h1 class="games-title">Games</h1>
+    <div class="games-head">
+      <h1 class="games-title">Games</h1>
+      <p class="games-lede">
+        用 AI 协作写出来的可玩 HTML 小品。每一个都是单文件即开即玩——没有安装、没有账号、没有广告。把封面看成一张展厅里的海报，点进去就是开始。
+      </p>
+    </div>
     <hr class="games-rule">
-    <p class="games-lede">
-      用 AI 协作写出来的可玩 HTML 小品。每一个都是单文件即开即玩——没有安装、没有账号、没有广告。把封面看成一张展厅里的海报，点进去就是开始。
-    </p>
 
     {% assign games = site.games | sort: "date" | reverse %}
     {% if games.size == 0 %}
