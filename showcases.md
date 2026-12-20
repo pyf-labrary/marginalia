@@ -8,10 +8,25 @@ wide: true
 
 带版式的多页作品集。每一份都是独立的 HTML deck，不走博客模板。配图均为 deck 实际页面截图。
 
-<section data-filter data-filter-all="全部" data-filter-order="佛法 · 观修,影视 · 导演,Agent · 治理,Claude · LLM,佛经 · 短剧,国学 · 经典,设计 · 色彩,游戏设计">
+<section data-filter data-filter-all="全部" data-filter-order="音乐 · 赏析,佛法 · 观修,影视 · 导演,Agent · 治理,Claude · LLM,佛经 · 短剧,国学 · 经典,设计 · 色彩,游戏设计">
 <div class="mg-filter-bar" data-filter-chips></div>
 
 <ul class="cover-list" role="list">
+
+<li class="cover-row" data-cats="音乐 · 赏析">
+<a class="cover-media" href="https://ftp.ssbx.site/showcases/xixing-music/"><img src="/assets/img/site/covers/xixing-music.jpg" alt="《西行五万里》互动音乐台，十二条彩色演奏轨中小提琴正领奏" width="960" height="540" fetchpriority="high"></a>
+<div class="cover-body" markdown="1">
+## 西行五万里 · 互动音乐台
+
+GPT 6.3 Astra 做的音乐台。
+
+→ [打开音乐台](https://ftp.ssbx.site/showcases/xixing-music/)
+
+*上线时间：2026-12-20。*
+
+<div class="mg-card-react" data-mg-react data-mode="compact" data-slug="showcase:xixing-music" data-title="西行五万里 · 互动音乐台" data-url="https://ftp.ssbx.site/showcases/xixing-music/"></div>
+</div>
+</li>
 
 <li class="cover-row" data-cats="佛法 · 观修">
 <a class="cover-media" href="https://ftp.ssbx.site/showcases/guanshen/"><img src="/assets/img/site/covers/guanshen.jpg" alt="观身图谱截图：表里对照模式，人体左半是皮肤，右半露出颅骨、胸廓和臂骨，中间一条金色分界线可拖动" loading="lazy"></a>

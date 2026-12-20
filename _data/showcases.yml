@@ -1,5 +1,13 @@
 # Showcase 索引数据 —— 供首页卡片 / 搜索 / 归档页使用。
 # showcases.md 仍是人读的详细介绍页；这里是机器可读的目录。
+- slug: xixing-music
+  image: /assets/img/site/covers/xixing-music.jpg
+  title: 西行五万里 · 互动音乐台
+  url: https://ftp.ssbx.site/showcases/xixing-music/
+  external: true
+  date: 2026-12-20
+  tags: [西行五万里, 音乐, 互动音乐台, GPT 6.3 Astra]
+  description: GPT 6.3 Astra 做的音乐台。
 - slug: guanshen
   image: /assets/img/site/covers/guanshen.jpg
   title: 观身 · 不净观人体图谱
