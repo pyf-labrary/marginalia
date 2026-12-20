@@ -22,7 +22,7 @@ permalink: /search.json
     "title": {{ v.title | jsonify }},
     "url": {{ v.url | relative_url | jsonify }},
     "date": {{ v.date | date: '%Y-%m-%d' | jsonify }},
-    "tags": ["视频", "AI 周报"],
+    "tags": {% if v.search_tags %}{{ v.search_tags | jsonify }}{% else %}["视频", "AI 周报"]{% endif %},
     "desc": {{ v.lede | default: v.description | strip_html | strip_newlines | truncate: 200 | jsonify }},
     "body": {{ v.description | strip_html | strip_newlines | truncate: 800 | jsonify }}
   },
