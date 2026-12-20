@@ -1,17 +1,22 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "window_days": 30,
  "topics": [
   {
    "name": "Agent",
-   "score": 72.32,
+   "score": 71.32,
    "days": 26,
    "latest": {
-    "date": "2026-12-19",
-    "url": "/posts/2026-12-18-ai-morning-post/#model-release",
-    "title": "Perplexity 开源 Hydra 1 Flash，研究 Agent 可组队"
+    "date": "2026-12-20",
+    "url": "/posts/2026-12-19-ai-morning-post/#research",
+    "title": "多智能体系统也会「官僚化」"
    },
    "links": [
+    {
+     "date": "2026-12-20",
+     "url": "/posts/2026-12-19-ai-morning-post/#research",
+     "title": "多智能体系统也会「官僚化」"
+    },
     {
      "date": "2026-12-19",
      "url": "/posts/2026-12-18-ai-morning-post/#model-release",
@@ -46,24 +51,24 @@
      "date": "2026-12-13",
      "url": "/posts/2026-12-12-ai-morning-post/#product",
      "title": "WPS Comate：To B 智能体的难点不在模型"
-    },
-    {
-     "date": "2026-12-12",
-     "url": "/posts/2026-12-11-ai-morning-post/#product",
-     "title": "WhatsApp 清退 Agent，Instinct 抢先推独立 App"
     }
    ]
   },
   {
    "name": "OpenAI",
-   "score": 41.03,
+   "score": 40.84,
    "days": 28,
    "latest": {
-    "date": "2026-12-19",
-    "url": "/posts/2026-12-18-ai-morning-post/#model-release",
-    "title": "OpenAI 把“边看边说”做进 GPT-Live-1.2"
+    "date": "2026-12-20",
+    "url": "/posts/2026-12-19-ai-morning-post/#model-release",
+    "title": "OpenAI 上线 GPT-Live-1.2：ChatGPT 实时看视频"
    },
    "links": [
+    {
+     "date": "2026-12-20",
+     "url": "/posts/2026-12-19-ai-morning-post/#model-release",
+     "title": "OpenAI 上线 GPT-Live-1.2：ChatGPT 实时看视频"
+    },
     {
      "date": "2026-12-19",
      "url": "/posts/2026-12-18-ai-morning-post/#model-release",
@@ -98,24 +103,24 @@
      "date": "2026-12-13",
      "url": "/posts/2026-12-12-ai-morning-post/#research",
      "title": "OpenAI 数学预印本：声称证明 abc 与 Schanuel 猜想"
-    },
-    {
-     "date": "2026-12-12",
-     "url": "/posts/2026-12-11-ai-morning-post/#company",
-     "title": "OpenAI 被曝解散数学团队"
     }
    ]
   },
   {
    "name": "Anthropic",
-   "score": 31.74,
+   "score": 33.9,
    "days": 24,
    "latest": {
-    "date": "2026-12-19",
-    "url": "/posts/2026-12-18-ai-morning-post/#company",
-    "title": "Anthropic 砸 1 亿美元，请科学家验证 Claude 的猜想"
+    "date": "2026-12-20",
+    "url": "/posts/2026-12-19-ai-morning-post/#company",
+    "title": "Anthropic 禁止用 Claude 做预训练研究，社区喊「DeClaude」"
    },
    "links": [
+    {
+     "date": "2026-12-20",
+     "url": "/posts/2026-12-19-ai-morning-post/#company",
+     "title": "Anthropic 禁止用 Claude 做预训练研究，社区喊「DeClaude」"
+    },
     {
      "date": "2026-12-19",
      "url": "/posts/2026-12-18-ai-morning-post/#company",
@@ -150,24 +155,24 @@
      "date": "2026-12-11",
      "url": "/posts/2026-12-10-ai-morning-post/#company",
      "title": "英伟达勒紧裤腰带，Anthropic 专属数据中心停工"
-    },
-    {
-     "date": "2026-12-10",
-     "url": "/posts/2026-12-09-ai-morning-post/#research",
-     "title": "Anthropic 未发布模型在训练前就“预判”更新"
     }
    ]
   },
   {
    "name": "Claude",
-   "score": 18.94,
+   "score": 19.87,
    "days": 19,
    "latest": {
-    "date": "2026-12-19",
-    "url": "/posts/2026-12-18-ai-morning-post/#company",
-    "title": "Anthropic 砸 1 亿美元，请科学家验证 Claude 的猜想"
+    "date": "2026-12-20",
+    "url": "/posts/2026-12-19-ai-morning-post/#company",
+    "title": "Anthropic 禁止用 Claude 做预训练研究，社区喊「DeClaude」"
    },
    "links": [
+    {
+     "date": "2026-12-20",
+     "url": "/posts/2026-12-19-ai-morning-post/#company",
+     "title": "Anthropic 禁止用 Claude 做预训练研究，社区喊「DeClaude」"
+    },
     {
      "date": "2026-12-19",
      "url": "/posts/2026-12-18-ai-morning-post/#company",
@@ -202,24 +207,24 @@
      "date": "2026-12-10",
      "url": "/posts/2026-12-09-ai-morning-post/#product",
      "title": "谷歌放出 Gemini Minis，还把 OpenAI、Claude 变插件"
-    },
-    {
-     "date": "2026-12-09",
-     "url": "/posts/2026-12-08-ai-morning-post/#opinion",
-     "title": "Anthropic 禁止用 Claude 做密码学分析"
     }
    ]
   },
   {
    "name": "芯片",
-   "score": 11.71,
+   "score": 13.03,
    "days": 15,
    "latest": {
-    "date": "2026-12-19",
-    "url": "/posts/2026-12-18-ai-morning-post/#opinion",
-    "title": "美方拟强制芯片具备远程熔断能力"
+    "date": "2026-12-20",
+    "url": "/posts/2026-12-19-ai-morning-post/#product",
+    "title": "地平线舱驾融合芯片与整车智能体上车，首搭风云 T9L"
    },
    "links": [
+    {
+     "date": "2026-12-20",
+     "url": "/posts/2026-12-19-ai-morning-post/#product",
+     "title": "地平线舱驾融合芯片与整车智能体上车，首搭风云 T9L"
+    },
     {
      "date": "2026-12-19",
      "url": "/posts/2026-12-18-ai-morning-post/#opinion",
@@ -254,18 +259,65 @@
      "date": "2026-12-04",
      "url": "/posts/2026-12-03-ai-morning-post/#model-release",
      "title": "MiniMax M4：参数冲到 2.74 万亿，部署回到国产芯片"
+    }
+   ]
+  },
+  {
+   "name": "Meta",
+   "score": 9.26,
+   "days": 12,
+   "latest": {
+    "date": "2026-12-20",
+    "url": "/posts/2026-12-19-ai-morning-post/#model-release",
+    "title": "Meta 发布 Muse 实时语音，每分钟 0.02 美元"
+   },
+   "links": [
+    {
+     "date": "2026-12-20",
+     "url": "/posts/2026-12-19-ai-morning-post/#model-release",
+     "title": "Meta 发布 Muse 实时语音，每分钟 0.02 美元"
+    },
+    {
+     "date": "2026-12-19",
+     "url": "/posts/2026-12-18-ai-morning-post/#model-release",
+     "title": "Meta 开放 Muse 语音模型，想做 App 的语音层"
+    },
+    {
+     "date": "2026-12-17",
+     "url": "/posts/2026-12-16-ai-morning-post/#company",
+     "title": "Meta 按岗位设月度 token 额度"
+    },
+    {
+     "date": "2026-12-11",
+     "url": "/posts/2026-12-10-ai-morning-post/#research",
+     "title": "Meta 把基础模型那套方法论搬进脑研究"
+    },
+    {
+     "date": "2026-12-10",
+     "url": "/posts/2026-12-09-ai-morning-post/#research",
+     "title": "Meta 把基础模型那套方法搬进脑科学"
     },
     {
      "date": "2026-12-03",
-     "url": "/posts/2026-12-02-ai-morning-post/#company",
-     "title": "SpaceX 要把 190 亿美元的芯片送进轨道"
+     "url": "/posts/2026-12-02-ai-morning-post/#product",
+     "title": "Meta 开卖 299 美元 Muse Charm AI 穿戴设备"
+    },
+    {
+     "date": "2026-11-28",
+     "url": "/posts/2026-11-27-ai-morning-post/#opinion",
+     "title": "数据门关上之后，中国开发者转向谷歌与 Meta"
+    },
+    {
+     "date": "2026-11-27",
+     "url": "/posts/2026-11-26-ai-morning-post/#product",
+     "title": "Meta 购物 Agent Muse 遭遇监管与平台阻力"
     }
    ]
   },
   {
    "name": "阿里",
-   "score": 8.45,
-   "days": 11,
+   "score": 7.97,
+   "days": 10,
    "latest": {
     "date": "2026-12-17",
     "url": "/posts/2026-12-16-ai-morning-post/#opensource",
@@ -316,8 +368,8 @@
   },
   {
    "name": "算力",
-   "score": 8.26,
-   "days": 13,
+   "score": 7.61,
+   "days": 12,
    "latest": {
     "date": "2026-12-19",
     "url": "/posts/2026-12-18-ai-morning-post/#company",
@@ -367,61 +419,61 @@
    ]
   },
   {
-   "name": "Meta",
-   "score": 7.9,
-   "days": 12,
+   "name": "ChatGPT",
+   "score": 6.9,
+   "days": 8,
    "latest": {
-    "date": "2026-12-19",
-    "url": "/posts/2026-12-18-ai-morning-post/#model-release",
-    "title": "Meta 开放 Muse 语音模型，想做 App 的语音层"
+    "date": "2026-12-20",
+    "url": "/posts/2026-12-19-ai-morning-post/#model-release",
+    "title": "OpenAI 上线 GPT-Live-1.2：ChatGPT 实时看视频"
    },
    "links": [
     {
+     "date": "2026-12-20",
+     "url": "/posts/2026-12-19-ai-morning-post/#model-release",
+     "title": "OpenAI 上线 GPT-Live-1.2：ChatGPT 实时看视频"
+    },
+    {
      "date": "2026-12-19",
-     "url": "/posts/2026-12-18-ai-morning-post/#model-release",
-     "title": "Meta 开放 Muse 语音模型，想做 App 的语音层"
+     "url": "/posts/2026-12-18-ai-morning-post/#product",
+     "title": "ChatGPT 的回复正在变成界面"
     },
     {
      "date": "2026-12-17",
-     "url": "/posts/2026-12-16-ai-morning-post/#company",
-     "title": "Meta 按岗位设月度 token 额度"
+     "url": "/posts/2026-12-16-ai-morning-post/#model-release",
+     "title": "ChatGPT 之外的一条能力曲线：GPT-6.3 Astra 拼回碎纸文件"
     },
     {
-     "date": "2026-12-11",
-     "url": "/posts/2026-12-10-ai-morning-post/#research",
-     "title": "Meta 把基础模型那套方法论搬进脑研究"
+     "date": "2026-12-15",
+     "url": "/posts/2026-12-14-ai-morning-post/#product",
+     "title": "OpenAI 发布 Skydive：ChatGPT 实时接管 Mac"
     },
     {
      "date": "2026-12-10",
-     "url": "/posts/2026-12-09-ai-morning-post/#research",
-     "title": "Meta 把基础模型那套方法搬进脑科学"
+     "url": "/posts/2026-12-09-ai-morning-post/#product",
+     "title": "ChatGPT 重回美区 App Store 免费榜第一"
     },
     {
-     "date": "2026-12-03",
-     "url": "/posts/2026-12-02-ai-morning-post/#product",
-     "title": "Meta 开卖 299 美元 Muse Charm AI 穿戴设备"
+     "date": "2026-12-05",
+     "url": "/posts/2026-12-04-ai-morning-post/#product",
+     "title": "OpenAI 向加州政府开放 ChatGPT 企业版：免平台费、用量五折"
     },
     {
-     "date": "2026-11-28",
-     "url": "/posts/2026-11-27-ai-morning-post/#opinion",
-     "title": "数据门关上之后，中国开发者转向谷歌与 Meta"
+     "date": "2026-11-25",
+     "url": "/posts/2026-11-24-ai-morning-post/#product",
+     "title": "ChatGPT 更新：重点在少出错"
     },
     {
-     "date": "2026-11-27",
-     "url": "/posts/2026-11-26-ai-morning-post/#product",
-     "title": "Meta 购物 Agent Muse 遭遇监管与平台阻力"
-    },
-    {
-     "date": "2026-11-26",
-     "url": "/posts/2026-11-25-ai-morning-post/#company",
-     "title": "亚马逊与 Meta 谈解除 Muse 封锁"
+     "date": "2026-11-24",
+     "url": "/posts/2026-11-23-ai-morning-post/#product",
+     "title": "ChatGPT 更新：把「少出错」当成产品指标"
     }
    ]
   },
   {
    "name": "世界模型",
-   "score": 6.65,
-   "days": 11,
+   "score": 6.19,
+   "days": 10,
    "latest": {
     "date": "2026-12-16",
     "url": "/posts/2026-12-15-ai-morning-post/#model-release",
@@ -472,8 +524,8 @@
   },
   {
    "name": "Codex",
-   "score": 6.45,
-   "days": 7,
+   "score": 6.1,
+   "days": 6,
    "latest": {
     "date": "2026-12-19",
     "url": "/posts/2026-12-18-ai-morning-post/#research",
@@ -509,69 +561,64 @@
      "date": "2026-12-09",
      "url": "/posts/2026-12-08-ai-morning-post/#company",
      "title": "OpenAI 把 Codex 送进对冲基金"
-    },
-    {
-     "date": "2026-11-20",
-     "url": "/posts/2026-11-19-ai-morning-post/#product",
-     "title": "Codex 从写代码延伸到审代码"
     }
    ]
   },
   {
-   "name": "ChatGPT",
-   "score": 6.26,
-   "days": 8,
+   "name": "DeepMind",
+   "score": 6.0,
+   "days": 9,
    "latest": {
-    "date": "2026-12-19",
-    "url": "/posts/2026-12-18-ai-morning-post/#product",
-    "title": "ChatGPT 的回复正在变成界面"
+    "date": "2026-12-20",
+    "url": "/posts/2026-12-19-ai-morning-post/#model-release",
+    "title": "DeepMind 开源生物医学嵌入模型 EmbeddingGemma"
    },
    "links": [
     {
+     "date": "2026-12-20",
+     "url": "/posts/2026-12-19-ai-morning-post/#model-release",
+     "title": "DeepMind 开源生物医学嵌入模型 EmbeddingGemma"
+    },
+    {
      "date": "2026-12-19",
-     "url": "/posts/2026-12-18-ai-morning-post/#product",
-     "title": "ChatGPT 的回复正在变成界面"
+     "url": "/posts/2026-12-18-ai-morning-post/#model-release",
+     "title": "DeepMind 开源生物医学嵌入模型，统一多模态空间"
     },
     {
-     "date": "2026-12-17",
-     "url": "/posts/2026-12-16-ai-morning-post/#model-release",
-     "title": "ChatGPT 之外的一条能力曲线：GPT-6.3 Astra 拼回碎纸文件"
+     "date": "2026-12-18",
+     "url": "/posts/2026-12-17-ai-morning-post/#research",
+     "title": "DeepMind 开源生物基础模型，训练覆盖 5.64 亿细胞状态"
     },
     {
-     "date": "2026-12-15",
-     "url": "/posts/2026-12-14-ai-morning-post/#product",
-     "title": "OpenAI 发布 Skydive：ChatGPT 实时接管 Mac"
+     "date": "2026-12-12",
+     "url": "/posts/2026-12-11-ai-morning-post/#research",
+     "title": "DeepMind 用 AI 在毫秒级缓解电网拥堵"
     },
     {
-     "date": "2026-12-10",
-     "url": "/posts/2026-12-09-ai-morning-post/#product",
-     "title": "ChatGPT 重回美区 App Store 免费榜第一"
+     "date": "2026-12-03",
+     "url": "/posts/2026-12-02-ai-morning-post/#opinion",
+     "title": "Gemini 4 如何让 DeepMind 重回前沿"
     },
     {
-     "date": "2026-12-05",
-     "url": "/posts/2026-12-04-ai-morning-post/#product",
-     "title": "OpenAI 向加州政府开放 ChatGPT 企业版：免平台费、用量五折"
+     "date": "2026-11-29",
+     "url": "/posts/2026-11-28-ai-morning-post/#research",
+     "title": "DeepMind 的“人类首次考试”暴露的是可靠性"
+    },
+    {
+     "date": "2026-11-26",
+     "url": "/posts/2026-11-25-ai-morning-post/#research",
+     "title": "DeepMind 让 agent 接管部分算力做 Gemini 实验"
     },
     {
      "date": "2026-11-25",
-     "url": "/posts/2026-11-24-ai-morning-post/#product",
-     "title": "ChatGPT 更新：重点在少出错"
-    },
-    {
-     "date": "2026-11-24",
-     "url": "/posts/2026-11-23-ai-morning-post/#product",
-     "title": "ChatGPT 更新：把「少出错」当成产品指标"
-    },
-    {
-     "date": "2026-11-20",
-     "url": "/posts/2026-11-19-ai-morning-post/#product",
-     "title": "OpenAI 用 Codex 给 ChatGPT 做性能体检"
+     "url": "/posts/2026-11-24-ai-morning-post/#research",
+     "title": "DeepMind：多 agent 加形式验证，找更快的量子算法"
     }
    ]
   },
   {
    "name": "DeepSeek",
-   "score": 5.9,
+   "score": 5.61,
    "days": 8,
    "latest": {
     "date": "2026-12-18",
@@ -622,8 +669,50 @@
    ]
   },
   {
+   "name": "Google",
+   "score": 5.39,
+   "days": 6,
+   "latest": {
+    "date": "2026-12-20",
+    "url": "/posts/2026-12-19-ai-morning-post/#company",
+    "title": "母亲起诉 Google：称 Gemini 把父母称为「情绪吸血鬼」"
+   },
+   "links": [
+    {
+     "date": "2026-12-20",
+     "url": "/posts/2026-12-19-ai-morning-post/#company",
+     "title": "母亲起诉 Google：称 Gemini 把父母称为「情绪吸血鬼」"
+    },
+    {
+     "date": "2026-12-16",
+     "url": "/posts/2026-12-15-ai-morning-post/#product",
+     "title": "Google 把后台 Computer Use 免费开放给 Mac 用户"
+    },
+    {
+     "date": "2026-12-03",
+     "url": "/posts/2026-12-02-ai-morning-post/#product",
+     "title": "Google 向出版商开放 AI 搜索流量数据"
+    },
+    {
+     "date": "2026-12-01",
+     "url": "/posts/2026-11-30-ai-morning-post/#company",
+     "title": "Google 撤回争议 AI 训练政策"
+    },
+    {
+     "date": "2026-11-30",
+     "url": "/posts/2026-11-29-ai-morning-post/#company",
+     "title": "用 Gemini 会被封号？Google 暂未回应"
+    },
+    {
+     "date": "2026-11-22",
+     "url": "/posts/2026-11-21-ai-morning-post/#product",
+     "title": "Google 首页拿掉了搜索按钮"
+    }
+   ]
+  },
+  {
    "name": "Stratechery",
-   "score": 5.13,
+   "score": 4.87,
    "days": 8,
    "latest": {
     "date": "2026-12-18",
@@ -670,80 +759,6 @@
      "date": "2026-11-24",
      "url": "/posts/2026-11-23-ai-morning-post/#opinion",
      "title": "Stratechery：亚马逊在用毛利换算力"
-    }
-   ]
-  },
-  {
-   "name": "WhatsApp",
-   "score": 5.0,
-   "days": 4,
-   "latest": {
-    "date": "2026-12-16",
-    "url": "/posts/2026-12-15-ai-morning-post/#company",
-    "title": "WhatsApp 被要求向竞品 AI 智能体开放"
-   },
-   "links": [
-    {
-     "date": "2026-12-16",
-     "url": "/posts/2026-12-15-ai-morning-post/#company",
-     "title": "WhatsApp 被要求向竞品 AI 智能体开放"
-    },
-    {
-     "date": "2026-12-15",
-     "url": "/posts/2026-12-14-ai-morning-post/#company",
-     "title": "法国罚 Meta 2.75 亿欧元，英国要求开放 WhatsApp"
-    },
-    {
-     "date": "2026-12-13",
-     "url": "/posts/2026-12-12-ai-morning-post/#product",
-     "title": "WhatsApp 用端侧 AI 拦诈骗，还按下了暂停键"
-    },
-    {
-     "date": "2026-12-12",
-     "url": "/posts/2026-12-11-ai-morning-post/#product",
-     "title": "WhatsApp 上线本地 AI 反诈：可疑对话直接暂挂"
-    }
-   ]
-  },
-  {
-   "name": "具身智能",
-   "score": 4.84,
-   "days": 6,
-   "latest": {
-    "date": "2026-12-17",
-    "url": "/posts/2026-12-16-ai-morning-post/#research",
-    "title": "RoboRSIBench：评测具身智能体的递归自我改进"
-   },
-   "links": [
-    {
-     "date": "2026-12-17",
-     "url": "/posts/2026-12-16-ai-morning-post/#research",
-     "title": "RoboRSIBench：评测具身智能体的递归自我改进"
-    },
-    {
-     "date": "2026-12-16",
-     "url": "/posts/2026-12-15-ai-morning-post/#research",
-     "title": "RoboRSIBench：给具身智能的递归自改进设考"
-    },
-    {
-     "date": "2026-12-14",
-     "url": "/posts/2026-12-13-ai-morning-post/#company",
-     "title": "慧启动元再融数千万，押注具身智能的“系统层”"
-    },
-    {
-     "date": "2026-12-12",
-     "url": "/posts/2026-12-11-ai-morning-post/#product",
-     "title": "具身智能的考场搬到了香港山路上"
-    },
-    {
-     "date": "2026-11-28",
-     "url": "/posts/2026-11-27-ai-morning-post/#opinion",
-     "title": "具身智能的回应：通用大模型并非能直接解决专用问题"
-    },
-    {
-     "date": "2026-11-25",
-     "url": "/posts/2026-11-24-ai-morning-post/#research",
-     "title": "具身智能的“通用预训练”叙事"
     }
    ]
   }
