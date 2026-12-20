@@ -109,6 +109,7 @@
       hint.hidden = false;
       return;
     }
+    if (!index) return;
     var tokens = q.split(/\s+/).filter(Boolean).slice(0, 6);
     var scored = [];
     index.forEach(function (item) {
