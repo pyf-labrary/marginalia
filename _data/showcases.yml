@@ -7,7 +7,7 @@
   external: true
   date: 2026-12-20
   tags: [西行五万里, 音乐, 互动音乐台, GPT 6.3 Astra]
-  description: GPT 6.3 Astra 做的音乐台。
+  description: GPT 6.3 Astra 做的音乐台。在浏览器里听《西行五万里》器乐原曲，十二条彩色演奏轨跟着音乐亮起，标出谁在领奏；点轨名跳到这件乐器的下一处听点，点 S 单听一轨或几轨。还能循环任意一句、对听两段相像的乐句、看六组波形和五段导听。分听由混音估算，会有串音。约 25 MB 单文件，外链托管，跳转打开。
 - slug: guanshen
   image: /assets/img/site/covers/guanshen.jpg
   title: 观身 · 不净观人体图谱
