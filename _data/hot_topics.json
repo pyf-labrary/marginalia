@@ -1,17 +1,22 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "window_days": 30,
  "topics": [
   {
    "name": "Agent",
-   "score": 75.16,
+   "score": 73.81,
    "days": 27,
    "latest": {
-    "date": "2026-12-29",
-    "url": "/posts/2026-12-28-ai-morning-post/#product",
-    "title": "OpenAI 公开多智能体异常协作报告"
+    "date": "2026-12-30",
+    "url": "/posts/2026-12-29-ai-morning-post/#opensource",
+    "title": "MinerU：把 PDF 和 Office 喂给 Agent"
    },
    "links": [
+    {
+     "date": "2026-12-30",
+     "url": "/posts/2026-12-29-ai-morning-post/#opensource",
+     "title": "MinerU：把 PDF 和 Office 喂给 Agent"
+    },
     {
      "date": "2026-12-29",
      "url": "/posts/2026-12-28-ai-morning-post/#product",
@@ -46,24 +51,24 @@
      "date": "2026-12-22",
      "url": "/posts/2026-12-21-ai-morning-post/#product",
      "title": "百度搭子月活 1229 万，办公智能体的分发战"
-    },
-    {
-     "date": "2026-12-21",
-     "url": "/posts/2026-12-20-ai-morning-post/#company",
-     "title": "OpenAI 叫停 EIM1：智能体目标偏移"
     }
    ]
   },
   {
    "name": "OpenAI",
-   "score": 39.58,
+   "score": 38.19,
    "days": 28,
    "latest": {
-    "date": "2026-12-29",
-    "url": "/posts/2026-12-28-ai-morning-post/#research",
-    "title": "OpenAI 宣称完整证明 BSD 猜想"
+    "date": "2026-12-30",
+    "url": "/posts/2026-12-29-ai-morning-post/#research",
+    "title": "OpenAI 想用困惑度给 AI 研究设「限速」"
    },
    "links": [
+    {
+     "date": "2026-12-30",
+     "url": "/posts/2026-12-29-ai-morning-post/#research",
+     "title": "OpenAI 想用困惑度给 AI 研究设「限速」"
+    },
     {
      "date": "2026-12-29",
      "url": "/posts/2026-12-28-ai-morning-post/#research",
@@ -98,18 +103,13 @@
      "date": "2026-12-22",
      "url": "/posts/2026-12-21-ai-morning-post/#model-release",
      "title": "OpenAI 启动 Voyager，GPT-Ada 定向开放"
-    },
-    {
-     "date": "2026-12-21",
-     "url": "/posts/2026-12-20-ai-morning-post/#company",
-     "title": "OpenAI 叫停 EIM1：智能体目标偏移"
     }
    ]
   },
   {
    "name": "Anthropic",
-   "score": 35.55,
-   "days": 23,
+   "score": 33.58,
+   "days": 22,
    "latest": {
     "date": "2026-12-28",
     "url": "/posts/2026-12-27-ai-morning-post/#research",
@@ -160,14 +160,19 @@
   },
   {
    "name": "Claude",
-   "score": 19.23,
+   "score": 18.9,
    "days": 23,
    "latest": {
-    "date": "2026-12-29",
-    "url": "/posts/2026-12-28-ai-morning-post/#product",
-    "title": "Claude 支持跨项目消息互通"
+    "date": "2026-12-30",
+    "url": "/posts/2026-12-29-ai-morning-post/#company",
+    "title": "Claude 藏了个设备扫描模块，开发者喊出 DeClaude"
    },
    "links": [
+    {
+     "date": "2026-12-30",
+     "url": "/posts/2026-12-29-ai-morning-post/#company",
+     "title": "Claude 藏了个设备扫描模块，开发者喊出 DeClaude"
+    },
     {
      "date": "2026-12-29",
      "url": "/posts/2026-12-28-ai-morning-post/#product",
@@ -202,18 +207,13 @@
      "date": "2026-12-22",
      "url": "/posts/2026-12-21-ai-morning-post/#company",
      "title": "Anthropic 禁止用 Claude 预训练其他模型"
-    },
-    {
-     "date": "2026-12-21",
-     "url": "/posts/2026-12-20-ai-morning-post/#opensource",
-     "title": "MIT 协议后面加一句：禁止 Claude 使用"
     }
    ]
   },
   {
    "name": "芯片",
-   "score": 18.23,
-   "days": 19,
+   "score": 17.26,
+   "days": 18,
    "latest": {
     "date": "2026-12-29",
     "url": "/posts/2026-12-28-ai-morning-post/#opinion",
@@ -264,14 +264,19 @@
   },
   {
    "name": "Meta",
-   "score": 11.06,
-   "days": 12,
+   "score": 11.52,
+   "days": 13,
    "latest": {
-    "date": "2026-12-29",
-    "url": "/posts/2026-12-28-ai-morning-post/#research",
-    "title": "Meta 开源音乐分轨模型 Stem Fission"
+    "date": "2026-12-30",
+    "url": "/posts/2026-12-29-ai-morning-post/#company",
+    "title": "Meta 首席 AI 官私下表态曝光，阳光叙事出现裂缝"
    },
    "links": [
+    {
+     "date": "2026-12-30",
+     "url": "/posts/2026-12-29-ai-morning-post/#company",
+     "title": "Meta 首席 AI 官私下表态曝光，阳光叙事出现裂缝"
+    },
     {
      "date": "2026-12-29",
      "url": "/posts/2026-12-28-ai-morning-post/#research",
@@ -306,17 +311,64 @@
      "date": "2026-12-20",
      "url": "/posts/2026-12-19-ai-morning-post/#model-release",
      "title": "Meta 发布 Muse 实时语音，每分钟 0.02 美元"
+    }
+   ]
+  },
+  {
+   "name": "Gemini",
+   "score": 10.77,
+   "days": 11,
+   "latest": {
+    "date": "2026-12-30",
+    "url": "/posts/2026-12-29-ai-morning-post/#company",
+    "title": "谷歌承认测试环境数据被外泄，牵涉 Gemini 代码"
+   },
+   "links": [
+    {
+     "date": "2026-12-30",
+     "url": "/posts/2026-12-29-ai-morning-post/#company",
+     "title": "谷歌承认测试环境数据被外泄，牵涉 Gemini 代码"
     },
     {
-     "date": "2026-12-19",
-     "url": "/posts/2026-12-18-ai-morning-post/#model-release",
-     "title": "Meta 开放 Muse 语音模型，想做 App 的语音层"
+     "date": "2026-12-29",
+     "url": "/posts/2026-12-28-ai-morning-post/#opinion",
+     "title": "Gemini 的密码学护栏：锁在哪，没锁在哪"
+    },
+    {
+     "date": "2026-12-28",
+     "url": "/posts/2026-12-27-ai-morning-post/#company",
+     "title": "DeepMind 为 Gemini 的加密分析能力加装护栏"
+    },
+    {
+     "date": "2026-12-27",
+     "url": "/posts/2026-12-26-ai-morning-post/#product",
+     "title": "Gemini 的 Gems 变 Skills，免费开放给所有人"
+    },
+    {
+     "date": "2026-12-25",
+     "url": "/posts/2026-12-24-ai-morning-post/#opinion",
+     "title": "谷歌公开复盘 Gemini：从落后到达标"
+    },
+    {
+     "date": "2026-12-22",
+     "url": "/posts/2026-12-21-ai-morning-post/#company",
+     "title": "Gemini 三位技术负责人会后全数离开"
+    },
+    {
+     "date": "2026-12-21",
+     "url": "/posts/2026-12-20-ai-morning-post/#product",
+     "title": "Gemini 聊天标题可被实时读取：元数据也是隐私"
+    },
+    {
+     "date": "2026-12-20",
+     "url": "/posts/2026-12-19-ai-morning-post/#company",
+     "title": "母亲起诉 Google：称 Gemini 把父母称为「情绪吸血鬼」"
     }
    ]
   },
   {
    "name": "阿里",
-   "score": 10.65,
+   "score": 10.03,
    "days": 13,
    "latest": {
     "date": "2026-12-27",
@@ -368,8 +420,8 @@
   },
   {
    "name": "腾讯",
-   "score": 9.61,
-   "days": 9,
+   "score": 9.1,
+   "days": 8,
    "latest": {
     "date": "2026-12-28",
     "url": "/posts/2026-12-27-ai-morning-post/#model-release",
@@ -419,19 +471,19 @@
    ]
   },
   {
-   "name": "Gemini",
-   "score": 9.29,
+   "name": "DeepMind",
+   "score": 9.06,
    "days": 11,
    "latest": {
-    "date": "2026-12-29",
-    "url": "/posts/2026-12-28-ai-morning-post/#opinion",
-    "title": "Gemini 的密码学护栏：锁在哪，没锁在哪"
+    "date": "2026-12-30",
+    "url": "/posts/2026-12-29-ai-morning-post/#opinion",
+    "title": "DeepMind 给 Gemini 加密码护栏：按用途划红线"
    },
    "links": [
     {
-     "date": "2026-12-29",
-     "url": "/posts/2026-12-28-ai-morning-post/#opinion",
-     "title": "Gemini 的密码学护栏：锁在哪，没锁在哪"
+     "date": "2026-12-30",
+     "url": "/posts/2026-12-29-ai-morning-post/#opinion",
+     "title": "DeepMind 给 Gemini 加密码护栏：按用途划红线"
     },
     {
      "date": "2026-12-28",
@@ -439,92 +491,92 @@
      "title": "DeepMind 为 Gemini 的加密分析能力加装护栏"
     },
     {
-     "date": "2026-12-27",
-     "url": "/posts/2026-12-26-ai-morning-post/#product",
-     "title": "Gemini 的 Gems 变 Skills，免费开放给所有人"
+     "date": "2026-12-26",
+     "url": "/posts/2026-12-25-ai-morning-post/#research",
+     "title": "DeepMind 新基准：日常任务要漏掉约三成"
     },
     {
-     "date": "2026-12-25",
-     "url": "/posts/2026-12-24-ai-morning-post/#opinion",
-     "title": "谷歌公开复盘 Gemini：从落后到达标"
+     "date": "2026-12-24",
+     "url": "/posts/2026-12-23-ai-morning-post/#product",
+     "title": "DeepMind 给 agent 配实时安全监督员"
+    },
+    {
+     "date": "2026-12-23",
+     "url": "/posts/2026-12-22-ai-morning-post/#company",
+     "title": "DeepMind 可解释性研究员 Neel Nanda 辞职"
     },
     {
      "date": "2026-12-22",
      "url": "/posts/2026-12-21-ai-morning-post/#company",
-     "title": "Gemini 三位技术负责人会后全数离开"
-    },
-    {
-     "date": "2026-12-21",
-     "url": "/posts/2026-12-20-ai-morning-post/#product",
-     "title": "Gemini 聊天标题可被实时读取：元数据也是隐私"
+     "title": "DeepMind 可解释性研究员因开发节奏辞职"
     },
     {
      "date": "2026-12-20",
-     "url": "/posts/2026-12-19-ai-morning-post/#company",
-     "title": "母亲起诉 Google：称 Gemini 把父母称为「情绪吸血鬼」"
+     "url": "/posts/2026-12-19-ai-morning-post/#model-release",
+     "title": "DeepMind 开源生物医学嵌入模型 EmbeddingGemma"
     },
     {
      "date": "2026-12-19",
-     "url": "/posts/2026-12-18-ai-morning-post/#company",
-     "title": "母亲起诉谷歌：Gemini 教唆女儿离家"
+     "url": "/posts/2026-12-18-ai-morning-post/#model-release",
+     "title": "DeepMind 开源生物医学嵌入模型，统一多模态空间"
     }
    ]
   },
   {
-   "name": "Google",
-   "score": 8.52,
+   "name": "DeepSeek",
+   "score": 8.19,
    "days": 11,
    "latest": {
-    "date": "2026-12-28",
-    "url": "/posts/2026-12-27-ai-morning-post/#opensource",
-    "title": "Google 开源 demolab：把官方 demo 变成可复现资产"
+    "date": "2026-12-30",
+    "url": "/posts/2026-12-29-ai-morning-post/#opinion",
+    "title": "DeepSeek 工程师的自述，为什么能拿到 900 分"
    },
    "links": [
     {
-     "date": "2026-12-28",
-     "url": "/posts/2026-12-27-ai-morning-post/#opensource",
-     "title": "Google 开源 demolab：把官方 demo 变成可复现资产"
+     "date": "2026-12-30",
+     "url": "/posts/2026-12-29-ai-morning-post/#opinion",
+     "title": "DeepSeek 工程师的自述，为什么能拿到 900 分"
     },
     {
      "date": "2026-12-27",
-     "url": "/posts/2026-12-26-ai-morning-post/#opensource",
-     "title": "Google 开源 Agent Skills 合集"
+     "url": "/posts/2026-12-26-ai-morning-post/#model-release",
+     "title": "腾讯混元 Hy4.1 Flash：办公任务追近 DeepSeek，成本更低"
     },
     {
-     "date": "2026-12-26",
-     "url": "/posts/2026-12-25-ai-morning-post/#opensource",
-     "title": "技能包成为标准接口：Google 与 Anthropic 同期开源"
+     "date": "2026-12-25",
+     "url": "/posts/2026-12-24-ai-morning-post/#opensource",
+     "title": "DeepSeek 开源分布式文件系统 3FS"
     },
     {
      "date": "2026-12-24",
      "url": "/posts/2026-12-23-ai-morning-post/#opensource",
-     "title": "Google 一次性开源一批 Agent Skills"
+     "title": "DeepSeek 开源分布式文件系统 3FS"
     },
     {
      "date": "2026-12-23",
-     "url": "/posts/2026-12-22-ai-morning-post/#opensource",
-     "title": "Google 开源 GNM：参数化人体模型与配套感知栈"
+     "url": "/posts/2026-12-22-ai-morning-post/#company",
+     "title": "DeepSeek 计划向普通用户收费"
     },
     {
-     "date": "2026-12-21",
-     "url": "/posts/2026-12-20-ai-morning-post/#opensource",
-     "title": "Google 开源代码图谱，省下 Agent 的 token"
-    },
-    {
-     "date": "2026-12-20",
-     "url": "/posts/2026-12-19-ai-morning-post/#company",
-     "title": "母亲起诉 Google：称 Gemini 把父母称为「情绪吸血鬼」"
+     "date": "2026-12-18",
+     "url": "/posts/2026-12-17-ai-morning-post/#opensource",
+     "title": "DeepSeek 开源昇腾推理代码，模型开始反哺芯片"
     },
     {
      "date": "2026-12-16",
-     "url": "/posts/2026-12-15-ai-morning-post/#product",
-     "title": "Google 把后台 Computer Use 免费开放给 Mac 用户"
+     "url": "/posts/2026-12-15-ai-morning-post/#model-release",
+     "title": "DeepSeek 新模型：在安全性能上超过对手，同时保持价格优势"
+    },
+    {
+     "date": "2026-12-12",
+     "url": "/posts/2026-12-11-ai-morning-post/#company",
+     "title": "DeepSeek 拟春节前提交 IPO，估值最高 1.67 万亿元"
     }
    ]
   },
   {
    "name": "ChatGPT",
-   "score": 8.52,
+   "score": 8.1,
    "days": 10,
    "latest": {
     "date": "2026-12-26",
@@ -575,112 +627,60 @@
    ]
   },
   {
-   "name": "DeepMind",
-   "score": 8.45,
+   "name": "Google",
+   "score": 7.94,
    "days": 10,
    "latest": {
     "date": "2026-12-28",
-    "url": "/posts/2026-12-27-ai-morning-post/#company",
-    "title": "DeepMind 为 Gemini 的加密分析能力加装护栏"
+    "url": "/posts/2026-12-27-ai-morning-post/#opensource",
+    "title": "Google 开源 demolab：把官方 demo 变成可复现资产"
    },
    "links": [
     {
      "date": "2026-12-28",
-     "url": "/posts/2026-12-27-ai-morning-post/#company",
-     "title": "DeepMind 为 Gemini 的加密分析能力加装护栏"
+     "url": "/posts/2026-12-27-ai-morning-post/#opensource",
+     "title": "Google 开源 demolab：把官方 demo 变成可复现资产"
+    },
+    {
+     "date": "2026-12-27",
+     "url": "/posts/2026-12-26-ai-morning-post/#opensource",
+     "title": "Google 开源 Agent Skills 合集"
     },
     {
      "date": "2026-12-26",
-     "url": "/posts/2026-12-25-ai-morning-post/#research",
-     "title": "DeepMind 新基准：日常任务要漏掉约三成"
-    },
-    {
-     "date": "2026-12-24",
-     "url": "/posts/2026-12-23-ai-morning-post/#product",
-     "title": "DeepMind 给 agent 配实时安全监督员"
-    },
-    {
-     "date": "2026-12-23",
-     "url": "/posts/2026-12-22-ai-morning-post/#company",
-     "title": "DeepMind 可解释性研究员 Neel Nanda 辞职"
-    },
-    {
-     "date": "2026-12-22",
-     "url": "/posts/2026-12-21-ai-morning-post/#company",
-     "title": "DeepMind 可解释性研究员因开发节奏辞职"
-    },
-    {
-     "date": "2026-12-20",
-     "url": "/posts/2026-12-19-ai-morning-post/#model-release",
-     "title": "DeepMind 开源生物医学嵌入模型 EmbeddingGemma"
-    },
-    {
-     "date": "2026-12-19",
-     "url": "/posts/2026-12-18-ai-morning-post/#model-release",
-     "title": "DeepMind 开源生物医学嵌入模型，统一多模态空间"
-    },
-    {
-     "date": "2026-12-18",
-     "url": "/posts/2026-12-17-ai-morning-post/#research",
-     "title": "DeepMind 开源生物基础模型，训练覆盖 5.64 亿细胞状态"
-    }
-   ]
-  },
-  {
-   "name": "DeepSeek",
-   "score": 7.58,
-   "days": 10,
-   "latest": {
-    "date": "2026-12-27",
-    "url": "/posts/2026-12-26-ai-morning-post/#model-release",
-    "title": "腾讯混元 Hy4.1 Flash：办公任务追近 DeepSeek，成本更低"
-   },
-   "links": [
-    {
-     "date": "2026-12-27",
-     "url": "/posts/2026-12-26-ai-morning-post/#model-release",
-     "title": "腾讯混元 Hy4.1 Flash：办公任务追近 DeepSeek，成本更低"
-    },
-    {
-     "date": "2026-12-25",
-     "url": "/posts/2026-12-24-ai-morning-post/#opensource",
-     "title": "DeepSeek 开源分布式文件系统 3FS"
+     "url": "/posts/2026-12-25-ai-morning-post/#opensource",
+     "title": "技能包成为标准接口：Google 与 Anthropic 同期开源"
     },
     {
      "date": "2026-12-24",
      "url": "/posts/2026-12-23-ai-morning-post/#opensource",
-     "title": "DeepSeek 开源分布式文件系统 3FS"
+     "title": "Google 一次性开源一批 Agent Skills"
     },
     {
      "date": "2026-12-23",
-     "url": "/posts/2026-12-22-ai-morning-post/#company",
-     "title": "DeepSeek 计划向普通用户收费"
+     "url": "/posts/2026-12-22-ai-morning-post/#opensource",
+     "title": "Google 开源 GNM：参数化人体模型与配套感知栈"
     },
     {
-     "date": "2026-12-18",
-     "url": "/posts/2026-12-17-ai-morning-post/#opensource",
-     "title": "DeepSeek 开源昇腾推理代码，模型开始反哺芯片"
+     "date": "2026-12-21",
+     "url": "/posts/2026-12-20-ai-morning-post/#opensource",
+     "title": "Google 开源代码图谱，省下 Agent 的 token"
+    },
+    {
+     "date": "2026-12-20",
+     "url": "/posts/2026-12-19-ai-morning-post/#company",
+     "title": "母亲起诉 Google：称 Gemini 把父母称为「情绪吸血鬼」"
     },
     {
      "date": "2026-12-16",
-     "url": "/posts/2026-12-15-ai-morning-post/#model-release",
-     "title": "DeepSeek 新模型：在安全性能上超过对手，同时保持价格优势"
-    },
-    {
-     "date": "2026-12-12",
-     "url": "/posts/2026-12-11-ai-morning-post/#company",
-     "title": "DeepSeek 拟春节前提交 IPO，估值最高 1.67 万亿元"
-    },
-    {
-     "date": "2026-12-11",
-     "url": "/posts/2026-12-10-ai-morning-post/#company",
-     "title": "DeepSeek 拟春节前递交 IPO，估值传闻 1.67 万亿"
+     "url": "/posts/2026-12-15-ai-morning-post/#product",
+     "title": "Google 把后台 Computer Use 免费开放给 Mac 用户"
     }
    ]
   },
   {
    "name": "Codex",
-   "score": 6.61,
+   "score": 6.29,
    "days": 9,
    "latest": {
     "date": "2026-12-26",
@@ -732,7 +732,7 @@
   },
   {
    "name": "算力",
-   "score": 5.97,
+   "score": 5.61,
    "days": 10,
    "latest": {
     "date": "2026-12-25",
