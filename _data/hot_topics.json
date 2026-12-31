@@ -1,17 +1,22 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "window_days": 30,
  "topics": [
   {
    "name": "Agent",
-   "score": 73.81,
+   "score": 71.32,
    "days": 27,
    "latest": {
-    "date": "2026-12-30",
-    "url": "/posts/2026-12-29-ai-morning-post/#opensource",
-    "title": "MinerU：把 PDF 和 Office 喂给 Agent"
+    "date": "2026-12-31",
+    "url": "/posts/2026-12-30-ai-morning-post/#company",
+    "title": "吉利成立能源、电子、智能体三大军团"
    },
    "links": [
+    {
+     "date": "2026-12-31",
+     "url": "/posts/2026-12-30-ai-morning-post/#company",
+     "title": "吉利成立能源、电子、智能体三大军团"
+    },
     {
      "date": "2026-12-30",
      "url": "/posts/2026-12-29-ai-morning-post/#opensource",
@@ -46,18 +51,13 @@
      "date": "2026-12-23",
      "url": "/posts/2026-12-22-ai-morning-post/#company",
      "title": "Anthropic 称智能体已承担约一半 AI 研究工作"
-    },
-    {
-     "date": "2026-12-22",
-     "url": "/posts/2026-12-21-ai-morning-post/#product",
-     "title": "百度搭子月活 1229 万，办公智能体的分发战"
     }
    ]
   },
   {
    "name": "OpenAI",
-   "score": 38.19,
-   "days": 28,
+   "score": 35.77,
+   "days": 27,
    "latest": {
     "date": "2026-12-30",
     "url": "/posts/2026-12-29-ai-morning-post/#research",
@@ -108,14 +108,19 @@
   },
   {
    "name": "Anthropic",
-   "score": 33.58,
+   "score": 33.65,
    "days": 22,
    "latest": {
-    "date": "2026-12-28",
-    "url": "/posts/2026-12-27-ai-morning-post/#research",
-    "title": "Anthropic 内部「Model 7」直接给出答案，不展示推理过程"
+    "date": "2026-12-31",
+    "url": "/posts/2026-12-30-ai-morning-post/#company",
+    "title": "Anthropic：为私采设备数据道歉，同时收紧零数据留存"
    },
    "links": [
+    {
+     "date": "2026-12-31",
+     "url": "/posts/2026-12-30-ai-morning-post/#company",
+     "title": "Anthropic：为私采设备数据道歉，同时收紧零数据留存"
+    },
     {
      "date": "2026-12-28",
      "url": "/posts/2026-12-27-ai-morning-post/#research",
@@ -150,24 +155,24 @@
      "date": "2026-12-22",
      "url": "/posts/2026-12-21-ai-morning-post/#model-release",
      "title": "Anthropic 双发 Opus 5.6 / Sonnet 5.6"
-    },
-    {
-     "date": "2026-12-21",
-     "url": "/posts/2026-12-20-ai-morning-post/#opinion",
-     "title": "Anthropic 对同行设限，自家模型不在其列"
     }
    ]
   },
   {
    "name": "Claude",
-   "score": 18.9,
+   "score": 18.68,
    "days": 23,
    "latest": {
-    "date": "2026-12-30",
-    "url": "/posts/2026-12-29-ai-morning-post/#company",
-    "title": "Claude 藏了个设备扫描模块，开发者喊出 DeClaude"
+    "date": "2026-12-31",
+    "url": "/posts/2026-12-30-ai-morning-post/#company",
+    "title": "纽约时报：SpaceX/xAI 被指用 Claude 输出训练 Grok"
    },
    "links": [
+    {
+     "date": "2026-12-31",
+     "url": "/posts/2026-12-30-ai-morning-post/#company",
+     "title": "纽约时报：SpaceX/xAI 被指用 Claude 输出训练 Grok"
+    },
     {
      "date": "2026-12-30",
      "url": "/posts/2026-12-29-ai-morning-post/#company",
@@ -202,18 +207,13 @@
      "date": "2026-12-23",
      "url": "/posts/2026-12-22-ai-morning-post/#research",
      "title": "Claude 会写补丁了，但漏洞还是修不完"
-    },
-    {
-     "date": "2026-12-22",
-     "url": "/posts/2026-12-21-ai-morning-post/#company",
-     "title": "Anthropic 禁止用 Claude 预训练其他模型"
     }
    ]
   },
   {
    "name": "芯片",
-   "score": 17.26,
-   "days": 18,
+   "score": 16.32,
+   "days": 17,
    "latest": {
     "date": "2026-12-29",
     "url": "/posts/2026-12-28-ai-morning-post/#opinion",
@@ -264,14 +264,19 @@
   },
   {
    "name": "Meta",
-   "score": 11.52,
-   "days": 13,
+   "score": 11.94,
+   "days": 14,
    "latest": {
-    "date": "2026-12-30",
-    "url": "/posts/2026-12-29-ai-morning-post/#company",
-    "title": "Meta 首席 AI 官私下表态曝光，阳光叙事出现裂缝"
+    "date": "2026-12-31",
+    "url": "/posts/2026-12-30-ai-morning-post/#opinion",
+    "title": "Meta AI 负责人的两套说法"
    },
    "links": [
+    {
+     "date": "2026-12-31",
+     "url": "/posts/2026-12-30-ai-morning-post/#opinion",
+     "title": "Meta AI 负责人的两套说法"
+    },
     {
      "date": "2026-12-30",
      "url": "/posts/2026-12-29-ai-morning-post/#company",
@@ -306,76 +311,24 @@
      "date": "2026-12-21",
      "url": "/posts/2026-12-20-ai-morning-post/#product",
      "title": "Meta 把 Muse 聊天内容变成 Instagram 广告"
-    },
-    {
-     "date": "2026-12-20",
-     "url": "/posts/2026-12-19-ai-morning-post/#model-release",
-     "title": "Meta 发布 Muse 实时语音，每分钟 0.02 美元"
-    }
-   ]
-  },
-  {
-   "name": "Gemini",
-   "score": 10.77,
-   "days": 11,
-   "latest": {
-    "date": "2026-12-30",
-    "url": "/posts/2026-12-29-ai-morning-post/#company",
-    "title": "谷歌承认测试环境数据被外泄，牵涉 Gemini 代码"
-   },
-   "links": [
-    {
-     "date": "2026-12-30",
-     "url": "/posts/2026-12-29-ai-morning-post/#company",
-     "title": "谷歌承认测试环境数据被外泄，牵涉 Gemini 代码"
-    },
-    {
-     "date": "2026-12-29",
-     "url": "/posts/2026-12-28-ai-morning-post/#opinion",
-     "title": "Gemini 的密码学护栏：锁在哪，没锁在哪"
-    },
-    {
-     "date": "2026-12-28",
-     "url": "/posts/2026-12-27-ai-morning-post/#company",
-     "title": "DeepMind 为 Gemini 的加密分析能力加装护栏"
-    },
-    {
-     "date": "2026-12-27",
-     "url": "/posts/2026-12-26-ai-morning-post/#product",
-     "title": "Gemini 的 Gems 变 Skills，免费开放给所有人"
-    },
-    {
-     "date": "2026-12-25",
-     "url": "/posts/2026-12-24-ai-morning-post/#opinion",
-     "title": "谷歌公开复盘 Gemini：从落后到达标"
-    },
-    {
-     "date": "2026-12-22",
-     "url": "/posts/2026-12-21-ai-morning-post/#company",
-     "title": "Gemini 三位技术负责人会后全数离开"
-    },
-    {
-     "date": "2026-12-21",
-     "url": "/posts/2026-12-20-ai-morning-post/#product",
-     "title": "Gemini 聊天标题可被实时读取：元数据也是隐私"
-    },
-    {
-     "date": "2026-12-20",
-     "url": "/posts/2026-12-19-ai-morning-post/#company",
-     "title": "母亲起诉 Google：称 Gemini 把父母称为「情绪吸血鬼」"
     }
    ]
   },
   {
    "name": "阿里",
-   "score": 10.03,
-   "days": 13,
+   "score": 11.42,
+   "days": 14,
    "latest": {
-    "date": "2026-12-27",
-    "url": "/posts/2026-12-26-ai-morning-post/#model-release",
-    "title": "阿里 HappyShrimp 2.0：能连口音一起复制人声"
+    "date": "2026-12-31",
+    "url": "/posts/2026-12-30-ai-morning-post/#model-release",
+    "title": "阿里 Qwen-Image-3.5：连续编辑上百轮不跑偏"
    },
    "links": [
+    {
+     "date": "2026-12-31",
+     "url": "/posts/2026-12-30-ai-morning-post/#model-release",
+     "title": "阿里 Qwen-Image-3.5：连续编辑上百轮不跑偏"
+    },
     {
      "date": "2026-12-27",
      "url": "/posts/2026-12-26-ai-morning-post/#model-release",
@@ -410,28 +363,80 @@
      "date": "2026-12-15",
      "url": "/posts/2026-12-14-ai-morning-post/#product",
      "title": "阿里 HappyWan 明日上线 4K 与 4K HDR"
-    },
-    {
-     "date": "2026-12-11",
-     "url": "/posts/2026-12-10-ai-morning-post/#model-release",
-     "title": "阿里 HappyWan 上架百度词元所，单次生成 45 秒视频"
     }
    ]
   },
   {
-   "name": "腾讯",
-   "score": 9.1,
-   "days": 8,
+   "name": "Gemini",
+   "score": 11.32,
+   "days": 12,
    "latest": {
-    "date": "2026-12-28",
-    "url": "/posts/2026-12-27-ai-morning-post/#model-release",
-    "title": "腾讯混元 Hy World 3：从读图到输出可编辑场景"
+    "date": "2026-12-31",
+    "url": "/posts/2026-12-30-ai-morning-post/#company",
+    "title": "谷歌：Gemini 核心代码在测试环境被窃"
    },
    "links": [
     {
+     "date": "2026-12-31",
+     "url": "/posts/2026-12-30-ai-morning-post/#company",
+     "title": "谷歌：Gemini 核心代码在测试环境被窃"
+    },
+    {
+     "date": "2026-12-30",
+     "url": "/posts/2026-12-29-ai-morning-post/#company",
+     "title": "谷歌承认测试环境数据被外泄，牵涉 Gemini 代码"
+    },
+    {
+     "date": "2026-12-29",
+     "url": "/posts/2026-12-28-ai-morning-post/#opinion",
+     "title": "Gemini 的密码学护栏：锁在哪，没锁在哪"
+    },
+    {
      "date": "2026-12-28",
-     "url": "/posts/2026-12-27-ai-morning-post/#model-release",
-     "title": "腾讯混元 Hy World 3：从读图到输出可编辑场景"
+     "url": "/posts/2026-12-27-ai-morning-post/#company",
+     "title": "DeepMind 为 Gemini 的加密分析能力加装护栏"
+    },
+    {
+     "date": "2026-12-27",
+     "url": "/posts/2026-12-26-ai-morning-post/#product",
+     "title": "Gemini 的 Gems 变 Skills，免费开放给所有人"
+    },
+    {
+     "date": "2026-12-25",
+     "url": "/posts/2026-12-24-ai-morning-post/#opinion",
+     "title": "谷歌公开复盘 Gemini：从落后到达标"
+    },
+    {
+     "date": "2026-12-22",
+     "url": "/posts/2026-12-21-ai-morning-post/#company",
+     "title": "Gemini 三位技术负责人会后全数离开"
+    },
+    {
+     "date": "2026-12-21",
+     "url": "/posts/2026-12-20-ai-morning-post/#product",
+     "title": "Gemini 聊天标题可被实时读取：元数据也是隐私"
+    }
+   ]
+  },
+  {
+   "name": "DeepSeek",
+   "score": 8.77,
+   "days": 12,
+   "latest": {
+    "date": "2026-12-31",
+    "url": "/posts/2026-12-30-ai-morning-post/#company",
+    "title": "摩尔线程发布 S6000，DeepSeek 上达 480 Token/s"
+   },
+   "links": [
+    {
+     "date": "2026-12-31",
+     "url": "/posts/2026-12-30-ai-morning-post/#company",
+     "title": "摩尔线程发布 S6000，DeepSeek 上达 480 Token/s"
+    },
+    {
+     "date": "2026-12-30",
+     "url": "/posts/2026-12-29-ai-morning-post/#opinion",
+     "title": "DeepSeek 工程师的自述，为什么能拿到 900 分"
     },
     {
      "date": "2026-12-27",
@@ -439,40 +444,35 @@
      "title": "腾讯混元 Hy4.1 Flash：办公任务追近 DeepSeek，成本更低"
     },
     {
-     "date": "2026-12-26",
-     "url": "/posts/2026-12-25-ai-morning-post/#model-release",
-     "title": "腾讯混元开源 Hy4.1 Flash：大厂开始覆盖更多参数档位"
+     "date": "2026-12-25",
+     "url": "/posts/2026-12-24-ai-morning-post/#opensource",
+     "title": "DeepSeek 开源分布式文件系统 3FS"
     },
     {
-     "date": "2026-12-20",
-     "url": "/posts/2026-12-19-ai-morning-post/#product",
-     "title": "腾讯 WorkBuddy 接入 Qwen4-Max：2.4 万亿参数先给订阅用户"
+     "date": "2026-12-24",
+     "url": "/posts/2026-12-23-ai-morning-post/#opensource",
+     "title": "DeepSeek 开源分布式文件系统 3FS"
     },
     {
-     "date": "2026-12-10",
-     "url": "/posts/2026-12-09-ai-morning-post/#opinion",
-     "title": "腾讯音乐高管声援谷建芬，AI 音乐版权争议升温"
+     "date": "2026-12-23",
+     "url": "/posts/2026-12-22-ai-morning-post/#company",
+     "title": "DeepSeek 计划向普通用户收费"
     },
     {
-     "date": "2026-12-08",
-     "url": "/posts/2026-12-07-ai-morning-post/#company",
-     "title": "腾讯放开外部模型额度限制"
+     "date": "2026-12-18",
+     "url": "/posts/2026-12-17-ai-morning-post/#opensource",
+     "title": "DeepSeek 开源昇腾推理代码，模型开始反哺芯片"
     },
     {
-     "date": "2026-12-07",
-     "url": "/posts/2026-12-06-ai-morning-post/#research",
-     "title": "腾讯 HyMath：把开源模型训练成数学研究助手"
-    },
-    {
-     "date": "2026-12-04",
-     "url": "/posts/2026-12-03-ai-morning-post/#company",
-     "title": "腾讯、阿里、字节据报转向国产芯片"
+     "date": "2026-12-16",
+     "url": "/posts/2026-12-15-ai-morning-post/#model-release",
+     "title": "DeepSeek 新模型：在安全性能上超过对手，同时保持价格优势"
     }
    ]
   },
   {
    "name": "DeepMind",
-   "score": 9.06,
+   "score": 8.65,
    "days": 11,
    "latest": {
     "date": "2026-12-30",
@@ -523,19 +523,19 @@
    ]
   },
   {
-   "name": "DeepSeek",
-   "score": 8.19,
-   "days": 11,
+   "name": "腾讯",
+   "score": 8.65,
+   "days": 8,
    "latest": {
-    "date": "2026-12-30",
-    "url": "/posts/2026-12-29-ai-morning-post/#opinion",
-    "title": "DeepSeek 工程师的自述，为什么能拿到 900 分"
+    "date": "2026-12-28",
+    "url": "/posts/2026-12-27-ai-morning-post/#model-release",
+    "title": "腾讯混元 Hy World 3：从读图到输出可编辑场景"
    },
    "links": [
     {
-     "date": "2026-12-30",
-     "url": "/posts/2026-12-29-ai-morning-post/#opinion",
-     "title": "DeepSeek 工程师的自述，为什么能拿到 900 分"
+     "date": "2026-12-28",
+     "url": "/posts/2026-12-27-ai-morning-post/#model-release",
+     "title": "腾讯混元 Hy World 3：从读图到输出可编辑场景"
     },
     {
      "date": "2026-12-27",
@@ -543,40 +543,40 @@
      "title": "腾讯混元 Hy4.1 Flash：办公任务追近 DeepSeek，成本更低"
     },
     {
-     "date": "2026-12-25",
-     "url": "/posts/2026-12-24-ai-morning-post/#opensource",
-     "title": "DeepSeek 开源分布式文件系统 3FS"
+     "date": "2026-12-26",
+     "url": "/posts/2026-12-25-ai-morning-post/#model-release",
+     "title": "腾讯混元开源 Hy4.1 Flash：大厂开始覆盖更多参数档位"
     },
     {
-     "date": "2026-12-24",
-     "url": "/posts/2026-12-23-ai-morning-post/#opensource",
-     "title": "DeepSeek 开源分布式文件系统 3FS"
+     "date": "2026-12-20",
+     "url": "/posts/2026-12-19-ai-morning-post/#product",
+     "title": "腾讯 WorkBuddy 接入 Qwen4-Max：2.4 万亿参数先给订阅用户"
     },
     {
-     "date": "2026-12-23",
-     "url": "/posts/2026-12-22-ai-morning-post/#company",
-     "title": "DeepSeek 计划向普通用户收费"
+     "date": "2026-12-10",
+     "url": "/posts/2026-12-09-ai-morning-post/#opinion",
+     "title": "腾讯音乐高管声援谷建芬，AI 音乐版权争议升温"
     },
     {
-     "date": "2026-12-18",
-     "url": "/posts/2026-12-17-ai-morning-post/#opensource",
-     "title": "DeepSeek 开源昇腾推理代码，模型开始反哺芯片"
+     "date": "2026-12-08",
+     "url": "/posts/2026-12-07-ai-morning-post/#company",
+     "title": "腾讯放开外部模型额度限制"
     },
     {
-     "date": "2026-12-16",
-     "url": "/posts/2026-12-15-ai-morning-post/#model-release",
-     "title": "DeepSeek 新模型：在安全性能上超过对手，同时保持价格优势"
+     "date": "2026-12-07",
+     "url": "/posts/2026-12-06-ai-morning-post/#research",
+     "title": "腾讯 HyMath：把开源模型训练成数学研究助手"
     },
     {
-     "date": "2026-12-12",
-     "url": "/posts/2026-12-11-ai-morning-post/#company",
-     "title": "DeepSeek 拟春节前提交 IPO，估值最高 1.67 万亿元"
+     "date": "2026-12-04",
+     "url": "/posts/2026-12-03-ai-morning-post/#company",
+     "title": "腾讯、阿里、字节据报转向国产芯片"
     }
    ]
   },
   {
    "name": "ChatGPT",
-   "score": 8.1,
+   "score": 7.68,
    "days": 10,
    "latest": {
     "date": "2026-12-26",
@@ -628,8 +628,8 @@
   },
   {
    "name": "Google",
-   "score": 7.94,
-   "days": 10,
+   "score": 7.39,
+   "days": 9,
    "latest": {
     "date": "2026-12-28",
     "url": "/posts/2026-12-27-ai-morning-post/#opensource",
@@ -680,7 +680,7 @@
   },
   {
    "name": "Codex",
-   "score": 6.29,
+   "score": 5.97,
    "days": 9,
    "latest": {
     "date": "2026-12-26",
@@ -732,7 +732,7 @@
   },
   {
    "name": "算力",
-   "score": 5.61,
+   "score": 5.26,
    "days": 10,
    "latest": {
     "date": "2026-12-25",
