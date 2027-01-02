@@ -1,17 +1,22 @@
 {
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "window_days": 30,
  "topics": [
   {
    "name": "Agent",
-   "score": 70.97,
+   "score": 72.29,
    "days": 28,
    "latest": {
-    "date": "2027-01-01",
-    "url": "/posts/2026-12-31-ai-morning-post/#opinion",
-    "title": "韩国：AI 智能体来电，用户可以挂断"
+    "date": "2027-01-02",
+    "url": "/posts/2027-01-01-ai-morning-post/#research",
+    "title": "个人 Agent 需要一个「长期生活」的考场"
    },
    "links": [
+    {
+     "date": "2027-01-02",
+     "url": "/posts/2027-01-01-ai-morning-post/#research",
+     "title": "个人 Agent 需要一个「长期生活」的考场"
+    },
     {
      "date": "2027-01-01",
      "url": "/posts/2026-12-31-ai-morning-post/#opinion",
@@ -46,24 +51,24 @@
      "date": "2026-12-26",
      "url": "/posts/2026-12-25-ai-morning-post/#research",
      "title": "CADFlow：让多模态 Agent 走完整条专业 CAD 流程"
-    },
-    {
-     "date": "2026-12-25",
-     "url": "/posts/2026-12-24-ai-morning-post/#research",
-     "title": "Fili：科研 Agent 从读论文走到实验台"
     }
    ]
   },
   {
    "name": "Anthropic",
-   "score": 35.71,
+   "score": 34.61,
    "days": 23,
    "latest": {
-    "date": "2027-01-01",
-    "url": "/posts/2026-12-31-ai-morning-post/#company",
-    "title": "Anthropic 抵御黑客入侵，Amodei 承诺安全“最高优先”"
+    "date": "2027-01-02",
+    "url": "/posts/2027-01-01-ai-morning-post/#company",
+    "title": "Anthropic 二度泄露：CTO 致歉，承诺审查数据与供应商"
    },
    "links": [
+    {
+     "date": "2027-01-02",
+     "url": "/posts/2027-01-01-ai-morning-post/#company",
+     "title": "Anthropic 二度泄露：CTO 致歉，承诺审查数据与供应商"
+    },
     {
      "date": "2027-01-01",
      "url": "/posts/2026-12-31-ai-morning-post/#company",
@@ -98,18 +103,13 @@
      "date": "2026-12-24",
      "url": "/posts/2026-12-23-ai-morning-post/#company",
      "title": "Anthropic 内部：数万个 agent，组织「混乱又偏执」"
-    },
-    {
-     "date": "2026-12-23",
-     "url": "/posts/2026-12-22-ai-morning-post/#model-release",
-     "title": "Anthropic 双发：Opus 5.6 与 Sonnet 5.6"
     }
    ]
   },
   {
    "name": "OpenAI",
-   "score": 33.48,
-   "days": 27,
+   "score": 31.13,
+   "days": 26,
    "latest": {
     "date": "2026-12-30",
     "url": "/posts/2026-12-29-ai-morning-post/#research",
@@ -160,14 +160,19 @@
   },
   {
    "name": "Claude",
-   "score": 19.55,
+   "score": 19.29,
    "days": 24,
    "latest": {
-    "date": "2027-01-01",
-    "url": "/posts/2026-12-31-ai-morning-post/#company",
-    "title": "SpaceXSI 被曝用 Claude 输出训练 Grok，Grok 5 成绩单打折"
+    "date": "2027-01-02",
+    "url": "/posts/2027-01-01-ai-morning-post/#opinion",
+    "title": "Opus 5.5 严查许可证，HN 上开始「去 Claude 化」"
    },
    "links": [
+    {
+     "date": "2027-01-02",
+     "url": "/posts/2027-01-01-ai-morning-post/#opinion",
+     "title": "Opus 5.5 严查许可证，HN 上开始「去 Claude 化」"
+    },
     {
      "date": "2027-01-01",
      "url": "/posts/2026-12-31-ai-morning-post/#company",
@@ -202,18 +207,13 @@
      "date": "2026-12-25",
      "url": "/posts/2026-12-24-ai-morning-post/#product",
      "title": "Things 把待办清单交给了 ChatGPT 和 Claude"
-    },
-    {
-     "date": "2026-12-24",
-     "url": "/posts/2026-12-23-ai-morning-post/#opinion",
-     "title": "Claude Code 之父长文：人类只剩想象力"
     }
    ]
   },
   {
    "name": "芯片",
-   "score": 15.45,
-   "days": 17,
+   "score": 14.55,
+   "days": 16,
    "latest": {
     "date": "2026-12-29",
     "url": "/posts/2026-12-28-ai-morning-post/#opinion",
@@ -264,8 +264,8 @@
   },
   {
    "name": "Meta",
-   "score": 11.32,
-   "days": 14,
+   "score": 10.68,
+   "days": 13,
    "latest": {
     "date": "2026-12-31",
     "url": "/posts/2026-12-30-ai-morning-post/#opinion",
@@ -316,7 +316,7 @@
   },
   {
    "name": "Gemini",
-   "score": 10.84,
+   "score": 10.35,
    "days": 12,
    "latest": {
     "date": "2026-12-31",
@@ -368,8 +368,8 @@
   },
   {
    "name": "阿里",
-   "score": 10.74,
-   "days": 14,
+   "score": 10.0,
+   "days": 13,
    "latest": {
     "date": "2026-12-31",
     "url": "/posts/2026-12-30-ai-morning-post/#model-release",
@@ -420,7 +420,7 @@
   },
   {
    "name": "DeepSeek",
-   "score": 8.32,
+   "score": 7.87,
    "days": 12,
    "latest": {
     "date": "2026-12-31",
@@ -472,7 +472,7 @@
   },
   {
    "name": "ChatGPT",
-   "score": 8.26,
+   "score": 7.81,
    "days": 11,
    "latest": {
     "date": "2027-01-01",
@@ -524,8 +524,8 @@
   },
   {
    "name": "DeepMind",
-   "score": 8.23,
-   "days": 11,
+   "score": 7.77,
+   "days": 10,
    "latest": {
     "date": "2026-12-30",
     "url": "/posts/2026-12-29-ai-morning-post/#opinion",
@@ -576,7 +576,7 @@
   },
   {
    "name": "腾讯",
-   "score": 8.19,
+   "score": 7.74,
    "days": 8,
    "latest": {
     "date": "2026-12-28",
@@ -628,8 +628,8 @@
   },
   {
    "name": "Google",
-   "score": 7.03,
-   "days": 9,
+   "score": 6.65,
+   "days": 8,
    "latest": {
     "date": "2026-12-28",
     "url": "/posts/2026-12-27-ai-morning-post/#opensource",
@@ -679,8 +679,55 @@
    ]
   },
   {
+   "name": "字节",
+   "score": 6.19,
+   "days": 7,
+   "latest": {
+    "date": "2027-01-02",
+    "url": "/posts/2027-01-01-ai-morning-post/#opensource",
+    "title": "deer-flow：字节把长程任务的工程组件打包开源"
+   },
+   "links": [
+    {
+     "date": "2027-01-02",
+     "url": "/posts/2027-01-01-ai-morning-post/#opensource",
+     "title": "deer-flow：字节把长程任务的工程组件打包开源"
+    },
+    {
+     "date": "2027-01-01",
+     "url": "/posts/2026-12-31-ai-morning-post/#model-release",
+     "title": "字节 SeedWorld：可编程的 4D 交互世界模型"
+    },
+    {
+     "date": "2026-12-31",
+     "url": "/posts/2026-12-30-ai-morning-post/#model-release",
+     "title": "字节 SeedWorld：可编程「世界模型」造 4D 交互世界"
+    },
+    {
+     "date": "2026-12-24",
+     "url": "/posts/2026-12-23-ai-morning-post/#research",
+     "title": "用模型压缩十亿字节维基百科"
+    },
+    {
+     "date": "2026-12-15",
+     "url": "/posts/2026-12-14-ai-morning-post/#model-release",
+     "title": "字节 Seed3D 3.0：几何拉到 4K、贴图到 8K"
+    },
+    {
+     "date": "2026-12-08",
+     "url": "/posts/2026-12-07-ai-morning-post/#product",
+     "title": "扣子改名 TRAE 轻量版，字节收拢 agent 产品线"
+    },
+    {
+     "date": "2026-12-04",
+     "url": "/posts/2026-12-03-ai-morning-post/#company",
+     "title": "腾讯、阿里、字节据报转向国产芯片"
+    }
+   ]
+  },
+  {
    "name": "Codex",
-   "score": 5.65,
+   "score": 5.32,
    "days": 9,
    "latest": {
     "date": "2026-12-26",
@@ -727,53 +774,6 @@
      "date": "2026-12-14",
      "url": "/posts/2026-12-13-ai-morning-post/#opensource",
      "title": "OpenAI 把 Codex 的技能做成了目录"
-    }
-   ]
-  },
-  {
-   "name": "字节",
-   "score": 5.52,
-   "days": 7,
-   "latest": {
-    "date": "2027-01-01",
-    "url": "/posts/2026-12-31-ai-morning-post/#model-release",
-    "title": "字节 SeedWorld：可编程的 4D 交互世界模型"
-   },
-   "links": [
-    {
-     "date": "2027-01-01",
-     "url": "/posts/2026-12-31-ai-morning-post/#model-release",
-     "title": "字节 SeedWorld：可编程的 4D 交互世界模型"
-    },
-    {
-     "date": "2026-12-31",
-     "url": "/posts/2026-12-30-ai-morning-post/#model-release",
-     "title": "字节 SeedWorld：可编程「世界模型」造 4D 交互世界"
-    },
-    {
-     "date": "2026-12-24",
-     "url": "/posts/2026-12-23-ai-morning-post/#research",
-     "title": "用模型压缩十亿字节维基百科"
-    },
-    {
-     "date": "2026-12-15",
-     "url": "/posts/2026-12-14-ai-morning-post/#model-release",
-     "title": "字节 Seed3D 3.0：几何拉到 4K、贴图到 8K"
-    },
-    {
-     "date": "2026-12-08",
-     "url": "/posts/2026-12-07-ai-morning-post/#product",
-     "title": "扣子改名 TRAE 轻量版，字节收拢 agent 产品线"
-    },
-    {
-     "date": "2026-12-04",
-     "url": "/posts/2026-12-03-ai-morning-post/#company",
-     "title": "腾讯、阿里、字节据报转向国产芯片"
-    },
-    {
-     "date": "2026-12-03",
-     "url": "/posts/2026-12-02-ai-morning-post/#model-release",
-     "title": "字节 Seed Audio 1.5：单次 6 分钟音频"
     }
    ]
   }
